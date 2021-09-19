@@ -5,9 +5,9 @@
 # Participants
 * Jeremie
 # Agenda
-* Formal inspection of the requirements document
 * Decisions on the APIs and libraries that are still undecided
 * Review Incremental Deliverable 0 Presentation
+* Formal inspection of the requirements document
 # Notes
 * 
 # Actions
