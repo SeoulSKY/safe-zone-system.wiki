@@ -1,13 +1,18 @@
-CMPT 371 Team 1 Project
+# CMPT 371 Team 1 Project
 
-Deliverables:
+Safe Zone Project
+
+# Deliverables:
 
 [Incremental Deliverables](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverables)
 
-Documents:
+# Documents:
 
-Activity Log
+[Activity Log](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Activity-Log)
 
-Policies
+[Meetings](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Meetings)
 
-Procedures
+[Policies](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Policies)
+
+[Procedures](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Procedures)
+
