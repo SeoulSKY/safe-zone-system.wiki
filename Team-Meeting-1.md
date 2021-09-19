@@ -26,7 +26,7 @@
 * Will use PostgreSQL database
 * Will use Gluu for authentication
 * Will need at least 1 docker host
-* Will need 2 databases database server
+* Will need 2 database servers
 * Will need 2 domains
 * Will need 1 mac for building IOS apps
 # Actions
