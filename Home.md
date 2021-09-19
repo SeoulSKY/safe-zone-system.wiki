@@ -6,7 +6,7 @@ Safe Zone Project
 
 [Incremental Deliverables](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverables)
 
-# Documents
+# Other
 
 [Activity Log](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Activity-Log)
 
