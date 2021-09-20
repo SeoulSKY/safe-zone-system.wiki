@@ -4,6 +4,7 @@
 * 1 hour
 # Participants
 * Jeremie
+* Spencer
 # Agenda
 * Decisions on the APIs and libraries that are still undecided
 * Review Incremental Deliverable 0 Presentation
