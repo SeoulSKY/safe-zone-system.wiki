@@ -5,6 +5,7 @@
 # Participants
 * Jeremie
 * Spencer
+* Jorgen
 # Agenda
 * Decisions on the APIs and libraries that are still undecided
 * Review Incremental Deliverable 0 Presentation
