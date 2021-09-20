@@ -12,6 +12,8 @@ Safe Zone Project
 
 [Meetings](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Meetings)
 
+[Tutorials](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Tutorials)
+
 [Policies](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Policies)
 
 [Procedures](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Procedures)
