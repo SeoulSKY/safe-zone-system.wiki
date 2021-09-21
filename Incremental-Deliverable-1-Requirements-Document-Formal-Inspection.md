@@ -1,13 +1,18 @@
 # Formal Requirements Inspection Checklist
 
 ## Document
-*
+*[Incremental Deliverable 1 Requirements Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Requirements-Document)
 ## Date
-*
+* 2021-09-20
 ## Length
-*
+* 0.75h
 ## Participants
-* 
+* Jeremie
+* Emeka
+* Jorgen (note taker, reader)
+* Josh
+* Lucas
+* Spencer
 ## Agenda
 * General Requirements
   * Are there any requirements missing?
@@ -20,4 +25,10 @@
     * Does it provide value?
   * Can this requirement be broken down into smaller requirements?
 ## Notes
-*
+* Add requirement for user account recovery
+* Add requirement for user account verification
+* Break up "make user account" into what features making a user account would entail.
+* Clarify what the "Approved list of emails" would be used for
+* Temporary enable location to update MIB
+* Add CRUD for templates, admin, other things that are created also.
+* Discuss with stakehold about immediately sending out messages to recipients that they are entering a potentially unsafe system. 
