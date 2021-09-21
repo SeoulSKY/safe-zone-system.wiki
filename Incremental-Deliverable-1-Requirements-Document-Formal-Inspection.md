@@ -1,7 +1,7 @@
 # Formal Requirements Inspection Checklist
 
 ## Document
-*[Incremental Deliverable 1 Requirements Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Requirements-Document)
+* [Incremental Deliverable 1 Requirements Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Requirements-Document)
 ## Date
 * 2021-09-20
 ## Length
