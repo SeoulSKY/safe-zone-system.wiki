@@ -1,17 +1,19 @@
 # Date
 * September 20, 2021 
 # Length
-* 1 hour
+* 1.5 hours
 # Participants
+* Emeka
 * Jeremie
-* Spencer
 * Jorgen
+* Josh
+* Lucas
+* Spencer
 * Mark
 # Agenda
 * Decisions on the APIs and libraries that are still undecided
 * Review Incremental Deliverable 0 Presentation
-* Formal inspection of the requirements document
 # Notes
-* 
+* Decided on several libraries/APIS those decisions are in the presentation
 # Actions
 *
