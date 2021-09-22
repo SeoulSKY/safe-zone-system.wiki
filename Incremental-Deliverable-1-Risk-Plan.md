@@ -26,14 +26,14 @@
 * Severity: Medium
 
 **Solutions:**
-- 
+- H
 
 ### Risk 4: Poor time estimation (Members may poorly estimate the time taken to complete a task).
 * Probability: Medium
 * Severity: Medium
 
 **Solutions:**
-- 
+- H
 
 
 ## Development Risks
