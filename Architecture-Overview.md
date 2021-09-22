@@ -1,5 +1,7 @@
 # TODO 
 * Add architecture diagram image instead of link to DrawIO.
+* Finish responsibilities sections.
+* Add technology.
 
 ***
 
