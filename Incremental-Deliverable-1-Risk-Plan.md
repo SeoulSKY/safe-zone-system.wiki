@@ -6,8 +6,10 @@
 * Severity: Medium
 
 Solutions:
-- Communicate with other team members early on if someone is thinking to drop the class.\
-- Assign the responsibilities of the person who dropped to another team member.\
+- Communicate with other team members early on if someone is thinking to drop the class.
+- Frequent meetings with team members to see how everyone is feeling and what they are working on.
+- Make use of pair programming and tutorials so people are familiar with the technologies being used.
+- Assign the responsibilities of the person who dropped to another team member working in a similar field.
 
 Risk 2:
 Team members may withdraw from the class.
