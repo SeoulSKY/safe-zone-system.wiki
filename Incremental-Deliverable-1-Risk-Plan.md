@@ -1,7 +1,7 @@
 # Risk Plan
 
 **Group Member Risks:**
-Risk 1 \n
+Risk 1 <\n>
 Team members may withdraw from the class.
 Probability: low
 Solutions:
