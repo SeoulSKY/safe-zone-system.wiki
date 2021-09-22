@@ -1,6 +1,6 @@
 # Risk Plan
 
-**Group Member Risks:**\\
+**Group Member Risks:**\
 Risk 1\
 Team members may withdraw from the class.\
 Probability: low\
