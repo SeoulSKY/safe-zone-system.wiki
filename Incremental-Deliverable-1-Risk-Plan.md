@@ -5,7 +5,7 @@
 * Probability: Medium
 * Severity: Medium
 
-Solutions:
+**Solutions:**
 - Communicate with other team members early on if someone is thinking to drop the class.
 - Frequent meetings with team members to see how everyone is feeling and what they are working on.
 - Make use of pair programming and tutorials so people are familiar with the technologies being used.
