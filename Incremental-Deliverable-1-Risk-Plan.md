@@ -11,9 +11,13 @@
 - Make use of pair programming and tutorials so people are familiar with the technologies being used.
 - Assign the responsibilities of the person who dropped to another team member working in a similar field.
 
-Risk 2:
-Team members may withdraw from the class.
+### Risk 2: Miscommunication between team members
+* Probability: Medium
+* Severity: High
 
+**Solutions:**
+- Have a clear requirements document
+- Discuss the tasks assigned and what we are currently working on using Github wiki
 
 ## Development Risks
 
