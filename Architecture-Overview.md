@@ -1,7 +1,5 @@
 # TODO 
 * Add architecture diagram image instead of link to DrawIO.
-* Finish responsibilities sections.
-* Add technology.
 
 ***
 
@@ -20,6 +18,8 @@
 * Proxy content over HTTPand HTTPS.
   * Content between services will not need SSL as this service will encrypt content between the client and the web server.
 ### Technology
+* Docker.
+* Nginx.
 
 ## Content Management Service (CMS)
 ### Responsibilities
@@ -40,6 +40,13 @@
     * List of places where youth can go, and associated information (e.g., when open, qualifying criteria).
     * List of community services to which a youth can go for help.  This includes general resources such as mobile crisis centre, street outreach, safe house, lighthouse, salvation army friendship inn,but also topic-specific resources such as treatment centres, detox centres, etc.).
 ### Technology
+* Docker.
+* Nginx.
+  * uWSGI to serve flask
+* Maybe look into Gunicorn.
+* Python
+  * Flask
+  * SqlAlchemy
 
 ## Message in a Bottle Service (MIBS)
 ### Responsibilities
@@ -58,27 +65,67 @@
   * Poll database periodically for any MIBs that should be sent.
   * Send MIBs for all MIBs that should be sent with respect to their deliverable type (SMS, push notifications, Email). 
 ### Technology
+* Docker.
+* Nginx.
+  * uWSGI to serve flask
+* Maybe look into Gunicorn.
+* Python
+  * Flask
+  * SqlAlchemy
 
 ## Web
 ### Responsibilities
+* Serve static web content.
+  * Content will be a single page react application.
 ### Technology
+* Docker
+* Nginx
+  * Web server.
+* React
+  * Web content.
+  * Typescript.
 
 ## Gluu
 ### Responsibilities
+* Provide user authentication.
 ### Technology
+* Docker
+* Gluu
 
 ## PostgreSQL
 ### Responsibilities
+* Relational database to store persistent application content.
+  * Content includes:
+    * User account and profile information.
+    * Risk assessment quiz content.
+    * Safe plan content.
+    * MIB content.
 ### Technology
+* PostgreSQL.
+* Docker for development.
 
 ## SMTP (Email)
 ### Responsibilities
+* Provide outgoing email:
+  * Account verification / sign up.
+  * Email MIBs.
 ### Technology
+* Python SMTPD module for development and testing
+* Unknown what will be used for production.
+  * Stakeholder may already have an email server that the application would use.
+    * May involve allowing arbitrary SMTP servers.
+    * If we are hosting it, it may run in a docker container or directly on an OS.
 
 ## Firebase Cloud Messaging (FCM)
 ### Responsibilities
+* Provide push notifications for MIBs to other users of the mobile app.
 ### Technology
+* FCM
+* Third party service.
 
 ## SMS
 ### Responsibilities
+* Provide SMS message for MIBs.
 ### Technology
+* Unknown, need to discuss with stakeholder about cost. 
+* Third party service.
