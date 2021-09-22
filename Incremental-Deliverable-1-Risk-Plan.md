@@ -1,22 +1,22 @@
 # Risk Plan
 
-## Group Member Risks:
-Risk 1\
+## Group Member Risks
+Risk 1:\
 Team members may withdraw from the class.\
 Probability: low\
 Solutions:\
 -Communicate with other team members early on if someone is thinking to drop the class.\
 -Assign the responsibilities of the person who dropped to another team member.\
 
-Risk 2
+Risk 2:
 Team members may withdraw from the class.
 
 
-## Development Risks:
+## Development Risks
 
 
-## Testing Risks:
+## Testing Risks
 
 
 
-## Other Risks:
+## Other Risks
