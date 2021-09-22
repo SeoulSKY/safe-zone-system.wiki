@@ -20,6 +20,22 @@
 - Discuss the tasks assigned and what we are currently working on using Github issues.
 - Have consistent communication with the team through meetings to ensure tasks are not misunderstood.
 
+
+### Risk 3: Lack of commitment due to personal reasons or due to responsibilities towards other classes.
+* Probability: Medium
+* Severity: Medium
+
+**Solutions:**
+- 
+
+### Risk 4: Poor time estimation (Members may poorly estimate the time taken to complete a task).
+* Probability: Medium
+* Severity: Medium
+
+**Solutions:**
+- 
+
+
 ## Development Risks
 
 
