@@ -1,7 +1,7 @@
 # Risk Plan
 
 ## Group Member Risks
-### Risk 1: Team members may withdraw from the class.
+## ### Risk 1: Team members may withdraw from the class.
 * Probability: Medium
 * Severity: Medium
 
