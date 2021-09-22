@@ -17,7 +17,8 @@
 
 **Solutions:**
 - Have a clear requirements document
-- Discuss the tasks assigned and what we are currently working on using Github wiki
+- Discuss the tasks assigned and what we are currently working on using Github issues
+- Have consistent communication with the team through meetings to ensure tasks are not misunderstood.
 
 ## Development Risks
 
