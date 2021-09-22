@@ -1,9 +1,9 @@
 # Risk Plan
 
 ## Group Member Risks
-Risk 1: Team members may withdraw from the class.\
-* Probability: Medium\
-* Severity: Medium\
+Risk 1: Team members may withdraw from the class.
+* Probability: Medium
+* Severity: Medium
 
 Solutions:
 - Communicate with other team members early on if someone is thinking to drop the class.\
