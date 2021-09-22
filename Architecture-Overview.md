@@ -1,0 +1,1 @@
+![Architecture Diagram](file:///E:/Jorgen%20Wiebe/Downloads/Architecture%20Diagram.drawio.svg)
