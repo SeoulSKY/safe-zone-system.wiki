@@ -66,5 +66,6 @@
 * Severity: High
 
 **Solutions:**
-- Have a clear requirements document stating the features and what we are building
+- Have multiple members during stakeholder meetings to ask questions and make sure nothing is misunderstood.
+- Have a clear requirements document stating the features and what we are building.
 - Have frequent communication with the stakeholder to confirm their requirements are being met by the software we are building.
