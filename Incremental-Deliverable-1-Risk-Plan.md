@@ -60,3 +60,11 @@
 
 
 ## Other Risks
+
+### Risk 1: Stakeholder wants to change requirements/team misunderstands stakeholders requirements
+* Probability: Low
+* Severity: High
+
+**Solutions:**
+- Have a clear requirements document stating the features and what we are building
+- Have frequent communication with the stakeholder to confirm their requirements are being met by the software we are building.
