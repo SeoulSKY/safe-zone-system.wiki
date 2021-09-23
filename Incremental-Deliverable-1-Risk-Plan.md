@@ -8,7 +8,7 @@ The various risks in the project are split into three categories.
 |               |      Low      |    Medium    |   High        |
 | ------------- | ------------- | ------------ | ---------     |
 | Severity      | A minor risk which can easily <br/> be avoided or resolved quickly | A risk that requires the team's attention. <br/> Requires Team effort to resolve| A risk that would require <br/> significant time and team effort to resolve  |
-| Probability   | Unlikely to occur  |    Likely to occur          |     Almost guaranteed to occur          |
+| Probability   | Unlikely to occur  |    Likely to occur          |     Almost guaranteed to occur |
 
 
 ## Group Member Risks
