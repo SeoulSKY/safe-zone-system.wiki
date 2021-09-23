@@ -37,6 +37,12 @@
 - Start tasks as early as possible
 - Let team members know if a task is taking longer than planned to find a solution together.
 
+### Risk 5: Team members get sick from Covid or other illnesses
+* Probability: Medium
+* Severity: Medium
+
+**Solutions:**
+- Use online discord/zoom meetings for discussions and team meetings
 
 ## Development Risks
 
