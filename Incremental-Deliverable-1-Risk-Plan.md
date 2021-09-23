@@ -44,6 +44,14 @@
 **Solutions:**
 - Use online discord/zoom meetings for discussions and team meetings
 
+### Risk 6: Lack of Technical skills (Team members may be unfamiliar with the technologies and frameworks used).
+* Probability: High
+* Severity: High
+
+**Solutions:**
+- Have online and in-person tutorials help by more experienced members to teach unfamiliar members the technologies/frameworks used.
+- Do self-research on the internet and use youtube tutorials to familiarize oneself with the technologies.
+
 ## Development Technologies Risks
 
 
