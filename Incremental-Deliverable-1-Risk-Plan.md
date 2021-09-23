@@ -44,10 +44,10 @@
 **Solutions:**
 - Use online discord/zoom meetings for discussions and team meetings
 
-## Development Risks
+## Development Technologies Risks
 
 
-## Testing Risks
+## Testing Technologies Risks
 
 
 
