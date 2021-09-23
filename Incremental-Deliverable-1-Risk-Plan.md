@@ -62,6 +62,7 @@ The various risks in the project are split into three categories.
 **Solutions:**
 - Have online and in-person tutorials help by more experienced members to teach unfamiliar members the technologies/frameworks used.
 - Do self-research on the internet and use youtube tutorials to familiarize oneself with the technologies.
+- Using spike prototypes to familiarize ones self with the technologies
 
 ## Development Technologies Risks
 
