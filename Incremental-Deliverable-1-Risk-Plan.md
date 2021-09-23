@@ -26,14 +26,16 @@
 * Severity: Medium
 
 **Solutions:**
-- H
+- Plan ahead and get work done early.
+- Communicate with team members on any other major commitments which may arise
 
 ### Risk 4: Poor time estimation (Members may poorly estimate the time taken to complete a task).
-* Probability: Medium
+* Probability: High
 * Severity: Medium
 
 **Solutions:**
-- H
+- Start tasks as early as possible
+- Let team members know if a task is taking longer than planned to find a solution together.
 
 
 ## Development Risks
