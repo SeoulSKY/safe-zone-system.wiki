@@ -1,4 +1,4 @@
-# Risk Plan
+# Risk Management Plan
 
 ## Group Member Risks
 ### Risk 1: Team members may withdraw from the class.
