@@ -1,6 +1,9 @@
 # Risk Management Plan
 The various risks in the project are split into three categories
 * Group Member Risks are risks that can occur within the team
+* Development Technologies Risks are risks that can occur with the different development technologies and frameworks used
+* Testing Technologies Risks are risks that can occur with the Testing technologies used as well as the Testing team
+* Other risks are any other risks that may occur
 
 
 ## Group Member Risks
