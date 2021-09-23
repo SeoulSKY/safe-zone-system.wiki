@@ -1,5 +1,6 @@
 # Risk Management Plan
 The various risks in the project are split into three categories\
+The 
 
 ## Group Member Risks
 ### Risk 1: Team members may withdraw from the class.
