@@ -7,7 +7,7 @@ The various risks in the project are split into three categories.
 
 |               |      Low      |    Medium    |   High        |
 | ------------- | ------------- | ------------ | ---------     |
-| Severity      | A minor risk which can easily be avoided or resolved quickly | Content Cell | Content Cell  |
+| Severity      | A minor risk which can easily be avoided\ or resolved quickly | Content Cell | Content Cell  |
 | Probability   | Content Cell  |              |               |
 
 
