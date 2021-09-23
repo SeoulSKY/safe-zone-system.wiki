@@ -5,7 +5,7 @@ The various risks in the project are split into three categories.
 * Testing Technologies Risks are risks that can occur with the Testing technologies used as well as the Testing team.
 * Other risks are any other risks that may occur.
 
-|     | Second Header |
+|             | Second Header |
 | ------------- | ------------- |
 | Severity  | Content Cell  |
 | Probability  | Content Cell  |
