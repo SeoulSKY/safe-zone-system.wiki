@@ -1,4 +1,4 @@
-# Formal Requirements Inspection Checklist
+# Formal Design Documents Inspection Checklist
 
 ## Document
 *
