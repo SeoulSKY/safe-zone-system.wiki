@@ -21,6 +21,8 @@ The various risks in the project are split into three categories.
 - Frequent meetings with team members to see how everyone is feeling and what they are working on.
 - Make use of pair programming and tutorials so people are familiar with the technologies being used.
 - Assign the responsibilities of the person who dropped to another team member working in a similar field.
+- Have Backup positions (Backup Project Manager: Jorgen, Backup Dev Lead: Zack, Backup Testing Lead: Sahngwoo, Backup Risk Mangager: Mark)
+
 
 ### Risk 2: Miscommunication between team members
 * Probability: Medium
