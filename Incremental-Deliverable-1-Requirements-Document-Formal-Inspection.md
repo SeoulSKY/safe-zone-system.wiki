@@ -25,10 +25,20 @@
     * Does it provide value?
   * Can this requirement be broken down into smaller requirements?
 ## Notes
+### Review 1
 * Add requirement for user account recovery
 * Add requirement for user account verification
 * Break up "make user account" into what features making a user account would entail.
 * Clarify what the "Approved list of emails" would be used for
 * Temporary enable location to update MIB
 * Add CRUD for templates, admin, other things that are created also.
-* Discuss with stakehold about immediately sending out messages to recipients that they are entering a potentially unsafe system. 
+* Discuss with stakeholder about immediately sending out messages to recipients that they are entering a potentially unsafe system. 
+
+### Review 2
+* Clarify with stakeholder how new admins should be added.
+* Run 2FA past stakeholder.
+* Add requirement to create and edit personal verification questions.
+* Add requirement to configure from address for mail server.
+* Discuss with stakeholder for offline functionality.
+* Discuss with stakeholder about captchas
+* Write derived requirements
