@@ -1,19 +1,24 @@
 # Requirements
 
+# Non-Functional Requirements
+
 ## General Requirements
 * The software must be available as an Android App
 * The software must be available as an iOS App
 * The software must be available as a Website
+* The software must have an 99% uptime
+
+# Functional Requirements
 
 ## User Requirements
-* Users must be able to make accounts
-* Users must be able to make an account with single sign on
+* Users must be able to create accounts
+* Users must be able to create an account using single sign on
 * Users must be able to verify their email
 * Users must be able to recover their account
 
 ## Admin Requirements
-* Admins must be able to add emails from an approved list of emails
-* Admins must be able to remove emails from an approved list of emails
+* Admins must be able to add emails from an approved list of emails to be  "message in a bottle" recipients
+* Admins must be able to remove emails from an approved list of emails to be "message in a bottle" recipients
 * Admins must be able to edit emails in a approved list of emails
 * Admins must be able to create new admin accounts
 
@@ -22,9 +27,12 @@
 * Users must be able to configure a toggle for auto logout on app close 
 * Users must be able to configure a toggle for sending warnings if a "message in the bottle" will be sent
 * Users must be able to configure a duration remaining before sending a warning for "message in a bottle"
+* Users must be able to configure a toggle for requiring 2 factor authentication to be able to use the software
+* Users must be able to configure a toggle for requiring personal verification questions to be able to use the software
 
 ## Server Configuration Requirements
-* The System Administrators must be able to configure the maximum amount of "messages in bottles" that can be created by a single user
+* System Administrators must be able to configure the maximum amount of "messages in bottles" that can be created by a single user
+* System Administrators must be able to configure a mail server to use to send emails
 
 ## "Message in a Bottle" Requirements
 
