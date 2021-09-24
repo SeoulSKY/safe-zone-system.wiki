@@ -8,18 +8,27 @@
 * The software must be available as a Website
 * The software must have an 99% uptime
 
+
 # Functional Requirements
+
+## App Requirements
+* **The mobile app must cache relevant information**
+* **The mobile app must indicate if it is in offline mode**
+* **The mobile app must used cached data if an internet connection is not available**
 
 ## User Requirements
 * Users must be able to create accounts
 * Users must be able to create an account using single sign on
+* Users must be able to login to their account
+* Users must be able to logout from their account
+* Users must be able to delete an account
 * Users must be able to verify their email
 * Users must be able to recover their account
 
 ## Admin Requirements
-* Admins must be able to add emails from an approved list of emails to be  "message in a bottle" recipients
-* Admins must be able to remove emails from an approved list of emails to be "message in a bottle" recipients
-* Admins must be able to edit emails in a approved list of emails
+* Admins must be able to add emails to an approved list of emails to be  "message in a bottle" recipients
+* Admins must be able to remove emails to an approved list of emails to be "message in a bottle" recipients
+* Admins must be able to edit emails in a approved list of emails to be "message in a bottle" recipients
 * Admins must be able to create new admin accounts
 
 ## User Configuration Requirements
@@ -29,10 +38,14 @@
 * Users must be able to configure a duration remaining before sending a warning for "message in a bottle"
 * Users must be able to configure a toggle for requiring 2 factor authentication to be able to use the software
 * Users must be able to configure a toggle for requiring personal verification questions to be able to use the software
+* Users must be able to create personal verification questions
+* Users must be able to edit personal verification questions
+* Users must be able to delete personal verification questions
 
 ## Server Configuration Requirements
 * System Administrators must be able to configure the maximum amount of "messages in bottles" that can be created by a single user
-* System Administrators must be able to configure a mail server to use to send emails
+* System Administrators must be able to configure a mail server to use to send emails from
+* System Administrators must be able to configure an email address that is used to send emails
 
 ## "Message in a Bottle" Requirements
 
