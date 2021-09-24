@@ -169,7 +169,7 @@
 # September 22-23
 
 ## Bathiya
-* Tasks worked on:
+* Tasks worked on: Risk Management Plan
 * Time Spent:
 
 ## Emeka
