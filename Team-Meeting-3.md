@@ -5,6 +5,12 @@
 # Participants
 * Jeremie
 * Jorgen
+* Josh
+* Lucas
+* Mark
+* Sahngwoo Kim
+* Spencer
+* Zack
 # Agenda
 * Review Requirements
 * Decide which requirements will be implemented for 
