@@ -8,9 +8,10 @@
 # Agenda
 * Review Requirements
 * Decide which requirements will be implemented for 
+* Decide if we need a security officer
 * Review design documents
 * Review test plan
-* Review spike prototypes
+* Review spike prototypes/tutorials
 # Notes
 * 
 # Actions
