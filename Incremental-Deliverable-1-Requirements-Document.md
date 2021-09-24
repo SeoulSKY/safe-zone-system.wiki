@@ -8,7 +8,6 @@
 * The software must be available as a Website
 * The software must have an 99% uptime
 
-
 # Functional Requirements
 
 ## App Requirements
