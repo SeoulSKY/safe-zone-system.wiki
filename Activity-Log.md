@@ -239,8 +239,8 @@
 * Time Spent:
 
 ## Sahngwoo
-* Tasks worked on:
-* Time Spent:
+* Tasks worked on: Creating a tutorial for Selenium
+* Time Spent: 1.5 hours
 
 ## Spencer
 * Tasks worked on:
