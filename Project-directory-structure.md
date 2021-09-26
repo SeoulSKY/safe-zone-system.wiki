@@ -7,7 +7,7 @@ repo/
 	  	src/
 		test/
 	  cms/
-	  gluu/
+	  keycloak/
 	  web/
 	  react-native/
 	  smpt-dev/
