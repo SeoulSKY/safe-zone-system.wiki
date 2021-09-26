@@ -185,8 +185,8 @@
 * Time Spent:
 
 ## Josh
-* Tasks worked on:
-* Time Spent:
+* Tasks worked on:Spike-prototype for email server
+* Time Spent:2
 
 ## Lucas
 * Tasks worked on:
