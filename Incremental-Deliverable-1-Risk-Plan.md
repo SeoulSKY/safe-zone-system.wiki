@@ -57,6 +57,7 @@ The various risks in the project are split into three categories.
 **Solutions:**
 - Use online discord/zoom meetings for discussions and team meetings
 - Introduce pair programming so team members familiarize themselves with others' code so they can potentially take over.
+- Have Backup positions (Backup Project Manager: Jorgen, Backup Dev Lead: Zack, Backup Testing Lead: Sahngwoo, Backup Risk Manager: Mark)
 
 ### Risk 6: Lack of Technical skills (Team members may be unfamiliar with the technologies and frameworks used).
 * Probability: High
@@ -70,8 +71,15 @@ The various risks in the project are split into three categories.
 ## Development Technologies Risks
 
 
-## Testing Technologies Risks
+## Testing / Testing Technologies Risks
+### Risk 1: Poor testing/ Lack of adequate testing
+* Probability: Low
+* Severity: High
 
+**Solutions:**
+-Have a thorough testing plan on how to adequately test the software.
+-Have smoke tests, unit tests, regression tests, system tests, code coverage tests.
+-Have peer reviews on written testing scripts to ensure software correctness
 
 
 ## Other Risks
