@@ -14,8 +14,8 @@
   * Services include:
     * CMS
     * MIBS
-    * Gluu
-* Proxy content over HTTPand HTTPS.
+    * Keycloak
+* Proxy content over HTTP and HTTPS.
   * Content between services will not need SSL as this service will encrypt content between the client and the web server.
 ### Technology
 * Docker.
@@ -28,7 +28,6 @@
   * User content
     * Permissions / Roles.
     * Profile.
-    * Account Management (This may be provided by Gluu directly, or we will need to use Gluu's API for user account CRUD operations).
   * Risk Assessment
     * Provide risk assessment quiz content.
     * Evaluate risk assessment quiz and return result.
@@ -85,12 +84,16 @@
   * Web content.
   * Typescript.
 
-## Gluu
+## Keycloak
 ### Responsibilities
 * Provide user authentication.
+* Provide user account registration and login.
+* Provide user account management.
+* Provide user email verification.
+* Provide two factor authentication.
 ### Technology
 * Docker
-* Gluu
+* Keycloak
 
 ## PostgreSQL
 ### Responsibilities
