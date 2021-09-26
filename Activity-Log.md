@@ -170,7 +170,7 @@
 
 ## Bathiya
 * Tasks worked on: Risk Management Plan
-* Time Spent:
+* Time Spent:2.5hrs
 
 ## Emeka
 * Tasks worked on:
