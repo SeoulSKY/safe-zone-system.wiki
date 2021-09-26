@@ -201,8 +201,8 @@
 * Time Spent:
 
 ## Spencer
-* Tasks worked on:
-* Time Spent:
+* Tasks worked on: Test Plan
+* Time Spent: 3.75h
 
 ## Zack
 * Tasks worked on:
@@ -243,8 +243,8 @@
 * Time Spent: 1.5 hours
 
 ## Spencer
-* Tasks worked on:
-* Time Spent:
+* Tasks worked on: Test Plan, Login Page Mockup, Testing Spike Prototype
+* Time Spent: 3h
 
 ## Zack
 * Tasks worked on:
