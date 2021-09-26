@@ -12,7 +12,7 @@ repo/
 	  react-native/
 	  smpt-dev/
 	  postgres-dev/
-	lib/  # for shared code between projects
+    lib/  # for shared code between projects
       lib1/
 	  lib2/
 	  ...
