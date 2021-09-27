@@ -1,6 +1,6 @@
 # Design
 - [Architecture Overview](wiki/Architecture-Overview)
-- [Reverse ProxyDesign](wiki/Reverse-Proxy-Design)
+- [Reverse Proxy Design](wiki/Reverse-Proxy-Design)
 - [MIBS Design](wiki/MIBS-Design)
 - [CMS Design](wiki/CMS-Design)
 - [Web Design](wiki/Web-Design)
