@@ -247,8 +247,8 @@
 * Time Spent: 3h
 
 ## Zack
-* Tasks worked on:
-* Time Spent:
+* Tasks worked on: React/React Native Tutorial
+* Time Spent: 2h
 
 # September 26-28
 
