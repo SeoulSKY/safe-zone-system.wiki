@@ -66,9 +66,17 @@ The various risks in the project are split into three categories.
 **Solutions:**
 - Have online and in-person tutorials help by more experienced members to teach unfamiliar members the technologies/frameworks used.
 - Do self-research on the internet and use youtube tutorials to familiarize oneself with the technologies.
-- Using spike prototypes to familiarize ones self with the technologies.
+- Using spike prototypes to familiarize one's self with the technologies.
 
 ## Development Technologies Risks
+### Risk 1: Problems with authentication server of application using keycloak.
+* Probability: High
+* Severity: Medium
+
+**Solutions:**
+-Authentication is not natively supported so we must create spike prototypes to figure out how to use keycloak for authentication
+-Unsure how to handle both web and mobile authentication so we may have to use an alternative software for authentication
+
 
 
 ## Testing / Testing Technologies Risks
