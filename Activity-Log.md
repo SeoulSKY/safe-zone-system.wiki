@@ -5,8 +5,9 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 ## Bathiya
 * Tasks worked on: 
   * Risk Management Plan
+  * Team Meeting 3
 * Time Spent:
-  * 2.5hrs
+  * 3.5hrs
 
 ## Emeka
 * Tasks worked on:
@@ -113,6 +114,7 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 
 ## Bathiya
 * Tasks worked on:
+
 * Time Spent:
 
 ## Emeka
