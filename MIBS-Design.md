@@ -32,4 +32,4 @@ MIBS is short for "message in a bottle service". The MIBS will be responsible fo
 TODO link to api file
 
 ## Database Schema
-[Database Schema Diagram](wiki/MIBS-Database.drawio.png)
+[Database Schema Diagram](/wiki/MIBS-Database.drawio.png)
