@@ -14,7 +14,10 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 
 ## Jeremie
 * Tasks worked on:
+  * Working on Requirements Document
+  * Team Meeting 3
 * Time Spent:
+  * 3 hours
 
 ## Jorgen
 * Tasks worked on:
@@ -23,8 +26,9 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 ## Josh
 * Tasks worked on:
   * Spike-prototype for email server
+  * Team Meeting 3
 * Time Spent:
-  * 2 hours
+  * 3.5 hours
 
 ## Lucas
 * Tasks worked on:
@@ -33,7 +37,9 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 ## Mark
 * Tasks worked on: 
   * CI/CD Research
-* Time Spent: 1 hr
+  * Team Meeting 3
+* Time Spent: 
+  * 2.5 hr
 
 ## Sahngwoo
 * Tasks worked on:
@@ -42,8 +48,9 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 ## Spencer
 * Tasks worked on: 
   * Test Plan
+  * Team Meeting 3
 * Time Spent: 
-  * 3.75h
+  * 5.25h
 
 ## Zack
 * Tasks worked on:
@@ -119,6 +126,7 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
   * Working on GitHub tutorial
   * Planning stakeholder meeting
   * Planning design and risk plan meetings
+  * Creating design and test review checklists
 * Time Spent:
   * 4 hours
 
