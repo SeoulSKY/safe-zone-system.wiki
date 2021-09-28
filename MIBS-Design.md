@@ -33,3 +33,6 @@ TODO link to api file
 
 ## Database Schema
 [[MIBS-Database.drawio.png]]
+
+## Sending MIBs
+TODO
