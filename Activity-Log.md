@@ -31,8 +31,8 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 * Time Spent:
 
 ## Mark
-* Tasks worked on:
-* Time Spent:
+* Tasks worked on: CI/CD Research
+* Time Spent: 1 hr
 
 ## Sahngwoo
 * Tasks worked on:
@@ -75,8 +75,8 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 * Time Spent:
 
 ## Mark
-* Tasks worked on:
-* Time Spent:
+* Tasks worked on: Flask Tutorial
+* Time Spent: 2 hr
 
 ## Sahngwoo
 * Tasks worked on: 
@@ -125,8 +125,8 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 * Time Spent:
 
 ## Mark
-* Tasks worked on:
-* Time Spent:
+* Tasks worked on: Flask Tutorial
+* Time Spent: 2 hr
 
 ## Sahngwoo
 * Tasks worked on:
