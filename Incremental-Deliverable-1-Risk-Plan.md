@@ -77,6 +77,13 @@ The various risks in the project are split into three categories.
 -Authentication is not natively supported so we must create spike prototypes to figure out how to use keycloak for authentication
 -Unsure how to handle both web and mobile authentication so we may have to use an alternative software for authentication
 
+### Risk 2: Problems with maintaining software security
+* Probability: High
+* Severity: High
+
+**Solutions:**
+-Have a dedicated security officer to investigate security issues as well as maintain software security.
+-Security officer will work with developers and testers to make sure the software is secure.
 
 
 ## Testing / Testing Technologies Risks
@@ -97,6 +104,14 @@ The various risks in the project are split into three categories.
 -Keep HTML tags the same unless there is a special need to change the tags.
 -Alert the testing team as soon as possible if a tag is changed so test scrips can be quickly updated.
 
+
+### Risk 3: Problems with testing for software security
+* Probability: High
+* Severity: High
+
+**Solutions:**
+-Ensure key security features such as two-factor authentication are thoroughly tested.
+-Possibly investigate some software security testing tools.
 
 ## Other Risks
 
