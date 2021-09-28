@@ -15,10 +15,10 @@
 * Review requirements
 * Decide which requirements will be implemented for 
 * Decide if we need a security officer
-* Review design documents
-* Review test plan
-* Review risk plan
-* Review spike prototypes/tutorials
+* Potentially review design documents
+* Potentially review test plan
+* Potentially review risk plan
+* Potentially review spike prototypes/tutorials
 # Notes
 * Reviewed requirements
 * Decided which requirements for ID1
@@ -26,6 +26,7 @@
 * Will review design later
 * Will review risks later
 * Will review test plan later
+* Will review spike prototypes/tutorials later
 * Backup project manager - Jorgen
 * Backup development lead - Zack
 * Backup testing lead - Sahngwoo
