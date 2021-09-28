@@ -31,7 +31,8 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 * Time Spent:
 
 ## Mark
-* Tasks worked on: CI/CD Research
+* Tasks worked on: 
+  * CI/CD Research
 * Time Spent: 1 hr
 
 ## Sahngwoo
@@ -60,7 +61,9 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 
 ## Jeremie
 * Tasks worked on:
+  * Working on GitHub tutorial
 * Time Spent:
+  * 1 hour
 
 ## Jorgen
 * Tasks worked on:
@@ -75,7 +78,8 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 * Time Spent:
 
 ## Mark
-* Tasks worked on: Flask Tutorial
+* Tasks worked on: 
+  * Flask Tutorial
 * Time Spent: 2 hr
 
 ## Sahngwoo
@@ -110,7 +114,13 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 
 ## Jeremie
 * Tasks worked on:
+  * Reviewing react tutorial
+  * Reviewing and adding to software lifecycle tutorial
+  * Working on GitHub tutorial
+  * Planning stakeholder meeting
+  * Planning design and risk plan meetings
 * Time Spent:
+  * 4 hours
 
 ## Jorgen
 * Tasks worked on:
