@@ -1,7 +1,10 @@
+All members attended the meetings prior to the Incremental Deliverable 0 Presentation
+
 # September 22-23
 
 ## Bathiya
-* Tasks worked on: Risk Management Plan
+* Tasks worked on: 
+  * Risk Management Plan
 * Time Spent:2.5hrs
 
 ## Emeka
@@ -17,7 +20,8 @@
 * Time Spent:
 
 ## Josh
-* Tasks worked on:Spike-prototype for email server
+* Tasks worked on:
+  * Spike-prototype for email server
 * Time Spent:2
 
 ## Lucas
@@ -33,7 +37,8 @@
 * Time Spent:
 
 ## Spencer
-* Tasks worked on: Test Plan
+* Tasks worked on: 
+  * Test Plan
 * Time Spent: 3.75h
 
 ## Zack
@@ -71,15 +76,20 @@
 * Time Spent:
 
 ## Sahngwoo
-* Tasks worked on: Creating a tutorial for Selenium
+* Tasks worked on: 
+  * Creating a tutorial for Selenium
 * Time Spent: 1.5 hours
 
 ## Spencer
-* Tasks worked on: Test Plan, Login Page Mockup, Testing Spike Prototype
+* Tasks worked on: 
+  * Test Plan
+  * Login Page Mockup 
+  * Testing Spike Prototype
 * Time Spent: 3h
 
 ## Zack
-* Tasks worked on: React/React Native Tutorial
+* Tasks worked on: 
+  * React/React Native Tutorial
 * Time Spent: 2h
 
 # September 26-28
