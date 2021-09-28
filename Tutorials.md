@@ -1,15 +1,19 @@
 # Tutorials
 
-Git
+[Git](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/wiki/Git-Tutorial)
 
-GitHub
+[GitHub](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/GitHub-Tutorial)
 
-Test Driven Development
+[Test Driven Development](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Test-Driven-Development-Tutorial)
 
-PostgreSQL
+[Mocking](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Mocking-Tutorial)
 
-Flask
+[Unit Testing](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Unit-Testing-Tutorial)
 
-Mocking
+[Flask](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Flask-Tutorial)
 
-Unit Testing
+[React](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/React-Tutorial)
+
+[PostgreSQL](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/PostgreSQL-Tutorial)
+
+[Software Lifecycle](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Software-Lifecycle-Tutorial)
