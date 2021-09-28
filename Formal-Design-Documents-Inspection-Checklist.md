@@ -1,6 +1,6 @@
 # Formal Design Documents Inspection Checklist
-
-## Document
+```
+## Documents
 *
 ## Date
 *
@@ -12,5 +12,9 @@
 * Design Documents
   * Are there any problems with this design?
   * How could this design be improved?
+  * Is anything unclear about it?
+  * Does this satisfy all the requirements for the feature?
+  
 ## Notes
 *
+```
