@@ -12,7 +12,7 @@
 - [GitHub](wiki/GitHub-Tutorial)
 - [Test Driven Development](wiki/Test-Driven-Development-Tutorial)
 - [Mocking](wiki/Mocking-Tutorial)
-- [Unit Test](wiki/Unit-Test-Tutorial)
+- [Unit Test](wiki/Unit-Testing-Tutorial)
 - [Flask](wiki/Flask-Tutorial)
 - [React](wiki/React-Tutorial)
 - [Postgres](wiki/PostgreSQL-Tutorial)
