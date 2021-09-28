@@ -129,8 +129,8 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 * Time Spent: 2 hr
 
 ## Sahngwoo
-* Tasks worked on:
-* Time Spent:
+* Tasks worked on: Creating a tutorial for Selenium
+* Time Spent: 3.5 hours
 
 ## Spencer
 * Tasks worked on:
