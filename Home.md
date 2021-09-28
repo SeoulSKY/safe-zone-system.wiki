@@ -2,6 +2,8 @@
 
 Safe Zone Project
 
+This project is a work in progress. We are constantly learning. Feel free to fix up the wiki if anything is missing or unclear
+
 # Deliverables
 
 [Incremental Deliverables](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverables)
