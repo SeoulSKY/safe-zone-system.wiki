@@ -1,7 +1,7 @@
 ## Document
 *  [Risk Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Risk-Plan)
 ## Date
-*
+* September 28th, 2020
 ## Length
 * 1.5 hours
 ## Participants
