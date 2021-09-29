@@ -11,7 +11,9 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 
 ## Emeka
 * Tasks worked on:
-* Time Spent:
+  * Git Tutorial
+  * Docker and CI/CD Research
+* Time Spent: 4hrs
 
 ## Jeremie
 * Tasks worked on:
@@ -66,7 +68,9 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 
 ## Emeka
 * Tasks worked on:
-* Time Spent:
+  * Git Tutorial
+  * Docker and CI/CD Research
+* Time Spent: 6hrs
 
 ## Jeremie
 * Tasks worked on:
@@ -120,7 +124,10 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 
 ## Emeka
 * Tasks worked on:
-* Time Spent:
+  * Update to Git Tutorial
+  * Docker and CI/CD Research
+  * Built CI/CD workflow sketch
+* Time Spent: 7hrs
 
 ## Jeremie
 * Tasks worked on:
