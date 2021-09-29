@@ -15,15 +15,20 @@ The various risks in the project are split into three categories.
 
 ## Group Member Risks
 ### Risk 1: Team members may withdraw from the class.
-* Probability: Medium
+* Probability: Very Low
 * Severity: Medium
 
 **Solutions:**
-- Communicate with other team members early on if someone is thinking to drop the class.
-- Frequent meetings with team members to see how everyone is feeling and what they are working on.
-- Make use of pair programming and tutorials so people are familiar with the technologies being used.
-- Assign the responsibilities of the person who dropped to another team member working in a similar field.
-- Have Backup positions (Backup Project Manager: Jorgen, Backup Dev Lead: Zack, Backup Testing Lead: Sahngwoo, Backup Risk Manager: Mark)
+ * Mitigation
+   * Communicate with other team members early on if someone is thinking to drop the class.
+   * Frequent meetings with team members to see how everyone is feeling and what they are working on.
+   * Make use of pair programming and tutorials so people are familiar with the technologies being used.
+   * Have Backup positions (Backup Project Manager: Jorgen, Backup Dev Lead: Zack, Backup Testing Lead: Sahngwoo, Backup Risk Manager: Mark)
+   * Project leads should consistently communicate with the backup positions what they are working on in case the backup needs to take over.
+
+ * Contingency
+   * Assign the responsibilities of the person who dropped to another team member working in a similar field.
+
 
 
 ### Risk 2: Miscommunication between team members
