@@ -44,7 +44,8 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 
 ## Sahngwoo
 * Tasks worked on:
-* Time Spent:
+  * Team Meeting 3
+* Time Spent: 1.5 hours
 
 ## Spencer
 * Tasks worked on: 
