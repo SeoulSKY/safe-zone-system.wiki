@@ -16,7 +16,7 @@
     * MIBS
     * Keycloak
 * Proxy content over HTTP and HTTPS.
-  * Content between services will not need SSL as this service will encrypt content between the client and the web server.
+  * Content between services will not need SSL as this service will encrypt content between the client and the web server. I.e. HTTP requests within the docker network will not be encrypted
 ### Technology
 * Docker.
 * Nginx.
@@ -37,12 +37,11 @@
   * Resources (From Safe Zone System PDF)
     * Operation Runaway Overview.
     * List of places where youth can go, and associated information (e.g., when open, qualifying criteria).
-    * List of community services to which a youth can go for help.  This includes general resources such as mobile crisis centre, street outreach, safe house, lighthouse, salvation army friendship inn,but also topic-specific resources such as treatment centres, detox centres, etc.).
+    * List of community services to which a youth can go for help.  This includes general resources such as mobile crisis centre, street outreach, safe house, lighthouse, salvation army friendship inn, but also topic-specific resources such as treatment centres, detox centres, etc.).
 ### Technology
 * Docker.
 * Nginx.
   * uWSGI to serve flask
-* Maybe look into Gunicorn.
 * Python
   * Flask
   * SqlAlchemy
@@ -59,15 +58,14 @@
         * SMS
         * Push notifications for other app users
         * Email (SMTP)
-    * CRUD operations
-* Delivering MIBs to recepients.
+    * CRUD operations for MIB management.
+* Delivering MIBs to recipients.
   * Poll database periodically for any MIBs that should be sent.
   * Send MIBs for all MIBs that should be sent with respect to their deliverable type (SMS, push notifications, Email). 
 ### Technology
 * Docker.
 * Nginx.
   * uWSGI to serve flask
-* Maybe look into Gunicorn.
 * Python
   * Flask
   * SqlAlchemy
@@ -86,7 +84,7 @@
 
 ## Keycloak
 ### Responsibilities
-* Provide user authentication.
+* Provide user authentication through OpenId Connect.
 * Provide user account registration and login.
 * Provide user account management.
 * Provide user email verification.
@@ -113,10 +111,10 @@
   * Account verification / sign up.
   * Email MIBs.
 ### Technology
-* Python SMTPD module for development and testing
+* Python SMTPD module for development and testing.
 * Unknown what will be used for production.
   * Stakeholder may already have an email server that the application would use.
-    * May involve allowing arbitrary SMTP servers.
+    * Allow arbitrary SMTP servers.
     * If we are hosting it, it may run in a docker container or directly on an OS.
 
 ## Firebase Cloud Messaging (FCM)
