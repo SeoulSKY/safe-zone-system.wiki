@@ -16,7 +16,7 @@
     * MIBS
     * Keycloak
 * Proxy content over HTTP and HTTPS.
-  * Content between services will not need SSL as this service will encrypt content between the client and the web server. I.e. HTTP requests within the docker network will not be encrypted
+  * Content between services will not need TLS as this service will encrypt content between the client and the web server. I.e. HTTP requests within the docker network will not be encrypted
 ### Technology
 * Docker.
 * Nginx.
