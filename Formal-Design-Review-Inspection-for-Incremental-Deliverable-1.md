@@ -1,5 +1,6 @@
 ## Documents
 * [Architecture Overview](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Architecture-Overview)
+* [Reverse Proxy Design](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Reverse-Proxy-Design)
 ## Date
 * September 28th
 ## Length
@@ -34,4 +35,6 @@
     * Make "CRUD operations" more clear as to what it actually means
   * SMTP(Email)
     * Allow arbitrary server instead of maybe allowing it
+* Reverse Proxy Design
+  * Clarify what is meant by TLS
     
