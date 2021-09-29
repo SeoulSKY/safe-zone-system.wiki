@@ -8,7 +8,17 @@ I recommend you check out this awesome cheat sheet here: [GitKraken Cheat Sheet]
 * Git is a version control system, which means that it records committed changes to a file
 or directory so that you can recall specific versions later. It also helps developers to work
 on the same codebase in a coordinated fashion.
-# Git Repository
+
+# Setting up
+## Git Credential
+Before starting work on the project be sure to set up your git credentials
+
+Run in the command line(replace Your Name with your name and Your Email with your email )
+```
+git config --global user.name "Your Name"
+git config --global user.email "Your Email"
+```
+## Git Repository
 * A git repository is technically the **.git/** folder inside a project. It tracks all the changes
 made to files in your project, building a history over time. This means that if you delete
 the .git folder, then you delete your project history and you no longer have a repository.
