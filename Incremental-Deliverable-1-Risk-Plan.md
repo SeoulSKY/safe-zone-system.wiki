@@ -5,11 +5,13 @@ The various risks in the project are split into three categories.
 * Testing Technologies Risks are risks that can occur with the Testing technologies used as well as the Testing team.
 * Other risks are any other risks that may occur.
 
-|               |      Low      |    Medium    |   High        |
-| ------------- | ------------- | ------------ | ---------     |
-| Severity      | A minor risk which can easily <br/> be avoided or resolved quickly | A risk that requires the team's attention. <br/> Requires Team effort to resolve| A risk that would require <br/> significant time and team effort to resolve  |
-| Probability   | Unlikely to occur  |    Likely to occur          |     Almost guaranteed to occur |
-
+|               |      Severity     |    Probability    | 
+| ------------- | ----------------  | ----------------- | 
+|   Very Low    |  A minor risk that can easily be avoided or resolved quickly.                           |  Highly unlikely to occur     |  
+|     Low       |  A minor risk that may be avoided or resolved quickly.                                  |  Unlikely to occur            |    
+|    Medium     |  A risk that requires the team's attention and would require a team effort to resolve.  |  Likely to occur              |    
+|     High      |  A risk that would require a lot of time and team effort to resolve.                    |  Highly likely to occur       |
+|   Very High   |  A very high risk that requires significant time and team effort to resolve.            |  Almost guaranteed to occur   |   
 
 ## Group Member Risks
 ### Risk 1: Team members may withdraw from the class.
