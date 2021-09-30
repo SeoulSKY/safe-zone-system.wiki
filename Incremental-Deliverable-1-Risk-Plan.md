@@ -106,44 +106,53 @@ The various risks in the project are split into three categories.
 
 **Solutions:**
 * Mitigation
--Authentication is not natively supported so we must create spike prototypes to figure out how to use Keycloak for authentication
--Unsure how to handle both web and mobile authentication so we may have to use an alternative software for authentication
+  * Authentication is not natively supported so we must create spike prototypes to figure out how to use Keycloak for authentication
+
 
 ### Risk 2: Problems with maintaining software security
-* Probability: High
-* Severity: High
+* Probability: Very High
+* Severity: Very High
 
 **Solutions:**
-- Have a dedicated security officer to investigate security issues as well as maintain software security.
-- Security officer will work with developers and testers to make sure the software is secure.
-
+* Mitigation
+  * Have a dedicated security officer to investigate security issues as well as maintain software security.
+  * Security officer will work with developers and testers to make sure the software is secure.
+  * Get help from the TA on the security concerns.
 
 ## Testing / Testing Technologies Risks
 ### Risk 1: Poor testing/ Lack of adequate testing
-* Probability: Low
+* Probability: Medium
 * Severity: High
 
 **Solutions:**
-- Have a thorough testing plan on how to adequately test the software.
-- Have smoke tests, unit tests, regression tests, system tests, code coverage tests.
-- Have peer reviews on written testing scripts to ensure software correctness
+* Mitigation
+  * Have a thorough testing plan on how to adequately test the software.
+  * Have smoke tests, unit tests, regression tests, system tests, code coverage tests.
+  * Have peer reviews on written test scripts and test documents to ensure software correctness
 
-### Risk 2: Selenium errors when HTML tags are changed (If tags are changed by the developer then tests scripts will fail)
-* Probability: Medium
-* Severity: Medium
+### Risk 2: Selenium errors when HTML ID tags are changed (If tags are changed by the developer then tests scripts will fail).
+* Probability: low
+* Severity: very low
 
 **Solutions:**
-- Keep HTML tags the same unless there is a special need to change the tags.
-- Alert the testing team as soon as possible if a tag is changed so test scrips can be quickly updated.
+* Mitigation
+  * Keep HTML tags the same unless there is a special need to change the tags.
+  * Alert the testing team as soon as possible if a tag is changed so test scrips can be quickly updated.
+  * Work with a development buddy
+  * Include selenium tests in the continuous integration pipeline.
 
 
 ### Risk 3: Problems with testing for software security
-* Probability: High
-* Severity: High
+* Probability: Very High
+* Severity: Very High
 
 **Solutions:**
-- Ensure key security features such as two-factor authentication are thoroughly tested.
-- Possibly investigate some software security testing tools.
+* Mitigation
+  * Ensure key security features such as two-factor authentication are thoroughly tested.
+  * Possibly investigate some software security testing tools.
+  * Talk to professor and TA about how to test for software security.
+  * Security officer can help investigate and test for software security
+
 
 ## Other Risks
 
@@ -152,6 +161,11 @@ The various risks in the project are split into three categories.
 * Severity: High
 
 **Solutions:**
-- Have multiple members during stakeholder meetings to ask questions and make sure nothing is misunderstood.
-- Have a clear requirements document stating the features and what we are building.
-- Have frequent communication with the stakeholder to confirm their requirements are being met by the software we are building.
+ * Mitigation
+ * Have multiple members during stakeholder meetings to ask questions and make sure nothing is misunderstood.
+  * Have a clear requirements document stating the features and what we are building.
+  * Have frequent communication with the stakeholder to confirm their requirements are being met by the software we are building.
+  * Have requirement reviews between members.
+  * Have a demonstration environment to show the stakeholder what we build
+  * Show mockups and prototypes to the stakeholder for feadback.
+
