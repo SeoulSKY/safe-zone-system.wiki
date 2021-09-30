@@ -175,8 +175,8 @@ Fixing errors and adding to risk plan
 # September 29-30
 
 ## Bathiya
-* Tasks worked on:
-* Time Spent:
+* Tasks worked on: Fix errors on risk plan
+* Time Spent: 1 hr
 
 ## Emeka
 * Tasks worked on:
