@@ -163,8 +163,10 @@ Fixing errors and adding to risk plan
 * Time Spent: 3.5 hours
 
 ## Spencer
-* Tasks worked on:
-* Time Spent:
+* Tasks worked on: 
+  * Test Plan Research/Writing
+  * E2E Testing Spike Prototype
+* Time Spent: 6.5h
 
 ## Zack
 * Tasks worked on:
