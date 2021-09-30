@@ -39,12 +39,12 @@ The various risks in the project are split into three categories.
 
  * Mitigation
    * Have a clear requirements document.
-   * Constantly review documents
-   * Review pull requests
+   * Constantly review documents.
+   * Review pull requests.
    * Discuss the tasks assigned and what we are currently working on using Github issues.
    * Have consistent communication with the team through meetings to ensure tasks are not misunderstood.
-   * Encourage team members to ask questions
-   * Post what people are working on in the standup channel discord
+   * Encourage team members to ask questions.
+   * Post what people are working on in the standup channel discord.
 
 
 ### Risk 3: Lack of commitment due to personal reasons or due to responsibilities towards other classes.
@@ -54,8 +54,8 @@ The various risks in the project are split into three categories.
 **Solutions:**
 * Mitigation
   * Plan ahead and get work done early.
-  * Communicate with team members on any other major commitments which may arise
-  * implement sprint planning
+  * Communicate with team members on any other major commitments which may arise.
+  * implement sprint planning.
 
 * Contingency plan
   * If a particular member is overwhelmed with other work, a teammate in a similar field will take over or help with the responsibilities.
@@ -63,38 +63,50 @@ The various risks in the project are split into three categories.
 
 
 ### Risk 4: Poor time estimation (Members may poorly estimate the time taken to complete a task).
-* Probability: High
-* Severity: Medium
-
-**Solutions:**
-- Start tasks as early as possible
-- Let team members know if a task is taking longer than planned to find a solution together.
-
-### Risk 5: Team members get sick from Covid or other illnesses
-* Probability: Medium
-* Severity: Medium
-
-**Solutions:**
-- Use online discord/zoom meetings for discussions and team meetings
-- Introduce pair programming so team members familiarize themselves with others' code so they can potentially take over.
-- Have Backup positions (Backup Project Manager: Jorgen, Backup Dev Lead: Zack, Backup Testing Lead: Sahngwoo, Backup Risk Manager: Mark)
-
-### Risk 6: Lack of Technical skills (Team members may be unfamiliar with the technologies and frameworks used).
-* Probability: High
+* Probability: Very High
 * Severity: High
 
 **Solutions:**
-- Have online and in-person tutorials help by more experienced members to teach unfamiliar members the technologies/frameworks used.
-- Do self-research on the internet and use youtube tutorials to familiarize oneself with the technologies.
-- Using spike prototypes to familiarize one's self with the technologies.
 
-## Development Technologies Risks
-### Risk 1: Problems with authentication server of application using keycloak.
+* Mitigation
+  * Start tasks as early as possible.
+  * Let team members know if a task is taking longer than planned.
+  * Have a standup where teammates give the state of tasks and issues.
+
+* Contingency Plan
+  *In the event a task is too difficult or taking longer than expected,  have a team meeting to find a solution together.
+
+### Risk 5: Team members get sick from Covid or other illnesses
 * Probability: High
 * Severity: Medium
 
 **Solutions:**
--Authentication is not natively supported so we must create spike prototypes to figure out how to use keycloak for authentication
+* Mitigation
+  * Introduce pair programming so team members familiarize themselves with others' code so they can potentially take over.
+  * Have Backup positions (Backup Project Manager: Jorgen, Backup Dev Lead: Zack, Backup Testing Lead: Sahngwoo, Backup Risk Manager: Mark)
+
+* Contingency Plan
+  * Use online discord/zoom meetings for discussions and team meetings
+
+### Risk 6: Lack of Technical skills (Team members may be unfamiliar with the technologies and frameworks used).
+* Probability: Very High
+* Severity: High
+
+**Solutions:**
+* Mitigation
+  * Have online tutorials help by more experienced members to teach unfamiliar members the technologies/frameworks used.
+  * Do self-research on the internet and use youtube tutorials to familiarize oneself with the technologies.
+  * Using spike prototypes to familiarize oneself with the technologies being used.
+  * Discuss and get help from the TA on the technologies being used.
+
+## Development Technologies Risks
+### Risk 1: Problems with user authentication using Keycloak
+* Probability: Very High
+* Severity: High
+
+**Solutions:**
+* Mitigation
+-Authentication is not natively supported so we must create spike prototypes to figure out how to use Keycloak for authentication
 -Unsure how to handle both web and mobile authentication so we may have to use an alternative software for authentication
 
 ### Risk 2: Problems with maintaining software security
