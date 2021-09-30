@@ -26,28 +26,41 @@ The various risks in the project are split into three categories.
    * Have Backup positions (Backup Project Manager: Jorgen, Backup Dev Lead: Zack, Backup Testing Lead: Sahngwoo, Backup Risk Manager: Mark)
    * Project leads should consistently communicate with the backup positions what they are working on in case the backup needs to take over.
 
- * Contingency
+ * Contingency plan
    * Assign the responsibilities of the person who dropped to another team member working in a similar field.
 
 
 
 ### Risk 2: Miscommunication between team members
-* Probability: Medium
+* Probability: Very High
 * Severity: High
 
 **Solutions:**
-- Have a clear requirements document.
-- Discuss the tasks assigned and what we are currently working on using Github issues.
-- Have consistent communication with the team through meetings to ensure tasks are not misunderstood.
+
+ * Mitigation
+   * Have a clear requirements document.
+   * Constantly review documents
+   * Review pull requests
+   * Discuss the tasks assigned and what we are currently working on using Github issues.
+   * Have consistent communication with the team through meetings to ensure tasks are not misunderstood.
+   * Encourage team members to ask questions
+   * Post what people are working on in the standup channel discord
 
 
 ### Risk 3: Lack of commitment due to personal reasons or due to responsibilities towards other classes.
-* Probability: Medium
+* Probability: Very High
 * Severity: Medium
 
 **Solutions:**
-- Plan ahead and get work done early.
-- Communicate with team members on any other major commitments which may arise
+* Mitigation
+  * Plan ahead and get work done early.
+  * Communicate with team members on any other major commitments which may arise
+  * implement sprint planning
+
+* Contingency plan
+  * If a particular member is overwhelmed with other work, a teammate in a similar field will take over or help with the responsibilities.
+
+
 
 ### Risk 4: Poor time estimation (Members may poorly estimate the time taken to complete a task).
 * Probability: High
