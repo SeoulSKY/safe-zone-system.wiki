@@ -162,11 +162,11 @@ The various risks in the project are split into three categories.
 
 **Solutions:**
  * Mitigation
- * Have multiple members during stakeholder meetings to ask questions and make sure nothing is misunderstood.
-  * Have a clear requirements document stating the features and what we are building.
-  * Have frequent communication with the stakeholder to confirm their requirements are being met by the software we are building.
-  * Have requirement reviews between members.
-  * Have a demonstration environment to show the stakeholder what we build
-  * Show mockups and prototypes to the stakeholder for feedback.
-  * Record the stakeholder meetings so all group members can view the meetings.
+   * Have multiple members during stakeholder meetings to ask questions and make sure nothing is misunderstood.
+   * Have a clear requirements document stating the features and what we are building.
+   * Have frequent communication with the stakeholder to confirm their requirements are being met by the software we are building.
+   * Have requirement reviews between members.
+   * Have a demonstration environment to show the stakeholder what we build
+   * Show mockups and prototypes to the stakeholder for feedback.
+   * Record the stakeholder meetings so all group members can view the meetings.
 
