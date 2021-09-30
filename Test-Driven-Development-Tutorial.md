@@ -49,3 +49,9 @@ IBM Practices
 - You are not allowed to write any more of a unit test than is sufficient to fail; and compilation failures are failures.
 - You are not allowed to write any more production code than is sufficient to pass the one failing unit test.
 - Run all tests that are developed as part of your development pipeline. A failing test must stop the pipeline.
+
+Dockerfiles
+
+- Can't really test Dockerfiles.
+- Correctness is intrinsically tested within other specific requirements
+- E.g. If we are test that you can call an endpoint for the server running in the docker container, then when we test that endpoint it will indirectly verify that the dockerfile was implemented correctly.
