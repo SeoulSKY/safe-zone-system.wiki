@@ -15,7 +15,7 @@ The various risks in the project are split into three categories.
 
 ## Group Member Risks
 ### Risk 1: Team members may withdraw from the class.
-* Probability: Very Low
+* Probability: Low
 * Severity: Medium
 
 **Solutions:**
@@ -33,7 +33,7 @@ The various risks in the project are split into three categories.
 
 ### Risk 2: Miscommunication between team members
 * Probability: Very High
-* Severity: High
+* Severity: Medium
 
 **Solutions:**
 
@@ -44,7 +44,7 @@ The various risks in the project are split into three categories.
    * Discuss the tasks assigned and what we are currently working on using Github issues.
    * Have consistent communication with the team through meetings to ensure tasks are not misunderstood.
    * Encourage team members to ask questions.
-   * Post what people are working on in the standup channel discord.
+   * Have a standup to communicate with team members about what you are doing.
 
 
 ### Risk 3: Lack of commitment due to personal reasons or due to responsibilities towards other classes.
@@ -131,8 +131,8 @@ The various risks in the project are split into three categories.
   * Have peer reviews on written test scripts and test documents to ensure software correctness
 
 ### Risk 2: Selenium errors when HTML ID tags are changed (If tags are changed by the developer then tests scripts will fail).
-* Probability: low
-* Severity: very low
+* Probability: very low
+* Severity: low
 
 **Solutions:**
 * Mitigation
@@ -157,8 +157,8 @@ The various risks in the project are split into three categories.
 ## Other Risks
 
 ### Risk 1: Stakeholder wants to change requirements/team misunderstands stakeholders requirements
-* Probability: Low
-* Severity: High
+* Probability: High
+* Severity: Medium
 
 **Solutions:**
  * Mitigation
