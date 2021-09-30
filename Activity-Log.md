@@ -119,8 +119,10 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 
 ## Bathiya
 * Tasks worked on:
+Reviewing Risk plan with team
+Fixing errors and adding to risk plan
 
-* Time Spent:
+* Time Spent: 2hrs
 
 ## Emeka
 * Tasks worked on:
