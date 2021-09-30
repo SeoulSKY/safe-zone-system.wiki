@@ -167,5 +167,6 @@ The various risks in the project are split into three categories.
   * Have frequent communication with the stakeholder to confirm their requirements are being met by the software we are building.
   * Have requirement reviews between members.
   * Have a demonstration environment to show the stakeholder what we build
-  * Show mockups and prototypes to the stakeholder for feadback.
+  * Show mockups and prototypes to the stakeholder for feedback.
+  * Record the stakeholder meetings so all group members can view the meetings.
 
