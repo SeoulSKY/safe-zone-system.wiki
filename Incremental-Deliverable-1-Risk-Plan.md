@@ -77,7 +77,7 @@ The various risks in the project are split into three categories.
   * Have a standup where teammates give the state of tasks and issues.
 
 * Contingency Plan
-  *In the event a task is too difficult or taking longer than expected,  have a team meeting to find a solution together.
+   * In the event a task is too difficult or taking longer than expected,  have a team meeting to find a solution together.
 
 ### Risk 5: Team members get sick from Covid or other illnesses
 * Probability: High
