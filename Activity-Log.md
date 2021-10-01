@@ -203,8 +203,8 @@ Fixing errors and adding to risk plan
 * Time Spent:
 
 ## Sahngwoo
-* Tasks worked on:
-* Time Spent:
+* Tasks worked on: Creating a Detox tutorial
+* Time Spent: 3.5 hours
 
 ## Spencer
 * Tasks worked on:
