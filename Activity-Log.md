@@ -191,8 +191,8 @@ Fixing errors and adding to risk plan
 * Time Spent:
 
 ## Josh
-* Tasks worked on:
-* Time Spent:
+* Tasks worked on: Create SMTP development server
+* Time Spent: 3h
 
 ## Lucas
 * Tasks worked on:
