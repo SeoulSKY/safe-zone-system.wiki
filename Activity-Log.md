@@ -215,7 +215,9 @@ Fixing errors and adding to risk plan
 
 ## Zack
 * Tasks worked on:
+    * create react native base #22
 * Time Spent:
+    * 3 hrs
 
 # October 1-2
 
