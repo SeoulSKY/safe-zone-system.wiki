@@ -60,7 +60,7 @@
 * Correctness is intrinsically tested within other specific requirements
 * E.g. If we are test that you can call an endpoint for the server running in the docker container, then when we test that endpoint it will indirectly verify that the dockerfile was implemented correctly.
 
-## Resources
+## Resources - Videos to Watch to better understand test driven development
 * [Test Driven Development Basics](https://youtu.be/llaUBH5oayw)
 * [TDD Common Errors](https://youtu.be/UWtEVKVPBQ0)
 * [Solutions For When TDD Seems Too Difficult](https://youtu.be/ESHn53myB88)
