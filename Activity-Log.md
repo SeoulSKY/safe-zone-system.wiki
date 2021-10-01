@@ -58,7 +58,10 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 
 ## Zack
 * Tasks worked on:
+  * Database Research
+  * Team Meeting 3
 * Time Spent:
+  * 2.5 hrs
 
 # September 24-25
 
@@ -113,7 +116,7 @@ All members attended the meetings prior to the Incremental Deliverable 0 Present
 * Tasks worked on: 
   * React/React Native Tutorial
 * Time Spent: 
-  * 2h
+  * 2 hrs
 
 # September 26-28
 
