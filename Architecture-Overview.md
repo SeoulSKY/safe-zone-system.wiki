@@ -1,5 +1,5 @@
 
-[[Architecture-Diagram.drawio]]
+[[Architecture-Diagram.drawio.png]]
 
 # Services
 
