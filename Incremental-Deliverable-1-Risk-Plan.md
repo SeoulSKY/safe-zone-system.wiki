@@ -26,7 +26,7 @@ The various risks in the project are split into three categories.
    * Communicate with other team members early on if someone is thinking to drop the class.
    * Frequent meetings with team members to see how everyone is feeling and what they are working on.
    * Make use of pair programming and tutorials so people are familiar with the technologies being used.
-   * Have Backup positions (Backup Project Manager: Jorgen, Backup Dev Lead: Zack, Backup Testing Lead: Sahngwoo, Backup Risk Manager: Mark)
+   * Have Backup positions (Backup Project Manager: Jorgen, Backup Dev Lead: Zack, Backup Testing Lead: Sahngwoo, Backup Risk Manager: Mark).
    * Project leads should consistently communicate with the backup positions what they are working on in case the backup needs to take over.
 
  * Contingency plan
@@ -86,10 +86,10 @@ The various risks in the project are split into three categories.
 **Solutions:**
 * Mitigation
   * Introduce pair programming so team members familiarize themselves with others' code so they can potentially take over.
-  * Have Backup positions (Backup Project Manager: Jorgen, Backup Dev Lead: Zack, Backup Testing Lead: Sahngwoo, Backup Risk Manager: Mark)
+  * Have Backup positions (Backup Project Manager: Jorgen, Backup Dev Lead: Zack, Backup Testing Lead: Sahngwoo, Backup Risk Manager: Mark).
 
 * Contingency Plan
-  * Use online discord/zoom meetings for discussions and team meetings
+  * Use online discord/zoom meetings for discussions and team meetings.
 
 ### Risk 6: Lack of Technical skills (Team members may be unfamiliar with the technologies and frameworks used).
 * Probability: Very High
@@ -109,7 +109,7 @@ The various risks in the project are split into three categories.
 
 **Solutions:**
 * Mitigation
-  * Authentication is not natively supported so we must create spike prototypes to figure out how to use Keycloak for authentication
+  * Authentication is not natively supported so we must create spike prototypes to figure out how to use Keycloak for authentication.
 
 
 ### Risk 2: Problems with maintaining software security
@@ -141,7 +141,7 @@ The various risks in the project are split into three categories.
 * Mitigation
   * Keep HTML tags the same unless there is a special need to change the tags.
   * Alert the testing team as soon as possible if a tag is changed so test scrips can be quickly updated.
-  * Work with a development buddy
+  * Work with a development buddy.
   * Include selenium tests in the continuous integration pipeline.
 
 
@@ -154,7 +154,7 @@ The various risks in the project are split into three categories.
   * Ensure key security features such as two-factor authentication are thoroughly tested.
   * Possibly investigate some software security testing tools.
   * Talk to professor and TA about how to test for software security.
-  * Security officer can help investigate and test for software security
+  * Security officer can help investigate and test for software security.
 
 
 ## Other Risks
