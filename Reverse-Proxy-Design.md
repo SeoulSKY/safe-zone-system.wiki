@@ -1,5 +1,5 @@
 # Overview
-The reverse proxy is responsible for proxying requests to backend services. Http requests between the client and the reverse proxy will be encrypted using TLS, while proxied requests to the other backend services through the reverse proxy will not be encrypted between the reverse proxy and the service.  
+The reverse proxy is responsible for proxying requests to backend services. HTTP requests between the client and the reverse proxy will be encrypted using TLS, while proxied requests to the other backend services through the reverse proxy will not be encrypted between the reverse proxy and the service.  
 
 The reverse proxy will proxy requests as follows:
 - `/auth/*` -> Keycloak
