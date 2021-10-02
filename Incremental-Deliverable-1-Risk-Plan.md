@@ -7,11 +7,11 @@ The various risks in the project are split into three categories.
 
 |               |      Severity     |    Probability    | 
 | ------------- | ----------------  | ----------------- | 
-|   Very Low    |  A minor risk that can easily be avoided or resolved quickly.                           |  Highly unlikely to occur     |  
-|     Low       |  A minor risk that may be avoided or resolved quickly.                                  |  Unlikely to occur            |    
-|    Medium     |  A risk that requires the team's attention and would require a team effort to resolve.  |  Likely to occur              |    
-|     High      |  A risk that would require a lot of time and team effort to resolve.                    |  Highly likely to occur       |
-|   Very High   |  A very high risk that requires significant time and team effort to resolve.            |  Almost guaranteed to occur   |   
+|   Very Low    |  A minor risk that can easily be avoided or resolved quickly                           |  Highly unlikely to occur     |  
+|     Low       |  A minor risk that may be avoided or resolved quickly                                  |  Unlikely to occur            |    
+|    Medium     |  A risk that requires the team's attention and would require a team effort to resolve  |  Likely to occur              |    
+|     High      |  A risk that would require a lot of time and team effort to resolve                    |  Highly likely to occur       |
+|   Very High   |  A very high risk that requires significant time and team effort to resolve            |  Almost guaranteed to occur   |   
 
 # Top 10 Risks
 ### The top 10 risks in terms of highest to lowest risk are found here https://bit.ly/39VatqN
