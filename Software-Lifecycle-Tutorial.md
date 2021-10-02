@@ -1,4 +1,6 @@
 # Overview
+* Software development takes place in a cycle which repeats every sprint(1 week)
+
 [[software-lifecycle-diagrams/Software-Lifecycle-Overview.drawio.png]]
 
 ## Requirements Gathering
