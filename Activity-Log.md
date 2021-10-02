@@ -1,5 +1,9 @@
 All members attended the meetings prior to the Incremental Deliverable 0 Presentation
 
+# New Activity Log
+
+[https://docs.google.com/spreadsheets/d/1-zFKeQRotqFAANiNSoDL-BZcbPAdxTmrE6iAeCVTNuI/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1-zFKeQRotqFAANiNSoDL-BZcbPAdxTmrE6iAeCVTNuI/edit?usp=sharing)
+
 # September 22-23
 
 ## Bathiya
