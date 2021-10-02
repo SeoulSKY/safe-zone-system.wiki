@@ -1,9 +1,5 @@
-# TODO 
-* Add architecture diagram image instead of link to DrawIO.
 
-***
-
-[Architecture Diagram](https://drive.google.com/file/d/1tsvXT_HNs26p8Bam5ZV5nuFxIJSBy3KI/view?usp=sharing)
+[[Architecture-Diagram.drawio]]
 
 # Services
 
@@ -18,7 +14,7 @@
 * Proxy content over HTTP and HTTPS.
   * Content between services will not need TLS as this service will encrypt content between the client and the web server. I.e. HTTP requests within the docker network will not be encrypted
 ### Technology
-* Docker.
+* Docker
 * Nginx.
 
 ## Content Management Service (CMS)
