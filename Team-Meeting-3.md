@@ -11,6 +11,7 @@
 * Sahngwoo
 * Spencer
 * Zack
+* Bathiya
 # Agenda
 * Review requirements
 * Decide which requirements will be implemented for 
