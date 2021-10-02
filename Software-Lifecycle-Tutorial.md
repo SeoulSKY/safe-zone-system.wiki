@@ -1,4 +1,4 @@
-#Overview
+# Overview
 [[software-lifecycle-diagrams/Software-Lifecycle-Overview.drawio.png]]
 
 ## Requirements Gathering
@@ -20,4 +20,4 @@
 [[software-lifecycle-diagrams/Software-Lifecycle-Deploy.drawio.png]]
 
 
-https://drive.google.com/file/d/1hp7Tx2K4h29AVYI6EIy4Z6JFxd4jZHIj/view?usp=sharing
+<!-- https://drive.google.com/file/d/1hp7Tx2K4h29AVYI6EIy4Z6JFxd4jZHIj/view?usp=sharing >
