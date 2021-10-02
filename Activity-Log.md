@@ -222,8 +222,8 @@ Fixing errors and adding to risk plan
 # October 1-2
 
 ## Bathiya
-* Tasks worked on:
-* Time Spent:
+* Tasks worked on: Formal review of Selenium tutorial
+* Time Spent: 27mins
 
 ## Emeka
 * Tasks worked on:
