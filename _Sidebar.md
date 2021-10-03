@@ -6,6 +6,7 @@
 - [Web Design](Web-Design)
 - [Mobile Design](Mobile-Design)
 - [Keycloak Design](Keycloak-Design)
+- [Project Directory Structure](Project-directory-structure)
 
 # Tutorials
 - [Git](Git-Tutorial)
