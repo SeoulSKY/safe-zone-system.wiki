@@ -1,9 +1,10 @@
-You can go [here](https://app.uizard.io/p/23335b9a) to use a demo of the GUI.
+#
+# Go [here](https://app.uizard.io/p/23335b9a) to use a demo of the GUI.
 
 Below are the drawn mockups used to create the digital mockups and demo.
 
-[[/gui-mockups/login.png|Mobile Login Screen]]
-[[/gui-mockups/login.png|Mobile Login Screen]]
-[[/gui-mockups/login.png|Mobile Login Screen]]
-[[/gui-mockups/login.png|Mobile Login Screen]]
-[[/gui-mockups/login.png|Mobile Login Screen]]
+[[/gui-mockups/signup-in.jpg|Signin and Signup Screens]]
+[[/gui-mockups/mib.jpg|Message in a bottle Screens]]
+[[/gui-mockups/contacts-all.jpg|Contacts Screens]]
+[[/gui-mockups/loginweb.png|Signin Screen]]
+[[/gui-mockups/signupweb.png|Signup Screen]]
