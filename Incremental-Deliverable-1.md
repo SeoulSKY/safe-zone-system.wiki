@@ -1,9 +1,9 @@
 # Overview
 * For the first Incremental Deliverable, we:
-  * Made tutorials for all of the major technologies
-  * Made a spike prototype on mail servers
-  * Set up the base projects for most micro services that will compose our software
-  * Created design and requirements
+  * Made tutorials for all of the major technologies we are using
+  * Made a spike prototype on mail servers and sending emails
+  * Set up the base projects for all of the currently planned micro services that will compose our software
+  * Created design, test plan, risk plan, and requirements documents
 
 # Links to Tasks Accomplished
 
