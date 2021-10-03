@@ -7,11 +7,17 @@
 
 # Links to Tasks Accomplished
 
+## Presentation
+
+[Presentation](https://docs.google.com/presentation/d/1O1kK17zJ5sffUBQa1jCBfqmv-IzDEfPLTEsxC4FGIiw/edit?usp=sharing)
+
+## Codebase
+
 Current Codebase
 
 [Smoke Tests](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Smoke-Tests)
 
-[Presentation](https://docs.google.com/presentation/d/1O1kK17zJ5sffUBQa1jCBfqmv-IzDEfPLTEsxC4FGIiw/edit?usp=sharing)
+## Documents
 
 [Requirements Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Requirements-Document)
 
@@ -19,7 +25,20 @@ Current Codebase
 
 [Test Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Test-Plan)
 
+[Top 10 Prioritized Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Prioritized-Risks)
+
 [Risk Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Risk-Plan)
+
+[Team Roles](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Team-Roles)
 
 [Lessons Learned](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Lessons-Learned)
 
+## Meetings
+
+### Team Meetings
+
+### Stakeholder Meetings
+
+## Plan For Incremental Deliverable 2
+
+[Incremental Deliverable 2 Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Plan)
