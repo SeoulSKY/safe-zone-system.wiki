@@ -2,5 +2,9 @@
 
 * Our plan for the second milestone is to:
   * Implement keycloak for authentication and user management
-  * Implement the basic message in a bottle system
-  * Implement some more advanced features in the message in a bottle system
+  * Implement and test the basic message in a bottle system
+  * Implement and test some more advanced features in the message in a bottle system
+  * Implement implement the basics of the safe plan creator
+  * Extend the build pipeline
+    * Get tests running on pipeline run
+    * Get code coverage reports running and publishing
