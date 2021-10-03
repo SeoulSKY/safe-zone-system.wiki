@@ -27,6 +27,7 @@ Current Codebase
 
 [Top 10 Prioritized Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Prioritized-Risks)
 
+
 [Risk Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Risk-Plan)
 
 [Team Roles](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Team-Roles)
@@ -37,7 +38,38 @@ Current Codebase
 
 ### Team Meetings
 
+* [Team Meeting 1](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Team-Meeting-1)
+* [Team Meeting 2](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Team-Meeting-2)
+* [Team Meeting 3](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Team-Meeting-3)
+
 ### Stakeholder Meetings
+
+* [Stakeholder Meeting 1](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Stakeholder-Meeting-1)
+* [Stakeholder Meeting 2](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Stakeholder-Meeting-2)
+
+### Formal Reviews
+
+* Bathiya
+  *
+* Emeka
+  *
+* Jeremie
+  *
+* Jorgen
+  *
+* Josh
+  *
+* Lucas
+  * 
+* Mark
+  *
+* Sanhgwoo
+  * 
+* Spencer
+  *
+* Zack
+  *
+
 
 ## Plan For Incremental Deliverable 2
 
