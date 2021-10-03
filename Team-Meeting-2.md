@@ -14,6 +14,7 @@
 * Decisions on the APIs and libraries that are still undecided
 * Review Incremental Deliverable 0 Presentation
 # Notes
-* Decided on several libraries/APIS those decisions are in the presentation
+* Decided on several libraries/APIS
+  * Putting the decisions  directly into the Incremental Deliverable 0 Presentation
 # Actions
-*
+* None
