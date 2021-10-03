@@ -19,4 +19,4 @@
 - [Software Lifecycle](Software-Lifecycle-Tutorial)
 
 # [Incremental Deliverables](Incremental-Deliverables)
-- [Incremental Deliverable 1](Incremental-Develirable-1)
+- [Incremental Deliverable 1](Incremental-Deliverable-1)
