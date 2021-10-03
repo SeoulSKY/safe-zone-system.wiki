@@ -5,7 +5,7 @@
   * Set up the base projects for all of the currently planned micro services that will compose our software
   * Created design, test plan, risk plan, and requirements documents
 
-# Links to Tasks Accomplished
+# Links to Stuff Done During The Deliverable
 
 ## Presentation
 
