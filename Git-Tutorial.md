@@ -108,8 +108,8 @@ changes from your branch to master.
 * Don’t capitalize first letter
 * No dot (.) at the end
 ## Body 
-* The body should include the issue number followed by the motivation for the change and
-contrast this with previous behaviour in present tense.
+* (Recommended) Have the motivation for the change and contrast this with previous behaviour in present tense.
+* (Required) Have Closes <issue number> at the bottom of the body so that the pull request is linked to the git issue.
 ## Workflow Steps
 * We would have three kinds of branches: 
   * The main branch
