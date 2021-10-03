@@ -5,7 +5,7 @@
   * Set up the base projects for most micro services that will compose our software
   * Created design and requirements
 
-# Links to Stuff Accomplished
+# Links to Tasks Accomplished
 
 [Presentation](https://docs.google.com/presentation/d/1O1kK17zJ5sffUBQa1jCBfqmv-IzDEfPLTEsxC4FGIiw/edit?usp=sharing)
 
@@ -16,3 +16,6 @@
 [Test Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Test-Plan)
 
 [Risk Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Risk-Plan)
+
+[Lessons Learned](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Lessons-Learned)
+
