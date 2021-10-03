@@ -255,7 +255,9 @@ Fixing errors and adding to risk plan
 
 ## Sahngwoo
 * Tasks worked on:
-* Time Spent:
+  * Editing Selenium tutorial
+  * Creating Detox tutorial
+* Time Spent: 4 hours
 
 ## Spencer
 * Tasks worked on:
