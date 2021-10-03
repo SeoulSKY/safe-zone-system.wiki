@@ -15,5 +15,8 @@
 - [Unit Test](Unit-Testing-Tutorial)
 - [Flask](Flask-Tutorial)
 - [React](React-Tutorial)
-- [Postgres](PostgreSQL-Tutorial)
+- [PostgreSQL](PostgreSQL-Tutorial)
 - [Software Lifecycle](Software-Lifecycle-Tutorial)
+
+# [Incremental Deliverables](Incremental-Deliverables)
+- [Incremental Deliverable 1](Incremental-Develirable-1)
