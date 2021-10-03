@@ -20,4 +20,5 @@
 	  # stuff like linting and openapi
 	  maybe ci stuff
 	test/
+  test/
 ```
