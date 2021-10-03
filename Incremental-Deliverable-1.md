@@ -1,4 +1,11 @@
-# Incremental Deliverable 1
+# Overview
+* For the first Incremental Deliverable, we:
+  * Made tutorials for all of the major technologies
+  * Made a spike prototype on mail servers
+  * Set up the base projects for most micro services that will compose our software
+  * Created design and requirements
+
+# Links to Stuff Accomplished
 
 [Presentation](https://docs.google.com/presentation/d/1O1kK17zJ5sffUBQa1jCBfqmv-IzDEfPLTEsxC4FGIiw/edit?usp=sharing)
 
