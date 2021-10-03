@@ -29,7 +29,7 @@ MIBS is short for "message in a bottle service". The MIBS will be responsible fo
 - The MIBS will verify user authentication through the use of OpenId Connect access tokens provided by Keycloak.
 
 ## API
-TODO link to api file
+[API File](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/blob/master/src/tools/api/openapi.yml)
 
 ## Database Schema
 [[MIBS-Database.drawio.png]]
