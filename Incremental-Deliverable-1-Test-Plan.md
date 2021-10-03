@@ -1,4 +1,4 @@
-# **Safe Zone Project Test Plan v1.02**
+# **Safe Zone Project Test Plan v1.03**
 
 ### Prepared by: Spencer Pilon (Test Lead)
 
@@ -34,7 +34,7 @@
 
 ### 1.1 Product
 
-The Safe Zone System is a system to support at-risk youth. The main system consists of and iOS app, and Android app, and a webpage. There is also an administrator page. Some features include: 
+The Safe Zone System is a system to support at-risk youth. The main system consists of an iOS app, an Android app, and a webpage. There is also an administrator page. Some features include: 
 
 - “Message in a bottle” system which users can use to create messages and schedule them to be sent if not cancelled.
 - Safe plan creator
@@ -45,7 +45,7 @@ The Safe Zone System is a system to support at-risk youth. The main system consi
 
 The purpose of this document is to:
 
-1. ensure that the product meets user requirement
+1. ensure that the product meets user requirements
 2. ensure the the product meets a high level of quality
 
 
@@ -76,25 +76,25 @@ Pair programming will be used:
 ### 3.1 Unit Testing
 - **Definition**: Testing for a unit of software. A unit is the smallest piece of code that can be encapsulated and used on its own. (e.g. functions/methods) React component tests will also be included in this category
 - **Participants**: Developers
-- **Methodology**: Tests will be written based on the low level design document(s). The function contract (pre-conditions, post-conditions, parameters, return value) should be considered when writing these tests. At least 1 test must be written for every function/method.
+- **Methodology**: Tests will be written using the technical requirements as a guide. Developers will write a unit test and ensure it fails before starting to write the code for the test.
 
 ### 3.2 Integration Testing
-- **Definition**: Testing of more than 1 modules together to ensure they still function as expected.
+- **Definition**: Testing of more than 1 module together to ensure they still function as expected. Testing of anything used together within a single microservice will be considered integration testing.
 - **Participants**: Testing Team
-- **Methodology**: Tests will be written based on the medium and high level design document(s).
+- **Methodology**: Tests will be written based design documentation at the microservice level.
 
 ### 3.3 System Testing
-- **Definition**: Testing of the entire system. 
+- **Definition**: Testing of the entire system, or more than one microservice at a time, to test end to end functionality of the software. 
 - **Participants**: Testing Team
-- **Methodology**: Tests will be written based on the architecture design document(s).
+- **Methodology**: Tests will be written based on the high and medium level architecture design document(s), and test matrices.
 
 ### 3.4 User Acceptance Testing
-- **Definition**: Testing which takes place after the system, integration, and unit testing have occured. The purpose is to ensure the user requirements have been met so that the software can be moved into the production environment.
+- **Definition**: Functional testing which takes place after the system, integration, and unit testing have occured. The purpose is to ensure the user requirements have been met so that the software can be moved into the production environment.
 - **Participants**: Testing Team, Stakeholder, End Users
-- **Methodology**: Acceptance testing for this project will mainly be automated in simulated environments. This will allow testing to be done as often as desired. Acceptance Testing with real users will be done as time and scheduling allows (Incremental Deliverables). Tests will be written based on the formal requirements, use cases, and process flow diagrams.
+- **Methodology**: Acceptance testing for this project will mainly be automated in simulated environments. This will allow testing to be done as often as desired. Acceptance Testing with real users will be done as time and scheduling allows (preferably after Incremental Deliverables). Tests will be written based on user requirements.
 
 ### 3.5 Performance Testing
-- **Definition**: Testing the speed of the application and its components. Testing the aplication under an expected normal load. Testing the application under extreme load.
+- **Definition**: Testing the speed of the application and its components, as well as checking resource usage (memory, disk, etc). Testing the aplication under an expected normal load. Testing the application under extreme load.
 - **Participants**: Testing Team
 - **Methodology**: Performance Testing was not initially considered for ID0. Will update. 
 
@@ -105,7 +105,8 @@ Pair programming will be used:
 
 ## 4.0 Hardware Requirements
 
-- Hardware will be needed to run tests (TBD)
+- A machine provided by the university to run all of the Docker containers
+- A machine provided by the university to run the Postgres database
 
 ## 5.0 Environment Requirements
  - Detox needs to be setup on a Mac (VM) for E2E testing of mobile apps (iOS and Android)
