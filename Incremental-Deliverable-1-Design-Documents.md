@@ -1,4 +1,4 @@
 # Design Documents
-[Architecture Overview](Architecture-Overview)
-[Reverse Proxy](Reverse-Proxy-Design)
-[MIBS](MIBS-Design)
+* [Architecture Overview](Architecture-Overview)
+* [Reverse Proxy](Reverse-Proxy-Design)
+* [MIBS](MIBS-Design)
