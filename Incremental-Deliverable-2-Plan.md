@@ -28,4 +28,5 @@
     * Design the safe plan creator
 * We think this will take between 100-140 hours between the team to accomplish. Our estimates should improve after doing more development and seeing what we are capable of doing
 * Out priority will be on ensuring that the stuff that actually makes it into the software is high quality and well tested before implementing too much without a lot of testing
+
 [GUI Mockups](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/GUI-Design-Mockups)
