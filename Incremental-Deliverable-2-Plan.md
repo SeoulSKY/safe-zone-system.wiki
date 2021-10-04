@@ -18,3 +18,5 @@
     * Get tests running on pipeline run
     * Get code coverage reports running and publishing
     * Create a code owners file to help with PRs
+
+[GUI Mockups](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/GUI-Design-Mockups)
