@@ -49,4 +49,3 @@
 
 # Actions
 * Project manager create requirements document
-*
