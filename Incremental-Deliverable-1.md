@@ -1,4 +1,5 @@
 # Overview
+* For our minimum viable product, we need a lot of different systems to be set up. So we focused our first incremental deliverable on all the setup and infrastructure required so we can start developing and testing the system in for the next Incremental Deliverable.
 * For the first Incremental Deliverable, we:
   * Made tutorials for all of the major technologies we are using
   * Made a spike prototype on mail servers and sending emails
