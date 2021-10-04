@@ -79,4 +79,5 @@
 * Users must be able to delete contacts to send "messages in bottles" to
 
 # Derived Requirements
+* [Reverse Proxy Derived Requirements](Reverse-Proxy-Design)
 * [MIBS Derived Requirements](MIBS-Design#technical-requirements)
