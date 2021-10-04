@@ -1,6 +1,7 @@
 # Plan
 
 * We're not entirely sure how much we'll be able to get done in 2 weeks before the next ID.
+* [Here's a list of requirements we are targeting for ID 2](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Target-Requirements)
 * Our current plan for the second milestone is to work on:
   * Implement keycloak for authentication and user management(mini-milestone 1)
     * Create an API that can be used by other authentication tokens
