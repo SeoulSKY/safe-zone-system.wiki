@@ -3,12 +3,12 @@
 ## Date
 * October 1st
 ## Length
-*
+* 30 minutes
 ## Participants
-* Jeremie(Notetaker, Reviewer)
-* Jorgen(Reviewer)
-* Lucas(Reader, Reviewer)
-* Zack(Author)
+* Jeremie(notetaker, reviewer)
+* Jorgen(reviewer)
+* Lucas(reader, reviewer)
+* Zack(author)
 ## Agenda
 * Design Documents
   * Does this follow good coding standards?
