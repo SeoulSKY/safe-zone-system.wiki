@@ -18,7 +18,9 @@
 * Want to use node version 16
 * Tag docker images with the timestamp
 * Tag to differentiate between the incremental deliverable and main branches
+* will need to push them to the
 * Add the newly added projects to the linting and docker build
 * Squash all the testing commits before merging
+* Finish setting up the webbooks to push to our discord server
 # Actions
 * None
