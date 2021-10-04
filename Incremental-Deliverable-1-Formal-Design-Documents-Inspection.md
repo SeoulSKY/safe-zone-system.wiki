@@ -4,12 +4,12 @@
 ## Date
 * September 28th
 ## Length
-* 45 minutess
+* 45 minutes
 ## Participants
 * Emeka(reviewer)
 * Jeremie(notetaker, reviewer)
 * Jorgen(author)
-* Mark(reader)
+* Mark(reader, reviewer)
 * Sahngwoo(reviewer)
 * Spencer(reviewer)
 ## Agenda
