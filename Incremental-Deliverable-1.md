@@ -62,13 +62,13 @@ Current Codebase
 * Emeka
   * [Formal CI/CD Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-CI-CD-Pipeline-Formal-Inspection)
 * Jeremie
-  * [Formal Requirements Document Inspection]()
+  * [Formal Requirements Document Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Formal-Requirements-Document-Inspection)
 * Jorgen
   * [Formal Design Documents Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Formal-Design-Documents-Inspection)
 * Josh
-  * [Formal Mailserver Prototype and Development Inspection]()
+  * [Formal Mail Server Prototype and Development Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-SMPT-and-Postgres-Formal-Inspection)
 * Lucas
-  * [Formal Website Base Inspection]()
+  * [Formal Website Base Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Formal-Website-Base-Code-Review-Inspection)
 * Mark
   * [Formal CMS Base Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Formal-CMS-Base-Code-Review-Inspection)
 * Sanhgwoo
