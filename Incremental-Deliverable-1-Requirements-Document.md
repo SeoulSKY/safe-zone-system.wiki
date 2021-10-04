@@ -77,3 +77,6 @@
 * Users must be able to save contacts to send "messages in bottles" to
 * Users must be able to update contacts to send "messages in bottles" to
 * Users must be able to delete contacts to send "messages in bottles" to
+
+# Derived Requirements
+* [MIBS Derived Requirements](MIBS-Design#technical-requirements)
