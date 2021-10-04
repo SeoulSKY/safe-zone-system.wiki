@@ -18,7 +18,7 @@
 
 [Current Codebase](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/tree/ID1)
 
-[CI Codebase](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/tree/ID1-ciworkflow)
+[CI Codebase](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/tree/ID1-ciworkflow-1)
 
 [Smoke Tests](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Smoke-Tests)
 
