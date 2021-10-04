@@ -5,10 +5,10 @@
 ## Length
 *  45 minutes
 ## Participants
-* Jeremie(Notetaker, Reviewer)
-* Jorgen(Reader, Reviewer)
-* Mark(Author)
-* Sahngwoo(Reviewer)
+* Jeremie(notetaker, reviewer)
+* Jorgen(reader, reviewer)
+* Mark(author)
+* Sahngwoo(reviewer)
 ## Agenda
 * Design Documents
   * Does this follow good coding standards?
