@@ -1,3 +1,3 @@
 # Lessons Learned
 1. GitHub Wiki is not a good place to store the activity log. When multiple people are editing the same page, only the person that submits is first changes are saved. Everyone else has to refresh the page(which removes their changes) and resubmit their changes.
-2. Start development earlier 
+2. Start development earlier. It was kind of unavoidable due to a large amount of our developers being new to the technologies we are using, but for future deliverables we definitely want to get started a lot earlier with actually writing code.
