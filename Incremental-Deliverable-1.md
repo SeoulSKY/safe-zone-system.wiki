@@ -2,6 +2,7 @@
 * For the first Incremental Deliverable, we:
   * Made tutorials for all of the major technologies we are using
   * Made a spike prototype on mail servers and sending emails
+  * Set up a basic CI/CD pipeline
   * Set up the base projects for all of the currently planned micro services that will compose our software
   * Created design, test plan, risk plan, and requirements documents
 
@@ -29,6 +30,8 @@ Current Codebase
 
 [GUI Mockups](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/GUI-Design-Mockups)
 
+[Tutorials](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Tutorials)
+
 [Test Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Test-Plan)
 
 [Top 10 Prioritized Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Prioritized-Risks)
@@ -55,26 +58,25 @@ Current Codebase
 ### Formal Reviews
 
 * Bathiya
-  *
+  * [Formal Risk Plan Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Formal-Risk-Plan-Inspection)
 * Emeka
-  *
+  * [Formal CI/CD Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-CI-CD-Pipeline-Formal-Inspection)
 * Jeremie
-  *
+  * [Formal Requirements Document Inspection]()
 * Jorgen
-  *
+  * [Formal Design Documents Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Formal-Design-Documents-Inspection)
 * Josh
-  *
+  * [Formal Mailserver Prototype and Development Inspection]()
 * Lucas
-  * 
+  * [Formal Website Base Inspection]()
 * Mark
-  *
+  * [Formal CMS Base Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Formal-CMS-Base-Code-Review-Inspection)
 * Sanhgwoo
-  * 
+  * [Formal Selenium Tutorial Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Formal-Selenium-Tutorial-Inspection)
 * Spencer
-  *
+  * [Formal Test Plan Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Formal-Test-Plan-Inspection)
 * Zack
-  *
-
+  * [Formal React Native Base Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Formal-React-Native-Base-Code-Review-Inspection)
 
 ## Plan For Incremental Deliverable 2
 
