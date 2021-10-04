@@ -24,4 +24,4 @@
 
 #Misc
 - [Glossary](Glossary)
-- [Time Tracking]()
+- [Activity Log](Activity-Log)
