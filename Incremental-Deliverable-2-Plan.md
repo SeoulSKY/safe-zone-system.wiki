@@ -11,7 +11,7 @@
     * Can schedule messages to be sent
     * Can send messages immediately
     * Can send basic messages to emails
-    * Can send basic messages though push request to other users of the app
+    * Can send basic messages though push notification to other users of the app
   * Implement and test some more advanced features in the message in a bottle system(mini-milestone 3)(time permitting)(blocked by mini-milestone 2)
     * Can send pictures in messages sent
   * Investments in testability (mini-milestone 4)
