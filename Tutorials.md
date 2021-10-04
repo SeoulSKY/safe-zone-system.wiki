@@ -1,6 +1,6 @@
 # Tutorials
 
-[Git](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/wiki/Git-Tutorial)
+[Git](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Git-Tutorial)
 
 [GitHub](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/GitHub-Tutorial)
 
