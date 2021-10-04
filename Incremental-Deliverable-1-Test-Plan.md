@@ -26,6 +26,8 @@
 
 ### [7.0 Testing Matrices](#70-testing-matrices-1)
 
+### [8.0 Planned Tests/Testability Investments](#80-planned-teststestability-investments-1)
+
 ***
 
 ## 1.0 Introduction
@@ -116,6 +118,12 @@ Pair programming will be used:
 - Tests will be run every time code is pushed to the repository
 
 ## 7.0 Testing Matrices
-
 - [Acceptance Testing Matrix](https://docs.google.com/spreadsheets/d/1pbILzEeITdXSuC8FOddj2P8aPmZWTQJq3ALL2ogDIkE/edit?usp=sharing)
 - Further testing matrices are planned for the next incremental deliverable
+
+## 8.0 Planned Tests/Testability Investments
+
+The below items are planned to be implemented for ID2:
+- Detox still needs to be set up on a university computer (a Mac) so that end-to-end testing can be done
+- This project uses microservices which allows us to not have to test everything together all at once, instead being able to test individual components independently.
+- Logging frameworks need to be researched and added to the project
