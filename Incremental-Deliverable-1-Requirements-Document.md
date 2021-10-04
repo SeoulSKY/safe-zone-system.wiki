@@ -59,6 +59,7 @@
 * Users must be able to have multiple "messages in bottles" at the same time
 
 ### Sending Requirements
+* Users must be able to immediately send "message in a bottle"
 * Users must be able to schedule a time for the "message in a bottle" to be sent.
 * Users must be able to send a "message in a bottle" to multiple different recipients
 * Users must be able to send "message in a bottle" to email addresses
