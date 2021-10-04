@@ -19,6 +19,10 @@ Current Codebase
 
 ## Documents
 
+[Glossary](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Glossary)
+
+[Activity Log](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Activity-Log)
+
 [Requirements Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Requirements-Document)
 
 [Design Documents](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Design-Documents)
