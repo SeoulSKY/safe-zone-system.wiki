@@ -24,4 +24,4 @@
 
 # Misc
 - [Glossary](Glossary)
-- [Activity Log](Activity-Log)
+- [Activity Log](Incremental-Deliverable-1-Activity-Log)
