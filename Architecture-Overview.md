@@ -120,9 +120,9 @@
 * FCM
 * Third party service.
 
-## SMS
+## SMS/MMS
 ### Responsibilities
-* Provide SMS message for MIBs.
+* Provide SMS/MMS message for MIBs.
 ### Technology
 * Unknown, need to discuss with stakeholder about cost. 
 * Third party service.
