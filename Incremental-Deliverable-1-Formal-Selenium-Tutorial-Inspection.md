@@ -3,9 +3,9 @@
 # Length
 * 30 minutes
 # Participants
-* Bathiya(Reader, Reviewer)
-* Jeremie(Notetaker, Reviewer)
-* Sahngwoo(Author)
+* Bathiya(reader, reviewer)
+* Jeremie(notetaker, reviewer)
+* Sahngwoo(author)
 # Agenda
 * Is there anything incorrect in this tutorial?
 * How could this tutorial be improved?
