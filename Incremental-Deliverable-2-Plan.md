@@ -1,6 +1,7 @@
 # Plan
 
-* Our plan for the second milestone is to:
+* We're not entirely sure how much we'll be able to get done in 2 weeks before the next ID.
+* Our current plan for the second milestone is to work on:
   * Implement keycloak for authentication and user management(mini-milestone 1)
     * Create an API that can be used by other authentication tokens
     * Create account creation pages
@@ -10,15 +11,20 @@
     * Can send messages immediately
     * Can send basic messages to emails
     * Can send basic messages though push request to other users of the app
-  * Implement and test some more advanced features in the message in a bottle system(mini-milestone 3)(blocked by mini-milestone 2)
+  * Implement and test some more advanced features in the message in a bottle system(mini-milestone 3)(time permitting)(blocked by mini-milestone 2)
     * Can send pictures in messages sent
-  * Implement the basics of the safe plan creator(mini-milestone 4)
-    * Create ability for administrators to create, edit and delete a list of trigger behaviours
-  * Investments in testability (mini-milestone 5)
+  * Investments in testability (mini-milestone 4)
     * Setting up logging and logging levels
-  * Extend the CI/CD pipeline (mini-milestone 6)
+  * Extend the CI/CD pipeline (mini-milestone 5)
     * Get tests running on pipeline run
     * Get code coverage reports running and publishing
     * Create a code owners file to help with PRs
+  * Creating and updating documents(mini-milestone 6)
+    * Requirements and design as things change with the stakeholder
+    * Risk plan with updated risks
+    * Creating security risk plans
+  * Implement the basics of the safe plan creator(mini-milestone 7)
+    * Requirement gathering
+    * Design the safe plan creator
 
 [GUI Mockups](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/GUI-Design-Mockups)
