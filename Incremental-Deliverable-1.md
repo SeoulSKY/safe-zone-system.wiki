@@ -3,7 +3,7 @@
 * For the first Incremental Deliverable, we:
   * Made tutorials for all of the major technologies we are using
   * Made a spike prototype on mail servers and sending emails
-  * Set up a basic CI/CD pipeline(on a separate branch to keep pushing and adding stuff without stopping all other progress)
+  * Set up a basic CI/CD pipeline(on a separate branch to keep pushing and adding to it, without stopping all other progress in setting up base projects)
   * Set up the base projects for all of the currently planned micro services that will compose our software
     * The web one wasn't finished in time to manually verify that it is working to make it into ID 1
   * Created design, test plan, risk plan, and requirements documents
