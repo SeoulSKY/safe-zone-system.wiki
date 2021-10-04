@@ -24,9 +24,7 @@
 
 ### [6.0 Test Schedule](#60-test-schedule-1)
 
-### [7.0 Features to be Tested](#70-features-to-be-tested-1)
-
-### [8.0 Features not to be Tested](#80-features-not-to-be-tested-1)
+### [7.0 Testing Matrix](#70-testing-matrix-1)
 
 ***
 
@@ -105,6 +103,7 @@ Pair programming will be used:
 
 ## 4.0 Hardware Requirements
 
+- A Mac for building the iOS version of the application
 - A machine provided by the university to run all of the Docker containers
 - A machine provided by the university to run the Postgres database
 
@@ -116,9 +115,6 @@ Pair programming will be used:
 ## 6.0 Test Schedule
 - Tests will be run every time code is pushed to the repository
 
-## 7.0 Features to be Tested
+## 7.0 Testing Matrix
 
-- See the [Requirements Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Requirements-Document).
-
-## 8.0 Features not to be Tested
-- None
+- [Acceptance Testing Matrix](https://docs.google.com/spreadsheets/d/1pbILzEeITdXSuC8FOddj2P8aPmZWTQJq3ALL2ogDIkE/edit?usp=sharing). 
