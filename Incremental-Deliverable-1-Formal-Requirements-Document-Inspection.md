@@ -3,16 +3,16 @@
 ## Document
 [Incremental Deliverable 1 Requirements Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Requirements-Document)
 ## Date
-* 2021-09-20
+* September 20th
 ## Length
-* 0.75h
+* 0.75 hours
 ## Participants
-* Jeremie
-* Emeka
-* Jorgen (note taker, reader)
-* Josh
-* Lucas
-* Spencer
+* Jeremie(author)
+* Emeka(reviewer)
+* Jorgen(note taker, reader, reviewer)
+* Josh(reviewer)
+* Lucas(reviewer)
+* Spencer(reviewer)
 ## Agenda
 * General Requirements
   * Are there any requirements missing?
@@ -34,7 +34,7 @@
 * Add CRUD for templates, admin, other things that are created also.
 * Discuss with stakeholder about immediately sending out messages to recipients that they are entering a potentially unsafe system. 
 
-### Review 2
+### Follow Up Review
 * Clarify with stakeholder how new admins should be added.
 * Run 2FA past stakeholder.
 * Add requirement to create and edit personal verification questions.
