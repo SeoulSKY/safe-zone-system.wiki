@@ -1,5 +1,7 @@
 # Requirements
 
+* All requirements gathered by talking with the stakeholder this deliverable
+
 # Non-Functional Requirements
 
 ## General Requirements
@@ -7,13 +9,16 @@
 * The software must be available as an iOS App
 * The software must be available as a Website
 * The software must have an 99% uptime
+* The software must support at minimum 1000 daily users
 
 # Functional Requirements
 
 ## App Requirements
-* **The mobile app must cache relevant information**
-* **The mobile app must indicate if it is in offline mode**
-* **The mobile app must used cached data if an internet connection is not available**
+* The mobile app must cache relevant information
+* The mobile app must indicate if it is in offline mode
+* The mobile app must used cached data if an internet connection is not available
+* The mobile app must allow for the creation of message in a bottle in offline mode
+* The mobile app must send any message in a bottle to the server upon reconnecting to the internet
 
 ## User Requirements
 * Users must be able to create accounts
