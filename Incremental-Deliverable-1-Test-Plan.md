@@ -24,7 +24,7 @@
 
 ### [6.0 Test Schedule](#60-test-schedule-1)
 
-### [7.0 Testing Matrix](#70-testing-matrix-1)
+### [7.0 Testing Matrices](#70-testing-matrices-1)
 
 ***
 
@@ -115,6 +115,7 @@ Pair programming will be used:
 ## 6.0 Test Schedule
 - Tests will be run every time code is pushed to the repository
 
-## 7.0 Testing Matrix
+## 7.0 Testing Matrices
 
-- [Acceptance Testing Matrix](https://docs.google.com/spreadsheets/d/1pbILzEeITdXSuC8FOddj2P8aPmZWTQJq3ALL2ogDIkE/edit?usp=sharing). 
+- [Acceptance Testing Matrix](https://docs.google.com/spreadsheets/d/1pbILzEeITdXSuC8FOddj2P8aPmZWTQJq3ALL2ogDIkE/edit?usp=sharing)
+- Further testing matrices are planned for the next incremental deliverable
