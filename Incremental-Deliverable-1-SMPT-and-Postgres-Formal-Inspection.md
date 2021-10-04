@@ -1,5 +1,6 @@
 # PRs
-#
+* [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/pull/40](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/pull/40)
+* [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/pull/32](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/pull/32)
 # Date
 * October 3rd
 # Length
