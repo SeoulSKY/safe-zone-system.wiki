@@ -5,12 +5,12 @@
 ## Length
 * 1.5 hours
 ## Participants
-* Bathiya(Author)
-* Emeka(Reviewer)
-* Jeremie(Reviewer, Notetakers)
-* Jorgen(Reader)
-* Sahngwoo(Reviewer)
-* Spencer(Reviewer)
+* Bathiya(author)
+* Emeka(reviewer)
+* Jeremie(notetaker, reviewer)
+* Jorgen(reader, reviewer)
+* Sahngwoo(reviewer)
+* Spencer(reviewer)
 
 ## Agenda
 * Individual Risk
