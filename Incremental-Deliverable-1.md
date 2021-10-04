@@ -85,3 +85,6 @@
 ## Plan For Incremental Deliverable 2
 
 [Incremental Deliverable 2 Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Plan)
+
+## Disclaimer 
+The links on this page are to the master copies of the documents.
