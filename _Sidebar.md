@@ -21,7 +21,8 @@
 
 # [Incremental Deliverables](Incremental-Deliverables)
 - [Incremental Deliverable 1](Incremental-Deliverable-1)
+- [Incremental Deliverable 2](Incremental-Deliverable-2)
 
 # Misc
 - [Glossary](Glossary)
-- [Activity Log](Incremental-Deliverable-1-Activity-Log)
+- [Activity Log](Incremental-Deliverable-2-Activity-Log)
