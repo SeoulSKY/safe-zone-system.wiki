@@ -10,8 +10,6 @@ This project is a work in progress. We are constantly learning and improving. Fe
 
 # Other
 
-[Activity Log](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Activity-Log)
-
 [Meetings](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Meetings)
 
 [Tutorials](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Tutorials)
