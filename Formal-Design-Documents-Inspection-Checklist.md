@@ -1,6 +1,6 @@
 # Formal Design Documents Inspection Checklist
 ```
-## PR
+## Document
 *
 ## Date
 *
