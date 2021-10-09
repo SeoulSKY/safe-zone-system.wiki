@@ -33,8 +33,6 @@
 * Create some more use cases with wireframe
   * Handle error cases
 * Ensure that our development is sustainable
-* Contact "Bernath, Cary" bernath@usask.ca
-* AWS free tier or education tier
 * Dealing with people not contributing enough
   * Possibly remind team to get stuff done
   * Asynchronous standups
@@ -43,3 +41,6 @@
     * Can put them on low risk tasks
   * Pair programming
   * Ensure to spread knowledge
+# Action Items
+* Investigate AWS free tier or education tier
+* Otherwise Contact "Bernath, Cary" bernath@usask.ca for setting up ressources
