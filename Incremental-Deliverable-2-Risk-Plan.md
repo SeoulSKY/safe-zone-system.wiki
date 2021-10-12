@@ -14,7 +14,7 @@ The various risks in the project are split into three categories.
 |   Very High   |  A very high risk that requires significant time and team effort to resolve            |  Almost guaranteed to occur   |   
 
 # Top 10 Risks
-### The top 10 risks in terms of highest to lowest risk are found here https://bit.ly/39VatqN
+### The top 10 risks in terms of highest to lowest risk are found here [here](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Prioritized-Risks)
 
 ## Group Member Risks
 ### Risk 1: Team members may withdraw from the class.
