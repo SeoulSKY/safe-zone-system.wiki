@@ -1,4 +1,3 @@
-# Unit Testing Tutorial
 
 ### Definitions
 
