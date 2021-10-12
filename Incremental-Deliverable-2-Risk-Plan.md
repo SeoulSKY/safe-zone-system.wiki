@@ -102,6 +102,19 @@ The various risks in the project are split into three categories.
   * Using spike prototypes to familiarize oneself with the technologies being used.
   * Discuss and get help from the TA on the technologies being used.
 
+### Risk 7: Group members may be unable to contribute as much due to the Midterm season and the Thanksgiving holiday
+* Probability: Very High
+* Severity: High
+
+**Solutions:**
+* Mitigation
+  * Assign tasks to group members with a deadline so they are sure to get work done.
+  * Let group members know ahead of time if other commitments may arise.
+* Contingency Plan
+  * Group members working in a similar field can assist or take over tasks that need to are done.
+
+
+
 ## Development Technologies Risks
 ### Risk 1: Problems with user authentication using Keycloak
 * Probability: Very High
@@ -121,6 +134,16 @@ The various risks in the project are split into three categories.
   * Have a dedicated security officer to investigate security issues as well as maintain software security.
   * Security officer will work with developers and testers to make sure the software is secure.
   * Get help from the TA on the security concerns.
+
+### Risk 3: Errors with MIBS (potentially not sending messages correctly or has bugs).
+* Probability: Medium
+* Severity: High
+
+**Solutions:**
+* Mitigation
+  * Throughroughly test the MIB system with multiple test cases through manual UI tests and test scripts
+  * Have formal reviews of the MIBS codebase and the test cases.
+
 
 ## Testing / Testing Technologies Risks
 ### Risk 1: Poor testing/ Lack of adequate testing
