@@ -111,7 +111,7 @@ Steps to execute:
 3. Select a valid Title with a message
 4. Select time to send the message 
 5. Press save to send at the requested time
-6. Repeat the above steps for multiple times as needed
+6. Repeat the above steps multiple times as needed
 
 Expected Result:
 - Emails will be sent to the recipient email at the requested time 
@@ -159,6 +159,46 @@ Expected Result:
 
 Post-Conditions:
 - The message is now removed from the scheduled tab
+
+Actual Result:
+- N/A
+
+Pass/Fail:
+- Fail
+
+---
+
+## 005: 
+
+Description: The user arranges multiple MIB emails but only want to cancel a specific one
+
+Pre-Conditions: 
+- User has an account 
+- User is currently logged out
+- Device has an internet connection 
+- User has already arranged multiple messages to be sent at a specified time
+- The specified time has not yet passed (There is still time until the messages are arranged to be sent)
+
+Test Data: 
+- Valid receiver email address
+- Time selected to send message
+
+Steps to execute:
+1. Open app/navigate to MIB email page 
+2. Enter the valid email address of the recipient
+3. Select a valid Title with a message
+4. Select time to send the message 
+5. Press save to send at the requested time
+6. Repeat the above steps multiple times as needed
+7. User navigates to scheduled tab
+8. User clicks the cancel button and confirms to delete a specific arranged message in bottle
+
+Expected Result:
+- The specified message will not be sent to the recipient email at the requested time 
+- The other arranged messages will be sent unless they too get canceled
+
+Post-Conditions:
+- The message selected to delete is now removed from the scheduled tab
 
 Actual Result:
 - N/A
