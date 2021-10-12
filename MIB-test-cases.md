@@ -18,9 +18,9 @@ Pass/Fail:
 
 ---
 
-## 001: Log In Success
+## 001: 
 
-Description: Users logs into their account successfully
+Description: User arranges MIB to be sent at a specified time
 
 Pre-Conditions: 
 - User has an account 
@@ -28,20 +28,23 @@ Pre-Conditions:
 - Device has an internet connection 
 
 Test Data: 
-- Valid user email address
-- Valid user password
+- Valid receiver email address
 
 Steps to execute:
-1. Open app/navigate to login page
-2. Enter email address
-3. Enter password
-4. Click/tap Login Button
+1. Open app/navigate to MIB email page 
+2. Enter the valid email address of the recipient
+3. Select a valid Title with a message
+4. Select a valid time to send a message
+5. Press save to send
 
 Expected Result:
-- Login Success
+- An email will be sent to the recipient email at the requested time 
+- Message was not sent to spam or blocked by recipient email
+- The email will contain the correct title and message
 
 Post-Conditions:
-- User is now logged into their account
+- The scheduled message is sent and received by the recipient email
+- The message is now removed from the scheduled tab
 
 Actual Result:
 - N/A
@@ -51,9 +54,9 @@ Pass/Fail:
 
 ---
 
-## 002: Log In Failure (Invalid password)
+## 002: 
 
-Description: User enters the wrong password and fails to log into their account
+Description: User arranges MIB to be sent immediately
 
 Pre-Conditions: 
 - User has an account 
@@ -61,21 +64,23 @@ Pre-Conditions:
 - Device has an internet connection 
 
 Test Data: 
-- Valid user email address
-- Invalid user password
+- Valid receiver email address
 
 Steps to execute:
-1. Open app/navigate to login page
-2. Enter email address
-3. Enter password
-4. Click/tap Login Button
+1. Open app/navigate to MIB email page 
+2. Enter the valid email address of the recipient
+3. Select a valid Title with a message
+4. Select time to send the message immediately
+5. Press save to send
 
 Expected Result:
-- Login Failure
+- An email will be sent to the recipient email at the requested time 
+- Message was not sent to spam or blocked by recipient email
+- The email will contain the correct title and message
 
 Post-Conditions:
-- User is given a message about why the login failed
-- User remains on the login screen
+- The scheduled message is sent and received by the recipient email
+- The message is now removed from the scheduled tab.
 
 Actual Result:
 - N/A
