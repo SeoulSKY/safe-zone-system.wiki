@@ -24,7 +24,7 @@ Description: Users logs into their account successfully
 
 Pre-Conditions: 
 - User has an account 
-- User is currently logged out
+- User is currently logged in
 - Device has an internet connection 
 
 Test Data: 
@@ -57,7 +57,7 @@ Description: User enters the wrong password and fails to log into their account
 
 Pre-Conditions: 
 - User has an account 
-- User is currently logged out
+- User is currently logged in
 - Device has an internet connection 
 
 Test Data: 
@@ -91,7 +91,7 @@ Description: User tries to login without having signed up
 
 Pre-Conditions: 
 - User doesn't have an account 
-- User is currently logged out
+- User is currently logged in
 - Device has an internet connection 
 
 Test Data: 
@@ -126,7 +126,7 @@ Description: User arranges MIB to be sent at a specified time
 
 Pre-Conditions: 
 - User has an account 
-- User is currently logged out
+- User is currently logged in
 - Device has an internet connection 
 
 Test Data: 
@@ -163,7 +163,7 @@ Description: User arranges MIB to be sent immediately
 
 Pre-Conditions: 
 - User has an account 
-- User is currently logged out
+- User is currently logged in
 - Device has an internet connection 
 
 Test Data: 
@@ -200,7 +200,7 @@ Description: User arranges multiple mib to be sent at different times
 
 Pre-Conditions: 
 - User has an account 
-- User is currently logged out
+- User is currently logged in
 - Device has an internet connection 
 
 Test Data: 
@@ -238,7 +238,7 @@ Description: User cancels MIB to be sent
 
 Pre-Conditions: 
 - User has an account 
-- User is currently logged out
+- User is currently logged in
 - Device has an internet connection 
 - User has already arranged a message to be sent at a specified time
 - The specified time has not yet passed (There is still time until the message in bottle is arranged to be sent)
@@ -276,10 +276,194 @@ Description: The user arranges multiple MIB emails but only want to cancel a spe
 
 Pre-Conditions: 
 - User has an account 
-- User is currently logged out
+- User is currently logged in
 - Device has an internet connection 
 - User has already arranged multiple messages to be sent at a specified time
 - The specified time has not yet passed (There is still time until the messages are arranged to be sent)
+
+Test Data: 
+- Valid receiver email address
+- Time selected to send message
+
+Steps to execute:
+1. Open app/navigate to MIB email page 
+2. Enter the valid email address of the recipient
+3. Select a valid Title with a message
+4. Select time to send the message 
+5. Press save to send at the requested time
+6. Repeat the above steps multiple times as needed
+7. User navigates to scheduled tab
+8. User clicks the cancel button and confirms to delete a specific arranged message in bottle
+
+Expected Result:
+- The specified message will not be sent to the recipient email at the requested time 
+- The other arranged messages will be sent unless they too get canceled
+
+Post-Conditions:
+- The message selected to delete is now removed from the scheduled tab
+
+Actual Result:
+- N/A
+
+Pass/Fail:
+- Fail
+
+---
+## 006: 
+
+Description: The user tries to send an email to an invalid email recipient
+Pre-Conditions: 
+- User has an account 
+- User is currently logged in
+- Device had an internet connection when logging in to the app but has now gone offline
+
+Test Data: 
+- Valid receiver email address
+- Time selected to send message
+
+Steps to execute:
+1. Open app/navigate to MIB email page 
+2. Enter the valid email address of the recipient
+3. Select a valid Title with a message
+4. Select time to send the message 
+5. Press save to send at the requested time
+6. Repeat the above steps multiple times as needed
+7. User navigates to scheduled tab
+8. User clicks the cancel button and confirms to delete a specific arranged message in bottle
+
+Expected Result:
+- The specified message will not be sent to the recipient email at the requested time 
+- The other arranged messages will be sent unless they too get canceled
+
+Post-Conditions:
+- The message selected to delete is now removed from the scheduled tab
+
+Actual Result:
+- N/A
+
+Pass/Fail:
+- Fail
+
+---
+
+## 007: 
+
+Description: The user tries to send messages with an empty body
+Pre-Conditions: 
+- User has an account 
+- User is currently logged in
+- Device had an internet connection when logging in to the app but has now gone offline
+
+Test Data: 
+- Valid receiver email address
+- Time selected to send message
+
+Steps to execute:
+1. Open app/navigate to MIB email page 
+2. Enter the valid email address of the recipient
+3. Select a valid Title with a message
+4. Select time to send the message 
+5. Press save to send at the requested time
+6. Repeat the above steps multiple times as needed
+7. User navigates to scheduled tab
+8. User clicks the cancel button and confirms to delete a specific arranged message in bottle
+
+Expected Result:
+- The specified message will not be sent to the recipient email at the requested time 
+- The other arranged messages will be sent unless they too get canceled
+
+Post-Conditions:
+- The message selected to delete is now removed from the scheduled tab
+
+Actual Result:
+- N/A
+
+Pass/Fail:
+- Fail
+
+---
+
+## 008: 
+
+Description: The user goes offline and tries to send a message in a bottle
+Pre-Conditions: 
+- User has an account 
+- User is currently logged out
+- Device had an internet connection when logging in to the app but has now gone offline
+
+Test Data: 
+- Valid receiver email address
+- Time selected to send message
+
+Steps to execute:
+1. Open app/navigate to MIB email page 
+2. Enter the valid email address of the recipient
+3. Select a valid Title with a message
+4. Select time to send the message 
+5. Press save to send at the requested time
+6. Repeat the above steps multiple times as needed
+7. User navigates to scheduled tab
+8. User clicks the cancel button and confirms to delete a specific arranged message in bottle
+
+Expected Result:
+- The specified message will not be sent to the recipient email at the requested time 
+- The other arranged messages will be sent unless they too get canceled
+
+Post-Conditions:
+- The message selected to delete is now removed from the scheduled tab
+
+Actual Result:
+- N/A
+
+Pass/Fail:
+- Fail
+
+---
+
+## 009: 
+
+Description: The user goes offline and tries to send a message in a bottle
+Pre-Conditions: 
+- User has an account 
+- User is currently logged out
+- Device had an internet connection when logging in to the app but has now gone offline
+
+Test Data: 
+- Valid receiver email address
+- Time selected to send message
+
+Steps to execute:
+1. Open app/navigate to MIB email page 
+2. Enter the valid email address of the recipient
+3. Select a valid Title with a message
+4. Select time to send the message 
+5. Press save to send at the requested time
+6. Repeat the above steps multiple times as needed
+7. User navigates to scheduled tab
+8. User clicks the cancel button and confirms to delete a specific arranged message in bottle
+
+Expected Result:
+- The specified message will not be sent to the recipient email at the requested time 
+- The other arranged messages will be sent unless they too get canceled
+
+Post-Conditions:
+- The message selected to delete is now removed from the scheduled tab
+
+Actual Result:
+- N/A
+
+Pass/Fail:
+- Fail
+
+---
+
+## 009: 
+
+Description: The user tries to cancel scheduled mibs while offline
+Pre-Conditions: 
+- User has an account 
+- User is currently logged out
+- Device had an internet connection when logging in to the app but has now gone offline
 
 Test Data: 
 - Valid receiver email address
