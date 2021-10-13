@@ -119,8 +119,8 @@ Pass/Fail:
 
 ---
 
-# Test Cases for MIB email system
-## 001: 
+# Test Cases for MIB email system (Still editing; Not done yet)
+## 001: MIB scheduling error
 
 Description: User arranges MIB to be sent at a specified time
 
@@ -157,7 +157,7 @@ Pass/Fail:
 
 ---
 
-## 002: 
+## 002: MIB send error
 
 Description: User arranges MIB to be sent immediately
 
@@ -194,9 +194,9 @@ Pass/Fail:
 
 ---
 
-## 003: 
+## 003: Multiple MIB scheduling error
 
-Description: User arranges multiple mib to be sent at different times
+Description: User arranges multiple MIB to be sent at different times
 
 Pre-Conditions: 
 - User has an account 
@@ -232,7 +232,7 @@ Pass/Fail:
 
 ---
 
-## 004: 
+## 004: MIB cancellation error
 
 Description: User cancels MIB to be sent
 
@@ -270,7 +270,7 @@ Pass/Fail:
 
 ---
 
-## 005: 
+## 005: Deletion from multiple MIB scheduled error
 
 Description: The user arranges multiple MIB emails but only want to cancel a specific one
 
@@ -309,7 +309,7 @@ Pass/Fail:
 - Fail
 
 ---
-## 006: 
+## 006: Error handling invalid email
 
 Description: The user tries to send an email to an invalid email recipient
 Pre-Conditions: 
@@ -346,7 +346,7 @@ Pass/Fail:
 
 ---
 
-## 007: 
+## 007: Error handling empty body
 
 Description: The user tries to send messages with an empty body
 Pre-Conditions: 
@@ -383,9 +383,9 @@ Pass/Fail:
 
 ---
 
-## 008: 
+## 008: Error handling empty title
 
-Description: The user goes offline and tries to send a message in a bottle
+Description: The user tries to send MIB with an empty title
 Pre-Conditions: 
 - User has an account 
 - User is currently logged out
@@ -420,7 +420,7 @@ Pass/Fail:
 
 ---
 
-## 009: 
+## 009: Error handling sending MIB while offline
 
 Description: The user goes offline and tries to send a message in a bottle
 Pre-Conditions: 
