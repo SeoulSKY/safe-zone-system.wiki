@@ -352,16 +352,17 @@ Description: The user tries to send messages with an empty body
 Pre-Conditions: 
 - User has an account 
 - User is currently logged in
-- Device had an internet connection when logging in to the app but has now gone offline
+- Device has an internet connection
 
 Test Data: 
 - Valid receiver email address
 - Time selected to send message
 
+
 Steps to execute:
 1. Open app/navigate to MIB email page 
 2. Enter the valid email address of the recipient
-3. Select a valid Title with a message
+3. Select a valid Title with a message with empty body
 4. Select time to send the message 
 5. Press save to send at the requested time
 6. Repeat the above steps multiple times as needed
