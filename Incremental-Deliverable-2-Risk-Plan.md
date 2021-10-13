@@ -112,6 +112,7 @@ The various risks in the project are split into three categories.
   * Let group members know ahead of time if other commitments may arise.
 * Contingency Plan
   * Group members working in a similar field can assist or take over tasks that need to are done.
+  * Busy group members can take on smaller less time-consuming tasks
 
 
 
