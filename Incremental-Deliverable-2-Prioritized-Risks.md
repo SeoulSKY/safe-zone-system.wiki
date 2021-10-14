@@ -13,4 +13,4 @@
 11. [Team members get busy with other work/aren't doing their work](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Risk-Plan#risk-3-lack-of-commitment-due-to-personal-reasons-or-due-to-responsibilities-towards-other-classes)
 12. [Team members get sick](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Risk-Plan#risk-5-team-members-get-sick-from-covid-or-other-illnesses)
 
-[Entire Risk Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Risk-Plan)
+[Entire Risk Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan#other-risks)
