@@ -178,8 +178,16 @@ The various risks in the project are split into three categories.
   * Ensure key security features such as two-factor authentication are thoroughly tested.
   * Possibly investigate some software security testing tools.
   * Talk to professor and TA about how to test for software security.
-  * Security officer can help investigate and test for software security.
+  * Security officers can help investigate and test for software security.
 
+### Risk 4: Difficulties testing the app for ios devices. The ios simulator will require access to a Mac which most group members and testers don't have.
+* Probability: High
+* Severity: Medium
+
+**Solutions:**
+* Mitigation
+  * Possible borrow a Macbook from the university for ios testing.
+  * Possibly use a Virtual Machine to run Mac Os for testing through simulator
 
 ## Other Risks
 
