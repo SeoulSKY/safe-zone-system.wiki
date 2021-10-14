@@ -18,7 +18,7 @@ The various risks in the project are split into three categories.
 
 ## Group Member Risks
 ### Risk 1: Team members may withdraw from the class.
-* Probability: Low
+* Probability: Very Low
 * Severity: Medium
 
 **Solutions:**
