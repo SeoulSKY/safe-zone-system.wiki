@@ -12,5 +12,5 @@
 10. [Stakeholder changes requirements/team misunderstands requirements from the stakeholder](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Risk-Plan#risk-1-stakeholder-wants-to-change-requirementsteam-misunderstands-stakeholders-requirements)
 11. [Team members get busy with other work/aren't doing their work](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Risk-Plan#risk-3-lack-of-commitment-due-to-personal-reasons-or-due-to-responsibilities-towards-other-classes)
 12. [Team members get sick](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-1-Risk-Plan#risk-5-team-members-get-sick-from-covid-or-other-illnesses)
-
+13. [Risk 4: Difficulties testing the app for ios devices](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan#risk-4-difficulties-testing-the-app-for-ios-devices-the-ios-simulator-will-require-access-to-a-mac-which-most-group-members-and-testers-dont-have)
 [Entire Risk Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan#other-risks)
