@@ -108,7 +108,7 @@ The various risks in the project are split into three categories.
 
 **Solutions:**
 * Mitigation
-  * Assign tasks to group members with a deadline so they are sure to get work done.
+  * Assign tasks to group members with a deadline and time estimate so they are sure to get work done.
   * Let group members know ahead of time if other commitments may arise.
 * Contingency Plan
   * Group members working in a similar field can assist or take over tasks that need to are done.
