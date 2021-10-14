@@ -187,7 +187,15 @@ The various risks in the project are split into three categories.
 **Solutions:**
 * Mitigation
   * Possible borrow a Macbook from the university for ios testing.
-  * Possibly use a Virtual Machine to run Mac Os for testing through simulator
+  * Possibly use a Virtual Machine to run Mac Os for testing through ios simulator
+
+### Risk 5: Difficulties running the application through an emulator when using localhost. (The application refuses to run through localhost and have MIB requests work correctly in some peoples devices)
+* Probability: High
+* Severity: Low
+
+**Solutions:**
+* Contingency Plan
+  * Team members will work together to find a solution to the problem. 
 
 ## Other Risks
 
