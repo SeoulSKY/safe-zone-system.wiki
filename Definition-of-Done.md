@@ -34,14 +34,15 @@
 ## Testing
 
 ### In Review
-* Documents whether these tests will be run automatically or manually in the end
-* Ensure that the all cases of the code/feature/system to be tested are covered
-* If the test will be run automatically, what infrastructure would we need to run them automatically
-  * Document we currently have the infrastructure to automate these tests?
-    * If we don't, what kind of infrastructure is needed?
-* If the code has been created, does the code pass the tests
-  * Documented the test cases and the results of running them
-  * If it does not run as expected, create and link bug reports
+* Tester
+  * Document whether these tests will be run automatically or manually in the end
+  * Ensure that the all cases of the code/feature/system to be tested are covered
+  * If the test will be run automatically, what infrastructure would we need to run them automatically
+    * Document we currently have the infrastructure to automate these tests?
+      * If we don't, what kind of infrastructure is needed?
+  * If the code has been created, does the code pass the tests
+    * Documented the test cases and the results of running them
+    * If it does not run as expected, create and link bug reports
 
 ### Done
 * Has been reviewed by 2 other team members
