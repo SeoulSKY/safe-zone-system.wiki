@@ -157,7 +157,7 @@ The various risks in the project are split into three categories.
   * Include selenium tests in the continuous integration pipeline.
 
 
-### Risk 3: Problems with testing for flaws with software security
+### Risk 3: Problems with testing for software security flaws
 * Probability: Very High
 * Severity: Very High
 
