@@ -9,7 +9,6 @@
 7. [Problems using Keycloak for authentication](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan#risk-1-problems-with-user-authentication-using-keycloak)
 8. [Lack of skill/experience with used technologies](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan#risk-6-lack-of-technical-skills-team-members-may-be-unfamiliar-with-the-technologies-and-frameworks-used)
 9. [Miscommunication within the team](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan#risk-2-miscommunication-between-team-members)
-10. [Team members get sick](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan#risk-5-team-members-get-sick-from-covid-or-other-illnesses)
 10. [Difficulties testing the app for ios devices](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan#risk-4-difficulties-testing-the-app-for-ios-devices-the-ios-simulator-will-require-access-to-a-mac-which-most-group-members-and-testers-dont-have)
 
 [Entire Risk Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan#other-risks)
