@@ -1,11 +1,15 @@
 # Document
-*
+* https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan
 # Date
-*
+* October 14th
 # Length
-*
+* 45 minutes
 # Participants
-* 
+* Bathiya
+* Jeremie
+* Jorgen
+* Josh
+* Zack
 # Agenda
 * Individual Risk
   * Is the likelihood of this risk accurately assessed
