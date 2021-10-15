@@ -62,6 +62,7 @@ The various risks in the project are split into three categories.
 
 * Contingency plan
   * If a particular member is overwhelmed with other work, a teammate in a similar field will take over or help with the responsibilities.
+  * Busy group members can take on smaller less time-consuming tasks
 
 
 
@@ -102,20 +103,6 @@ The various risks in the project are split into three categories.
   * Using spike prototypes to familiarize oneself with the technologies being used.
   * Discuss and get help from the TA on the technologies being used.
 
-### Risk 7: Group members may be unable to contribute as much due to the Midterm season and the Thanksgiving holiday
-* Probability: Very High
-* Severity: High
-
-**Solutions:**
-* Mitigation
-  * Assign tasks to group members with a deadline and time estimate so they are sure to get work done.
-  * Let group members know ahead of time if other commitments may arise.
-* Contingency Plan
-  * Group members working in a similar field can assist or take over tasks that need to are done.
-  * Busy group members can take on smaller less time-consuming tasks
-
-
-
 ## Development Technologies Risks
 ### Risk 1: Problems with user authentication using Keycloak
 * Probability: Very High
@@ -148,7 +135,7 @@ The various risks in the project are split into three categories.
 
 ## Testing / Testing Technologies Risks
 ### Risk 1: Poor testing/ Lack of adequate testing
-* Probability: Medium
+* Probability: High
 * Severity: High
 
 **Solutions:**
@@ -156,6 +143,7 @@ The various risks in the project are split into three categories.
   * Have a thorough testing plan on how to adequately test the software.
   * Have smoke tests, unit tests, regression tests, system tests, code coverage tests.
   * Have peer reviews on written test scripts and test documents to ensure software correctness
+  * Heavily invest into testability through use of code contracts
 
 ### Risk 2: Selenium errors when HTML ID tags are changed (If tags are changed by the developer then tests scripts will fail).
 * Probability: very low
@@ -200,7 +188,7 @@ The various risks in the project are split into three categories.
 ## Other Risks
 
 ### Risk 1: Stakeholder wants to change requirements/team misunderstands stakeholders requirements
-* Probability: High
+* Probability: Medium
 * Severity: Medium
 
 **Solutions:**
