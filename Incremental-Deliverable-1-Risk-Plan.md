@@ -35,7 +35,7 @@ The various risks in the project are split into three categories.
 
 
 ### Risk 2: Miscommunication between team members
-* Probability: Very High
+* Probability: Medium
 * Severity: Medium
 
 **Solutions:**
