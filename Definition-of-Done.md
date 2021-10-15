@@ -10,13 +10,13 @@
 * Developer
   * Ensure that the code is following the google coding standards
   * Ensure that the code following test driven development
-  * Ensure that code contracts and comments are updated if required
   * Ensure that the design documents are updated if changes are made to the design in this task
   * Ensure that the code passes all existing CI tests 
     * If the code removes or comments out some CI tests comment with a good reason why that is
   * Ensure that the code does what the issue says it should
     * If there is an issue with the task, explain what the problem was and what has been done to address is
   * Ensure that the code has and follows code contracts
+    * Ensure that code contracts are clear and concise
     * If there aren't any code contracts in this code, explain why they aren't needed
   * Ensure that the has assertions for all assumptions and to satisfy the conditions of the code contracts
     * If there aren't any assertions in this code, explain why they aren't needed
