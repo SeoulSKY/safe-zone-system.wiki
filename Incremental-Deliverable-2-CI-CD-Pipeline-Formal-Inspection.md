@@ -8,13 +8,13 @@
 * Emeka (author)
 * Jeremie(notetaker, reviewer)
 * Jorgen(reader, reviewer)
-* Mark(co-author)
+* Mark(reviewer)
 * Spencer(reviewer)
 # Agenda
-* Going over the CI/CD pipeline
+* Going over the Python/Typescript CI
 # Notes
-* Works pretty well
-* Still need to get multiple docker images publishing
-* Have it send a message at the end of a pipeline, not whenever a job fails
+* The CI overall Works pretty well
+* Linting react isn't quite working properly
+* Have it send a message at the end of a pipeline, not for each job as its unnecessarily verbose
 # Actions
-* None
+* Finish up the CI
