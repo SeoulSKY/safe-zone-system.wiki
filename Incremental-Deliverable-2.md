@@ -1,5 +1,5 @@
 # Overview
-* 
+* We formalized a definition of done for all tasks in order to provide clarity within the team for w
 
 # Links to Stuff Done During The Deliverable
 
@@ -68,7 +68,7 @@ Smoke Tests
 
 ## Plan For Incremental Deliverable 3
 
-[Incremental Deliverable 2 Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Plan)
+[Incremental Deliverable 3 Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Plan)
 
 ## Disclaimer 
 The links on this page are to the master copies of the documents.
