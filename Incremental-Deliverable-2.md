@@ -46,9 +46,9 @@ Smoke Tests
 ### Formal Reviews
 
 * Bathiya
-  * Nothing yet
+  * [Formal Risk Plan Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Formal-Risk-Plan-Inspection)
 * Emeka
-  * Nothing yet
+  * [Formal CI/CD Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-CI-CD-Pipeline-Formal-Inspection)
 * Jeremie
   * Nothing yet
 * Jorgen
