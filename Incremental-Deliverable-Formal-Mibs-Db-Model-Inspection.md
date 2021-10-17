@@ -11,7 +11,7 @@
 * Josh(reviewer)
 * Lucas(reader, reviewer)
 * Sanhgwoo(reviewer)
-* Zack(reviewer)
+* Zack(author)
 # Agenda
 * Go over the definition of done for the task
 # Notes
