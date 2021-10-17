@@ -5,13 +5,13 @@
 # Length
 * 30 mins
 # Participants
-* Jeremie
-* Zack
-* Bathiya
-* Jorgen
-* Josh
-* Lucas
-* Sahngwoo
+* Jeremie(author)
+* Zack(notetaker, reviewer)
+* Bathiya(reviewer)
+* Jorgen(reader, reviewer)
+* Josh(reviewer)
+* Lucas(reviewer)
+* Sahngwoo(reviewer)
 # Agenda
 * Design Documents
   * Are there any problems with this design?
