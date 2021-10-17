@@ -193,3 +193,11 @@ The various risks in the project are split into three categories.
    * Show mockups and prototypes to the stakeholder for feedback.
    * Record the stakeholder meetings so all group members can view the meetings.
 
+### Risk 2: Difficulties building and running the application on different systems
+* Probability: Medium
+* Severity: High
+
+**Solutions:**
+ * Mitigation
+   * The correct steps on how to build and run the application will be documented by developers
+   * The steps will be tested to ensure that the written procedure is correct and that there are no issues
