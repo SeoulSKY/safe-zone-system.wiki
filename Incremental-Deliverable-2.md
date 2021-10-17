@@ -15,12 +15,19 @@
 * [Current Codebase](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/tree/ID2)
   * Branch of the codebase submitted for ID 2
 
-* Smoke Tests
+* [Smoke Tests](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Smoke-Tests)
+  * Planned and Implemented Smoke Tests
+  * Updated in ID 2
 
 ## Documents
 
+* [Work Accomplished](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Work-Accomplished)
+  * What we got accomplished based on our plan from ID 1
+  * New to ID 2
+
 * [Glossary](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Glossary)
   * A glossary of all commonly used or confusing terminology used on all the other pages
+  * Not updated in ID 2
 
 * [Activity Log](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Activity-Log)
   * Log which contains
@@ -78,22 +85,31 @@
 
 * Bathiya
   * [Formal Risk Plan Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Formal-Risk-Plan-Inspection)
+
 * Emeka
   * [Formal CI/CD Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-CI-CD-Pipeline-Formal-Inspection)
+
 * Jeremie
   * [Formal Definition of Done Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Formal-Definition-of-Done-Inspection)
+
 * Jorgen
   * [Formal App Login Page Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Formal-Login-Page-Inspection)
+
 * Josh
   * [Formal Database Migrations Prototype Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Formal-Database-Migrations-Prototype-Inspection)
+
 * Lucas
   * [Formal PostgreSQL Tutorial Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Formal-Postgres-Tutorial-Inspection)
+
 * Mark
   * [Formal Docker Image Publishing Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Formal-Docker-Image-Publishing-Inspection)
+
 * Sanhgwoo
   * [Formal MIBS API Test Cases Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremetal-Deliverable-2-Formal-MIBS-API-Test-Cases-Inspection)
+
 * Spencer
   * [Formal GUI Mockups Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-GUI-Design-Formal-Inspection)
+
 * Zack
   * [Formal MIBS DB Model Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Formal-Mibs-Db-Model-Inspection)
 
