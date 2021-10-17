@@ -1,7 +1,9 @@
 # Overview
+
 * We formalized a definition of done for all tasks in order to provide clarity within the team for what it means to be done
 * We implemented the login in the app
-* We created a test cases
+* We created a test cases for the MIBS system and authentication
+* We improved our CI
 
 # Links to Stuff Done During The Deliverable
 
@@ -62,13 +64,14 @@
   * Risks from the risk plan prioritized by their risk factor
   * Updated base on our risk reevaluation since ID 1
 
-* [Team Roles](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Team-Roles)\
+* [Team Roles](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Team-Roles)
   * The roles that each of the 
-  * Not updated since ID 1
+  * Not updated in ID 2
 
 * [Deliverable Retrospective](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Lessons-Learned)
-  * Replaces the Lessons Learned from ID 1
   * Some things that happened during the ID and things that we learned for the next deliverable
+  * Supercedesthe Lessons Learned from ID 1
+  
 
 ## Meetings
 
