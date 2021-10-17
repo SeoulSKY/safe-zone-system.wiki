@@ -1,25 +1,25 @@
-## Document
+# Document
 * https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Definition-of-Done
-## Date
+# Date
 * 14 Oct 2021
-## Length
+# Length
 * 30 mins
-## Participants
+# Participants
 * Jeremie
 * Zack
 * Bathiya
 * Jorgen
 * Josh
 * Lucas
-* Sahnwoo
-## Agenda
+* Sahngwoo
+# Agenda
 * Design Documents
   * Are there any problems with this design?
   * How could this design be improved?
   * Is anything unclear about it?
   * Does this satisfy all the requirements for the feature?
   
-## Notes
+# Notes
 * A number of sentences have spelling/grammar errors.
 	* developer - in review section
 	* testing - in reivew section
