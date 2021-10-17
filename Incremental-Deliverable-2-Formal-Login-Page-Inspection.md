@@ -16,4 +16,4 @@
 * Cleanup and formatting issues
 * Actually make code contracts
 # Actions
-* Follow up about what to do with assertions in javascipr
+* Follow up about what to do with assertions in javascipt
