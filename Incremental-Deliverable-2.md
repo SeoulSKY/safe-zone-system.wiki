@@ -1,5 +1,5 @@
 # Overview
-* We formalized a definition of done for all tasks in order to provide clarity within the team for w
+* We formalized a definition of done for all tasks in order to provide clarity within the team for what it means to be done
 
 # Links to Stuff Done During The Deliverable
 
