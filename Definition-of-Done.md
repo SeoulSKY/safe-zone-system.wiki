@@ -8,7 +8,7 @@
 
 ### In Review
 * Developer
-  * Ensure that the code is following the google coding standards
+  * Ensure that the code is following the [google coding standards](https://google.github.io/styleguide/)
   * Ensure that the code is following test driven development
   * Ensure that the design documents are updated if changes are made to the design in this task
   * Ensure that the code does what the issue says it should
