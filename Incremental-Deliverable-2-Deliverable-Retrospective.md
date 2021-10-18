@@ -9,7 +9,7 @@
     * Team members spent time figuring stuff out for themselves when they could have asked other team members for help.
   * Risk about team misestimating the amount of time it will take to get work done
     * Tasks such as implementing log in and improving our CI took a lot longer than expected to implement
-    
+    * Tasks were not broken down as well as they could have been
 
 ## What are we doing next time to address this
   * When planning stuff out we asked about upcoming availability for the next sprint 
