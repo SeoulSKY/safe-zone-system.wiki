@@ -3,7 +3,7 @@
 * We formalized a definition of done for all tasks in order to provide clarity within the team for what it means to be done
 * We implemented the login in the app
 * We created a test cases for the MIBS system and authentication
-* We improved our CI
+* We added more functionality to our CI/CD pipeline
 
 # Links to Stuff Done During The Deliverable
 
