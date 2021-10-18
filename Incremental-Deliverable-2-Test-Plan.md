@@ -28,6 +28,8 @@
 
 ### [8.0 Planned Tests/Testability Investments](#80-planned-teststestability-investments-1)
 
+### [9.0 Required Infrastructure](#90-required-infrastucture-1)
+
 ***
 
 ## 1.0 Introduction
@@ -127,3 +129,7 @@ The below items are planned to be implemented for ID3:
 - Detox still needs to be set up on a university computer (a Mac) so that end-to-end testing can be done
 - This project uses microservices which allows us to not have to test everything together all at once, instead being able to test individual components independently.
 - Logging frameworks need to be researched and added to the project
+
+## 9.0 Required Infrastructure
+- A machine to build iOS and Android artifacts
+- A machine to run Detox tests and Selenium tests
