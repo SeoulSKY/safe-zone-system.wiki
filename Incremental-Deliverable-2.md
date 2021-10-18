@@ -26,6 +26,10 @@
 
 ## Documents
 
+* [Definition of Done](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Definition-Of-Done)
+  * Definition of what it means for a task to be done
+  * New to ID 2
+
 * [Work Accomplished](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Work-Accomplished)
   * What we got accomplished based on our plan from ID 1
   * New to ID 2
