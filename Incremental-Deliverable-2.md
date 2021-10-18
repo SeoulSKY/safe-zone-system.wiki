@@ -65,7 +65,7 @@
   * Updated base on our risk reevaluation since ID 1
 
 * [Team Roles](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Team-Roles)
-  * The roles that each of the 
+  * The roles that each of the team members
   * Not updated in ID 2
 
 * [Deliverable Retrospective](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Deliverable-Retrospective)
