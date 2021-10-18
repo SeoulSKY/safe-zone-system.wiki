@@ -40,6 +40,10 @@
   * Also links to derived requirements from design documents
   * Small updates since ID 1
 
+* [Defect Report](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Defect-Report)
+  * Defects found within our software and their status
+  * Updates since ID 1
+
 * [Design Documents](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Design-Documents)
   * Design and architecture of the micro services that will compose our software
   * Updated the design documents since ID 1
