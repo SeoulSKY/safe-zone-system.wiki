@@ -8,7 +8,7 @@
 
 [WIP Mocking](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Mocking-Tutorial)
 
-[WIP Unit Testing](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Unit-Testing-Tutorial)
+[Unit Testing](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Unit-Testing-Tutorial)
 
 [Flask](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Flask-Tutorial)
 
