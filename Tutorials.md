@@ -14,6 +14,6 @@
 
 [React](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/React-Tutorial)
 
-[WIP PostgreSQL](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/PostgreSQL-Tutorial)
+[PostgreSQL](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/PostgreSQL-Tutorial)
 
 [Software Lifecycle](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Software-Lifecycle-Tutorial)
