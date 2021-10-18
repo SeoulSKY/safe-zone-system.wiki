@@ -16,4 +16,6 @@
 
 [PostgreSQL](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/PostgreSQL-Tutorial)
 
+[WIP Postman/Hoppscotch](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Postman-Hoppscotch-Tutorial)
+
 [Software Lifecycle](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Software-Lifecycle-Tutorial)
