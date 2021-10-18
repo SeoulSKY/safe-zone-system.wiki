@@ -118,7 +118,7 @@ Pair programming will be used:
 - Tests will be run every time code is pushed to the repository
 
 ## 7.0 Testing Matrices
-- [Acceptance Testing Matrix](https://docs.google.com/spreadsheets/d/1pbILzEeITdXSuC8FOddj2P8aPmZWTQJq3ALL2ogDIkE/edit?usp=sharing)
+- [Acceptance Testing Matrix](https://docs.google.com/spreadsheets/d/1HsJh8VDuy9hL4iVE4Flfer56c4XP73Arp1m0slQ8psM/edit#gid=561931276)
 - Further testing matrices are planned for the next incremental deliverable
 
 ## 8.0 Planned Tests/Testability Investments
