@@ -27,6 +27,7 @@ MIBS is short for "message in a bottle service". The MIBS will be responsible fo
   - The MIBS receive http requests on port 80.
   - The MIBS will expose port 80 to the `default` network created by docker-compose.
 - The MIBS will verify user authentication through the use of OpenId Connect access tokens provided by Keycloak.
+- MIBS messages must support unicode.
 
 ## API
 [API File](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/blob/master/src/tools/api/openapi.yml)
