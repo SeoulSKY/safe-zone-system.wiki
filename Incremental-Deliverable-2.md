@@ -29,10 +29,10 @@
 
 * [Glossary](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Glossary)
   * A glossary of all commonly used or confusing terminology used on all the other pages
-  * Not updated in ID 2
+  * Small updates/clarification
 
 * [Activity Log](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Activity-Log)
-  * Log which contains
+  * Log which contains the hours put into the project by the team members
   * New to ID 2 also contains estimates of some development activities and time they actually took to implement
 
 * [Requirements Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Requirements-Document)
