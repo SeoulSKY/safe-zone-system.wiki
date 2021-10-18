@@ -59,6 +59,7 @@
 ## Other things that we did that were not planned
   * Creating a definition of done
   * Creating a spike prototype of database models
+  * Implementing database models
   * Fixing a couple bugs that came up
 
 
