@@ -68,11 +68,10 @@
   * The roles that each of the 
   * Not updated in ID 2
 
-* [Deliverable Retrospective](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Lessons-Learned)
+* [Deliverable Retrospective](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Deliverable-Retrospective)
   * Some things that happened during the ID and things that we learned for the next deliverable
-  * Supercedesthe Lessons Learned from ID 1
+  * Supersedes the Lessons Learned from ID 1
   
-
 ## Meetings
 
 ### Team Meetings
