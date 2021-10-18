@@ -17,6 +17,9 @@
 * [Current Codebase](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/tree/ID2)
   * Branch of the codebase submitted for ID 2
 
+* [Build Instructions](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/blob/ID2/README.md)
+  * Build instructions for our codebase
+
 * [Smoke Tests](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Smoke-Tests)
   * Planned and Implemented Smoke Tests
   * Updated in ID 2
