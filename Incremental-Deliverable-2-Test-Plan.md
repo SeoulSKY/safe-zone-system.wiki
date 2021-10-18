@@ -123,7 +123,7 @@ Pair programming will be used:
 
 ## 8.0 Planned Tests/Testability Investments
 
-The below items are planned to be implemented for ID2:
+The below items are planned to be implemented for ID3:
 - Detox still needs to be set up on a university computer (a Mac) so that end-to-end testing can be done
 - This project uses microservices which allows us to not have to test everything together all at once, instead being able to test individual components independently.
 - Logging frameworks need to be researched and added to the project
