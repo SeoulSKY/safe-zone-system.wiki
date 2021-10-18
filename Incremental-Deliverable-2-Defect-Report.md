@@ -1,4 +1,6 @@
 # Found Defect Report
+* Open defects were found to not be a major issue and were left.
+* They will be fixed for ID 3
 
 ## Defect Status
 * All Defects
