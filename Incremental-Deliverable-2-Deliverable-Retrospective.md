@@ -3,7 +3,7 @@
   * Risk about not having enough time due to other commitments happened
     * People already have midterms
     * The thanksgiving weekend was very busy for most of the team so very little work actually got done then
-    * Work that was blocking other work wasn't done in a very speedy way
+    * Work that was blocking other work wasn't done quickly
   * Risk about people people not having a lot of experience with technologies
     * There wasn't a lot of knowledge spreading amongst the team
     * People spent time figuring stuff out for themselves when they could have asked other team members for help.
