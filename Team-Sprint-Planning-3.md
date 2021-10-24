@@ -8,9 +8,9 @@
 * Jeremie
 * Jorgen
 * Josh
+* Mark
 * Sanhgwoo
 * Spencer
-
 * Zack
 # Agenda
 * Do a retrospective
