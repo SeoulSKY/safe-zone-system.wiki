@@ -132,7 +132,7 @@ The various risks in the project are split into three categories.
 
 **Solutions:**
 * Mitigation
-  * Throughroughly test the MIB system with multiple test cases through manual UI tests and test scripts
+  * Throughroughly test the MIB system and Mibs API with multiple test cases through manual UI tests and test scripts
   * Have formal reviews of the MIBS codebase and the test cases.
 
 
