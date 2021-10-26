@@ -194,7 +194,7 @@ The various risks in the project are split into three categories.
    * Record the stakeholder meetings so all group members can view the meetings.
 
 ### Risk 2: Difficulties building and running the application on different systems
-* Probability: Medium
+* Probability: low
 * Severity: High
 
 **Solutions:**
