@@ -76,6 +76,9 @@ The various risks in the project are split into three categories.
   * Start tasks as early as possible.
   * Let team members know if a task is taking longer than planned.
   * Have a standup where teammates give the state of tasks and issues.
+  * Have a sprint availability where have a record of everyone's availability and the number of hours they can commit to each sprint so we can better 
+    estimate tasks
+  * Have sprint planning where team members discuss and estimate the time that certain tasks should take
 
 * Contingency Plan
    * In the event a task is too difficult or taking longer than expected,  have a team meeting to find a solution together.
@@ -194,10 +197,21 @@ The various risks in the project are split into three categories.
    * Record the stakeholder meetings so all group members can view the meetings.
 
 ### Risk 2: Difficulties building and running the application on different systems
-* Probability: Medium
+* Probability: low
 * Severity: High
 
 **Solutions:**
  * Mitigation
    * The correct steps on how to build and run the application will be documented by developers
    * The steps will be tested to ensure that the written procedure is correct and that there are no issues
+
+### Risk 3: Not enough development time during each sprint due to developers other responsibilities
+* Probability: High
+* Severity: Medium
+
+**Solutions:**
+ * Mitigation
+   * Software security research and implementation will be done after the code freeze to make development a priority
+   * Other group members who have some more spare time will help with software developmet
+
+
