@@ -115,6 +115,26 @@ The various risks in the project are split into three categories.
 * Mitigation
   * Authentication is not natively supported so we must create spike prototypes to figure out how to use Keycloak for authentication.
 
+### Risk 7: Team burnout (Team members may feel burned leading to less productivity and poor work)
+* Probability: Medium
+* Severity: Medium
+
+**Solutions:**
+* Mitigation
+  * Ask for help after 30 minutes to 1 hour of not understanding a task or getting stuck.
+  * Peer reviews will be used to catch any poor or incorrect work
+
+## Development Technologies Risks
+### Risk 1: Problems with user authentication using Keycloak
+* Probability: Medium
+* Severity: High
+
+**Solutions:**
+* Mitigation
+  * Authentication is not natively supported so we must create spike prototypes to figure out how to use Keycloak for authentication.
+
+
+
 
 ### Risk 2: Problems with maintaining software security
 * Probability: Very High
