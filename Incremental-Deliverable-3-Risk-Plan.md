@@ -225,7 +225,7 @@ The various risks in the project are split into three categories.
    * The correct steps on how to build and run the application will be documented by developers
    * The steps will be tested to ensure that the written procedure is correct and that there are no issues
 
-### Risk 3: Not enough development time during each sprint due to developers other responsibilities
+### Risk 3: Not enough development time during each sprint 
 * Probability: High
 * Severity: Medium
 
