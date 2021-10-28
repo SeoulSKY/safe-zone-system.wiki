@@ -225,13 +225,14 @@ The various risks in the project are split into three categories.
    * The correct steps on how to build and run the application will be documented by developers
    * The steps will be tested to ensure that the written procedure is correct and that there are no issues
 
-### Risk 3: Not enough development time during each sprint 
+### Risk 3: Lack of developers and development time  
 * Probability: High
-* Severity: Medium
+* Severity: High
 
 **Solutions:**
  * Mitigation
    * Software security research and implementation will be done after the code freeze to make development a priority
-   * Other group members who have some more spare time will help with software developmet
+   * Shift around roles so that Bathiya would do part time developing for one week and testing for the next week so that Lukas can do full 
+     time testing.
 
 
