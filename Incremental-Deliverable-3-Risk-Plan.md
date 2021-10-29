@@ -1,4 +1,6 @@
 # Risk Management Plan
+The risks in the project are split into various severities and probabilities.\
+Some risks are categorized since there may be multiple ways to interpret the risk.\
 The various risks in the project are split into four categories.
 * [Group Member Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Risk-Plan#group-member-risks) are risks that can occur within the team.
 * [Development Technologies Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Risk-Plan#development-technologies-risks) are risks that can occur with the different development technologies and frameworks used.
@@ -12,6 +14,8 @@ The various risks in the project are split into four categories.
 |    Medium     |  A risk that requires the team's attention and would require a team effort to resolve  |  Likely to occur              |    
 |     High      |  A risk that would require a lot of time and team effort to resolve                    |  Highly likely to occur       |
 |   Very High   |  A very high risk that requires significant time and team effort to resolve            |  Almost guaranteed to occur   |   
+
+
 
 # Top 10 Risks
 ### The top 10 risks in terms of highest to lowest risk are found [here](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Prioritized-Risks#prioritized-risks)
@@ -35,10 +39,19 @@ The various risks in the project are split into four categories.
 
 
 ### Risk 2: Miscommunication between team members
-* Probability: Medium
-* Severity: Medium
 
- Categorization: 
+
+ **Categorization:** There could be very serious miscommunication such as completely misunderstanding requirements which would impact the severity and probability differently compared to minor miscommunications.
+
+**Minor Miscommunication:**
+
+* Probability: Medium
+* Severity: Low
+
+**Major Miscommunication:**
+
+* Probability: Medium
+* Severity: High
 
 **Solutions:**
 
@@ -60,17 +73,25 @@ The various risks in the project are split into four categories.
 * Mitigation
   * Plan ahead and get work done early.
   * Communicate with team members on any other major commitments which may arise.
-  * implement sprint planning.
+  * Implement sprint planning.
 
 * Contingency plan
   * If a particular member is overwhelmed with other work, a teammate in a similar field will take over or help with the responsibilities.
   * Busy group members can take on smaller less time-consuming tasks
 
-
-
 ### Risk 4: Poor time estimation (Members may poorly estimate the time taken to complete a task).
+
+ **Categorization:** There could be underestimation and overestimation of tasks.
+
+**Overestimation:**
+
+* Probability: Low
+* Severity: Medium
+
+**Underestimation:**
+
 * Probability: Very High
-* Severity: High
+* Severity: Medium
 
 **Solutions:**
 
@@ -78,7 +99,7 @@ The various risks in the project are split into four categories.
   * Start tasks as early as possible.
   * Let team members know if a task is taking longer than planned.
   * Have a standup where teammates give the state of tasks and issues.
-  * Have a sprint availability where have a record of everyone's availability and the number of hours they can commit to each sprint so we can better 
+  * Have a sprint availability where we have a record of everyone's availability and the number of hours they can commit to each sprint so we can better 
     estimate tasks
   * Have sprint planning where team members discuss and estimate the time that certain tasks should take
 
@@ -103,7 +124,7 @@ The various risks in the project are split into four categories.
 
 **Solutions:**
 * Mitigation
-  * Have online tutorials help by more experienced members to teach unfamiliar members the technologies/frameworks used.
+  * Have written tutorials done by members to teach unfamiliar members and themselves the technologies/frameworks used.
   * Do self-research on the internet and use youtube tutorials to familiarize oneself with the technologies.
   * Using spike prototypes to familiarize oneself with the technologies being used.
   * Discuss and get help from the TA on the technologies being used.
@@ -116,8 +137,9 @@ The various risks in the project are split into four categories.
 * Mitigation
   * Ask for help after 30 minutes to 1 hour of not understanding a task or getting stuck.
   * Peer reviews will be used to catch any poor or incorrect work
+  * Team members less involved can try to take on more tasks
 
-### Risk 8: Difficulties adjusting to new roles (some team members changed roles to adjust better to their schedule)
+### Risk 8: Difficulties adjusting to new roles
 * Probability: High
 * Severity: Medium
 
@@ -127,7 +149,7 @@ The various risks in the project are split into four categories.
 
 ## Development Technologies Risks
 ### Risk 1: Problems with user authentication using Keycloak
-* Probability: Medium
+* Probability: low
 * Severity: High
 
 **Solutions:**
@@ -136,7 +158,7 @@ The various risks in the project are split into four categories.
 
 
 ### Risk 2: Problems with maintaining software security
-* Probability: Very High
+* Probability: low
 * Severity: Very High
 
 **Solutions:**
@@ -151,7 +173,7 @@ The various risks in the project are split into four categories.
 
 **Solutions:**
 * Mitigation
-  * Throughroughly test the MIB system and Mibs API with multiple test cases through manual UI tests and test scripts
+  * Throughroughly test the MIBS and MIBS API with multiple test cases through manual UI tests and test scripts
   * Have formal reviews of the MIBS codebase and the test cases.
 
 
@@ -165,7 +187,8 @@ The various risks in the project are split into four categories.
   * Have a thorough testing plan on how to adequately test the software.
   * Have smoke tests, unit tests, regression tests, system tests, code coverage tests.
   * Have peer reviews on written test scripts and test documents to ensure software correctness
-  * Heavily invest into testability through use of code contracts
+  * Heavily invest into testability through use of code contracts, test harnesses, assertions, docker images, etc
+  * Have flow diagram to create better test cases
 
 ### Risk 2: Selenium errors when HTML ID tags are changed (If tags are changed by the developer then tests scripts will fail).
 * Probability: very low
@@ -197,7 +220,6 @@ The various risks in the project are split into four categories.
 **Solutions:**
 * Mitigation
   * Possible borrow a Macbook from the university for ios testing.
-  * Possibly use a Virtual Machine to run Mac Os for testing through ios simulator
 
 ## Other Risks
 
@@ -216,7 +238,7 @@ The various risks in the project are split into four categories.
    * Record the stakeholder meetings so all group members can view the meetings.
 
 ### Risk 2: Difficulties building and running the application on different systems
-* Probability: low
+* Probability: Medium
 * Severity: High
 
 **Solutions:**
@@ -231,7 +253,6 @@ The various risks in the project are split into four categories.
 **Solutions:**
  * Mitigation
    * Software security research and implementation will be done after the code freeze to make development a priority
-   * Shift around roles so that Bathiya would do part time developing for one week and testing for the next week so that Lukas can do full 
-     time testing.
+   * Shift around roles so that Bathiya would do part-time developing for one week and testing for the next week. Mark will become a full-time developer and Emeka will do part-time development. We do this so that Lukas can transfer to full-time testing.
 
 
