@@ -1,6 +1,6 @@
 # Risk Management Plan
 The various risks in the project are split into four categories.
-* [Group Member Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan#group-member-risks) are risks that can occur within the team.
+* [Group Member Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Risk-Plan#group-member-risks) are risks that can occur within the team.
 * [Development Technologies Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan#development-technologies-risks) are risks that can occur with the different development technologies and frameworks used.
 * [Testing / Testing Technologies Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan#testing--testing-technologies-risks) are risks that can occur with the Testing technologies used as well as the Testing team.
 * [Other Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan#other-risks) are any other risks that may occur.
