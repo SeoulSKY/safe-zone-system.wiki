@@ -3,7 +3,7 @@
 # Date
 * October 28th
 # Length
-*
+* 30 minutes
 # Participants
 * Bathiya(reviewer)
 * Emeka(reviewer)
