@@ -133,7 +133,22 @@ The various risks in the project are split into three categories.
 * Mitigation
   * Authentication is not natively supported so we must create spike prototypes to figure out how to use Keycloak for authentication.
 
+### Risk 8: Difficulties adjusting to new roles (some team members changed roles to adjust better to their schedule)
+* Probability: High
+* Severity: Medium
 
+**Solutions:**
+* Mitigation
+  * Do pair programming to get members up to speed with their new roles.
+
+## Development Technologies Risks
+### Risk 1: Problems with user authentication using Keycloak
+* Probability: Medium
+* Severity: High
+
+**Solutions:**
+* Mitigation
+  * Authentication is not natively supported so we must create spike prototypes to figure out how to use Keycloak for authentication.
 
 
 ### Risk 2: Problems with maintaining software security
