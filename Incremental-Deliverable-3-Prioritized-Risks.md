@@ -11,4 +11,4 @@
 9. [Miscommunication within the team](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan#risk-2-miscommunication-between-team-members)
 10. [Difficulties building and running the application on different systems](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan#risk-2-difficulties-building-and-running-the-application-on-different-systems)
 
-[Entire Risk Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan#other-risks)
+[Entire Risk Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Risk-Plan#risk-management-plan)
