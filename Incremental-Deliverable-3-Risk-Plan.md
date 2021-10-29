@@ -38,6 +38,8 @@ The various risks in the project are split into four categories.
 * Probability: Medium
 * Severity: Medium
 
+ Categorization: 
+
 **Solutions:**
 
  * Mitigation
