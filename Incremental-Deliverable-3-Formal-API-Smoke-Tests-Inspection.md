@@ -1,5 +1,5 @@
 # Date
-* October
+* October 29th
 # Length
 * 15 minutes
 # Participants
