@@ -62,21 +62,21 @@
 
 * [Test Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Test-Plan)
   * Our plan for testing our software
-  * Updated since ID 1
+  * Updated since ID 2
 
 * [Risk Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan)
   * All of the risks that we have identified and some contingency and mitigation to stop or reduce their harm if they materialize
-  * New risks added and existing risks reevaluated since ID 1 
+  * New risks added and existing risks reevaluated since ID 2
 
 * [Top 10 Prioritized Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Prioritized-Risks)
   * Risks from the risk plan prioritized by their risk factor
-  * Updated base on our risk reevaluation since ID 1
+  * Updated base on our risk reevaluation since ID 2
 
 * [Team Roles](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Team-Roles)
   * The roles that each of the team members
-  * Not updated in ID 2
+  * Changed in ID 3
 
-* [Deliverable Retrospective](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Deliverable-Retrospective)
+* [Deliverable Retrospective](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Deliverable-Retrospective)
   * Some things that happened during the ID and things that we learned for the next deliverable
   * Updated in ID 3
   
@@ -94,34 +94,34 @@
 ### Formal Reviews
 
 * Bathiya
-  * []()
+  * [Formal Risk Plan Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Formal-Risk-Plan-Inspection)
 
 * Emeka
-  * []()
+  * [Formal CI/CD Redesign and 502 Error Fix Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Formal-CI-CD-Redesign-and-502-Error-Inspection)
 
 * Jeremie
-  * []()
+  * [Formal MIBS DELETE Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Formal-MIBS-DELETE-Inspection)
 
 * Jorgen
-  * []()
+  * [Formal MIBS POST Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Formal-MIBS-POST-Inspection)
 
 * Josh
-  * []()
+  * [Formal Security Practices Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Formal-Security-Practices-Inspection)
 
 * Lucas
-  * []()
+  * [Nothing Yet](Nothing Yet)
 
 * Mark
-  * []()
+  * [Formal Docker Publishing Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Formal-Docker-Publishing-Inspection)
 
 * Sanhgwoo
-  * []()
+  * [Formal MIBS API Test Cases Implementation Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Formal-MIBS-API-Test-Cases-Implementation-Inspection)
 
 * Spencer
-  * []()
+  * [Formal API Smoke Tests Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Formal-API-Smoke-Tests-Inspection)
 
 * Zack
-  * []()
+  * [Formal Authentication Module Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Formal-Authentication-Module-Inspection)
 
 ## Plan For Incremental Deliverable 4
 
