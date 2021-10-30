@@ -7,7 +7,7 @@
 # Participants
 * Emeka(reviewer)
 * Jeremie(author)
-* Jorgen(reviewer)
+* Jorgen(notetaker, reviewer)
 * Josh(reader, reviewer)
 # Agenda
 * Review the /mibs DELETE endpoint
