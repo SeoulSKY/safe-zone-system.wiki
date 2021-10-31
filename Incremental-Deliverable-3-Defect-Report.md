@@ -8,10 +8,11 @@ Previous
   * Opened Previously
     * 2
   * Opened In This Sprint
-    * 2
+    * 3
   * Fixed In The Sprint
-    * 2
+    * 1
   * Still Open
+    * 4
 * High Priority
   * Previously Reported
     * 0 
@@ -34,9 +35,9 @@ Previous
   * Previously Reported
     * 1
   * Newly Reported
-    * 1
+    * 2
   * Fixed This Sprint
-    * 0
+    * 1
   * Still Open
     * 2
 
@@ -64,6 +65,8 @@ Previous
 
 # New Defect List
 
+
+
 * #1
   * Title
     * Exception from /mibs DELETE endpoint
@@ -74,7 +77,6 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/174](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/174)
 
-
 * #2
   * Title
     * Flask apps return html page when it fails to parse the json request
@@ -84,3 +86,16 @@ Previous
     * Open
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/172](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/172)
+
+* #3
+  * Title
+    * Docker-compose fails to build web project
+  * Priority
+    * Low Priority
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/137](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/137)
+
+
+
