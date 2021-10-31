@@ -42,11 +42,11 @@
 * [Requirements Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Requirements-Document)
   * Document that contains functional and non functional requirements
   * Also links to derived requirements from design documents
-  * Updated since ID 2
+  * Updated in ID 3
 
 * [Defect Report](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Defect-Report)
   * Defects found within our software and their status
-  * Updates since ID 2
+  * Updated in ID 3
 
 * [Design Documents](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Design-Documents)
   * Design and architecture of the micro services that will compose our software
@@ -54,15 +54,15 @@
 
 * [GUI Mockups](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/GUI-Design-Mockups)
   * Mockups for the GUI
-  * Not updated since ID 2
+  * Not Updated in ID 3
 
 * [Tutorials](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Tutorials)
   * Tutorials we made to get people up to speed on technologies that we are using for our project
-  * Updated Since ID 2
+  * Updated in ID 3
 
 * [Test Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Test-Plan)
   * Our plan for testing our software
-  * Updated since ID 2
+  * Updated in ID 3
 
 * [Risk Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-2-Risk-Plan)
   * All of the risks that we have identified and some contingency and mitigation to stop or reduce their harm if they materialize
@@ -74,7 +74,7 @@
 
 * [Team Roles](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Team-Roles)
   * The roles that each of the team members
-  * Changed in ID 3
+  * Updated in ID 3
 
 * [Deliverable Retrospective](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Deliverable-Retrospective)
   * Some things that happened during the ID and things that we learned for the next deliverable
