@@ -6,7 +6,8 @@
 # In Progress Smoke Tests
 
 * Running an API Smoke Test
-  * Docker-compose up the containers and leave them run for 30 seconds to ensure they finish their setup. Then send requests to each microservices to ensure that the reverse proxy is working and the software is capable of responding to requests appropriately
+  * Docker-compose up the containers and leave them run for 30 seconds to ensure they finish their setup. Then send requests to each microservices to ensure that the reverse proxy is working and the software is capable of responding to requests appropriately.
+    * This exists as a manual tests, it still needs to be automated.
 
 # Planned Smoke Tests
 
