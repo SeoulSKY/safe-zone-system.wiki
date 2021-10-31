@@ -2,9 +2,9 @@
 
 * Created the MIBS API
 * Created the API smoke tests
-* Created a authentication module
-* Implemented some automated for the MIBS API
-* Implemented User Registration
+* Created an authentication module for the MIBS and the CMS microservices
+* Created some automated for the MIBS API
+* Finished user account creation
 
 # Links to Stuff Done During The Deliverable
 
@@ -27,10 +27,6 @@
 
 ## Documents
 
-* [Definition of Done](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Definition-Of-Done)
-  * Definition of what it means for a task to be done
-  * Updated in ID 3
-
 * [Work Accomplished](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Work-Accomplished)
   * What we got accomplished based on our plan from ID 2
   * Updated in ID 3
@@ -46,7 +42,7 @@
 * [Requirements Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Requirements-Document)
   * Document that contains functional and non functional requirements
   * Also links to derived requirements from design documents
-  * Updated in ID 3
+  * Not Updatedin ID 3
 
 * [Defect Report](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Defect-Report)
   * Defects found within our software and their status
@@ -62,26 +58,26 @@
 
 * [Tutorials](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Tutorials)
   * Tutorials we made to get people up to speed on technologies that we are using for our project
-  * Updated in ID 3
+  * Not Updated in ID 3
 
 * [Test Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Test-Plan)
   * Our plan for testing our software
-  * Updated in ID 3
+  * Not Updated in ID 3
 
 * [Risk Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Risk-Plan)
   * All of the risks that we have identified and some contingency and mitigation to stop or reduce their harm if they materialize
-  * New risks added and existing risks reevaluated since ID 2
+  * New risks added and existing risks reevaluated in ID 3
 
 * [Top 10 Prioritized Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Prioritized-Risks)
   * Risks from the risk plan prioritized by their risk factor
-  * Updated base on our risk reevaluation since ID 2
+  * Updated base on our risk reevaluation in ID 3
 
 * [Team Roles](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Team-Roles)
   * The roles that each of the team members
   * Updated in ID 3
 
 * [Deliverable Retrospective](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Deliverable-Retrospective)
-  * Some things that happened during the ID and things that we learned for the next deliverable
+  * Some things that happened during the ID, a follow-up on the stuff from last deliverable, and things that we learned for the next deliverable
   * Updated in ID 3
   
 ## Meetings
@@ -113,7 +109,7 @@
   * [Formal Security Practices Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Formal-Security-Practices-Inspection)
 
 * Lucas
-  * [Nothing Yet](Nothing Yet)
+  * None
 
 * Mark
   * [Formal Docker Publishing Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Formal-Docker-Publishing-Inspection)
