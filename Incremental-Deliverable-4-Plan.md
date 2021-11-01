@@ -19,5 +19,5 @@
 * Have the website use the MIBS API backend(ID 4 mini milestone 8)
 * Set up the resources provided to us by IT department(ID 4 mini milestone 9)
 
-* Having the MIBS system send sms/mms requires resources that the IT staff will have to provide us. As of now they are still looking into it and we'll see what happens when they get back to us.
+Need: Having the MIBS system send sms/mms requires resources that the IT staff will have to provide us. As of now they are still looking into it and we'll see what happens when they get back to us.
 
