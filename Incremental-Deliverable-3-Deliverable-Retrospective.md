@@ -15,7 +15,7 @@
 
 # This Retrospective
   * We swapped roles around in our team to accommodate people's schedules.
-    * We got Lucas to move from development to testing and got a couple testers to move over and do part time development to compensate for this
+    * We got Lucas to move from development to testing and got three people to start or focus more on development to compensate for this
   * We felt like development wasn't going as fast as we wanted it to go
     * We added more part time developers than we had before with Lucas on the development team
       * We're hoping that this will help us get more done on development since we'll have more people on development than before 
