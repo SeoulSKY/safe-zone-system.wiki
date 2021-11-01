@@ -1,7 +1,7 @@
 # Date
 * October 23rd
 # Length
-* 
+* 1.5 hours
 # Participants
 * Jeremie
 * Jorgen
