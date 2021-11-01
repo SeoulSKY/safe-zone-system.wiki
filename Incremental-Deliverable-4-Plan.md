@@ -1,10 +1,22 @@
 # Incremental Deliverable 4 Plan
 
-* We had estimated last time that it would take us 160-200 hours to complete the stuff we had planned to do in ID 3.
-* Based on our availability for the first we we expect to put about 50-70 hours into the project the first week of this 3rd deliverable and probably a lot more in the second and slightly more in the third week.
-* Based on our adjusting expectation with what we actually got done, we came up with a plan that we think we can get done
-* We are adding stretch goals incase we over shot in the too little planned, but we don't think we will be completing in ID 3
+* We had estimated last time that it would take us 160-200 hours to complete the stuff we had planned to do in ID 3. We logged _ hours
+* This next deliverable is scheduled to be 3 weeks instead of the regular 2. With our expanded
 
 # Plan
-* 
+* Finishing up in progress tasks from ID 3(ID 4 mini milestone 1)
+  * Creating the MIBS API endpoints(ID 3 mini milestone 1)
+  * Finish the CI(ID 3 mini milestone 3)
+  * Finish smoke tests and have them run in the CI(ID 3 mini milestone 7)
+  * Starting requirements and design for risk assessment and safe plan creator(ID 3 mini milestone 8)
+* Implement the mockups in the react native app(ID 4 mini milestone 2)
+* Have the app fully use the backend(ID 4 mini milestone 3)
+* Have the MIBS system send emails and push notifications(ID 4 mini milestone 4)
+* Have the MIBS system send sms/mms(ID 4 mini milestone 5)(resources dependent)
+* Create an admin page website for the MIBS configuration(ID 4 mini milestone 6)
+* Implement the mockups on the website(ID 4 mini milestone 7)
+* Have the website use the MIBS API backend(ID 4 mini milestone 8)
+* Set up the resources provided to us by IT department(ID 4 mini milestone 9)
+
+* Having the MIBS system send sms/mms requires resources that the IT staff will have to provide us. As of now they are still looking into it and we'll see what happens when they get back to us.
 
