@@ -4,7 +4,11 @@
 
 
 
+* Cross-Site Request Forgery
 * CSRF attacks use a user’s credentials to perform actions on the user’s behalf, this is an issue for users using a web browser to access the app
+
+        * ex. Clicking a link while logged onto a website and having the website at the link make a delete request to the website you are signed into to delete your account
+
 * using the Flask-WTF extension we can use CSRF protection. All that would be required on the server side is:
 
 		from flask_wtf.csrf import CSRFProtect
@@ -47,21 +51,29 @@
 
 * we can create an api endpoint to fetch the token if needed
 * making sure to use the right type of requests (GET, POST, etc) also help with security
-* docs for CSRF Protection: https://flask-wtf.readthedocs.io/en/0.15.x/csrf/
+* docs for CSRF Protection: [https://flask-wtf.readthedocs.io/en/0.15.x/csrf/](https://flask-wtf.readthedocs.io/en/0.15.x/csrf/)
+* Video to give you a more clear idea: [https://www.youtube.com/watch?v=eWEgUcHPle0](https://www.youtube.com/watch?v=eWEgUcHPle0)
 
 <span style="text-decoration:underline;">React-Native</span>
 
-- if we are using deep linking (similar to web URLs), sensitive information should never be sent through them. They are not secure
+- if we are using deep linking (similar to web URLs), sensitive information should never be sent through them. They are not secure.
+
+
+
+* A type of link that sends a user to an app or a page on an installed app so that they do not have to navigate to the page themselves
 
 <span style="text-decoration:underline;">Database</span>
 
-- never have calls that accept raw SQL statements, this leaves vulnerabilities to SQL-injection attacks.
+- make sure to use parameterized queries whenever possible
 
-- ways to prevent accidentally allowing raw SQL statements:
+- avoid using the Python filter() function, it accepts raw SQL which leaves us more vulnerable to attacks
 
-    • Avoid using the Python filter() function, it accepts raw SQL as input
 
-    • Use parameterized queries
+
+* A raw/native SQL statement is manually building an SQL statement yourself without using an ORM. An example is 
+
+    SELECT FROM table WHERE id=1
+
 
 - we can create tests to check if any API endpoints are vulnerable by attempting SQL injection on a test database
 
@@ -73,3 +85,4 @@ Sources:
 * https://reactnative.dev/docs/security
 * https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html#defense-option-1-prepared-statements-with-parameterized-queries
 * [https://realpython.com/prevent-python-sql-injection/](https://realpython.com/prevent-python-sql-injection/)
+* https://www.adjust.com/glossary/deep-linking/
