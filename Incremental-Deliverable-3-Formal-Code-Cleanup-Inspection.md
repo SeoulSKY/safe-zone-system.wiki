@@ -1,7 +1,7 @@
 # PRs
 * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/pull/180](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/pull/180)
-*[https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/pull/179](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/pull/179)
-*[https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/pull/181](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/pull/181)
+* [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/pull/179](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/pull/179)
+* [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/pull/181](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/pull/181)
 # Date
 * October 31st
 # Length
