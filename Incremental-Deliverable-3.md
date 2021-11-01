@@ -109,7 +109,7 @@
   * [Formal Security Practices Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Formal-Security-Practices-Inspection)
 
 * Lucas
-  * None
+  * [Formal Code Cleanup Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Formal-Code-Cleanup-Inspection)
 
 * Mark
   * [Formal Docker Publishing Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Formal-Docker-Publishing-Inspection)
