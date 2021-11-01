@@ -13,7 +13,7 @@
 | Jorgen      | Development Lead |             |              |
 | Josh        | Security Officer | Developer   | Triage Team  |
 | Lucas       | Testing          | Triage Team |              |
-| Mark        | Developer        | Triage Team | Build Master |   
+| Mark        | Developer        | Triage Team |              |   
 | Sahngwoo    | Tester           |             |              |
 | Spencer     | Testing Lead     |             |              |
 | Zack        | Developer        |             |              |
