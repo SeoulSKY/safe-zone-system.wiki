@@ -1,4 +1,4 @@
-# Plan
+# Plan vs Actual
 * Creating the MIBS API endpoints(ID 3 mini milestone 1)
   * Status: In Progress
 * Creating an auth package that can be used to authenticate users(ID 3 mini milestone 2)
