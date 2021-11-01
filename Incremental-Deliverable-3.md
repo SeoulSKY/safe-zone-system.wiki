@@ -2,9 +2,9 @@
 
 * Created the MIBS API
 * Created the API smoke tests
-* Created an authentication module for the MIBS and the CMS microservices
+* Created an authentication module for the MIBS and the CMS micro services
 * Created some automated for the MIBS API
-* Finished user account creation
+* Finished user account registration
 
 # Links to Stuff Done During The Deliverable
 
@@ -42,7 +42,7 @@
 * [Requirements Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Requirements-Document)
   * Document that contains functional and non functional requirements
   * Also links to derived requirements from design documents
-  * Not Updatedin ID 3
+  * Not Updated in ID 3
 
 * [Defect Report](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Defect-Report)
   * Defects found within our software and their status
