@@ -1,9 +1,10 @@
 # Incremental Deliverable 4 Plan
 
 * We had estimated last time that it would take us 160-200 hours to complete the stuff we had planned to do in ID 3. We logged _ hours
-* This next deliverable is scheduled to be 3 weeks instead of the regular 2. With our expanded
+* This next deliverable is scheduled to be 3 weeks instead of the regular 2. With our expanded amount of developers we think we'll be able to accomplish more
+* We estimate about 250-300 hours to accomplish the stuff in ID 4
 
-# Plan
+# Plan(including dev and testing)
 * Finishing up in progress tasks from ID 3(ID 4 mini milestone 1)
   * Creating the MIBS API endpoints(ID 3 mini milestone 1)
   * Finish the CI(ID 3 mini milestone 3)
