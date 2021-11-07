@@ -1,19 +1,12 @@
-# Go [here](https://app.uizard.io/p/23335b9a) to try a demo of the GUI.
+# Go [here](https://app.uizard.io/p/e897ebe0) to try a demo of the GUI.
 
 #
 
 ### Below are the digital mockups from the above demo.
 
-[[/gui-mockups/id1/signup-digital.png|Signin and Signup Screens]]
-[[/gui-mockups/id1/mib-digital.png|Message in a bottle Screens]]
-[[/gui-mockups/id1/contacts-digital.png|Contacts Screens]]
-
-#
-
-### Below are the drawn mockups used to create the digital mockups and demo.
-
-[[/gui-mockups/id1/signup-in.jpg|Signin and Signup Screens]]
-[[/gui-mockups/id1/mib.jpg|Message in a bottle Screens]]
-[[/gui-mockups/id1/contacts-all.jpg|Contacts Screens]]
-[[/gui-mockups/id1/loginweb.png|Signin Screen]]
-[[/gui-mockups/id1/signupweb.png|Signup Screen]]
+[[/gui-mockups/id4/S1-S2.png|Signin and Signup Screens]]
+[[/gui-mockups/id4/M1-M2-M3.png|Message in a bottle Screens]]
+[[/gui-mockups/id4/M4-M5-M6.png|Message in a bottle Screens]]
+[[/gui-mockups/id4/M4d-M4s.png|Message in a bottle Screens]]
+[[/gui-mockups/id4/C1-C2.png|Contacts Screens]]
+[[/gui-mockups/id4/C3-C4.png|Contacts Screens]]
