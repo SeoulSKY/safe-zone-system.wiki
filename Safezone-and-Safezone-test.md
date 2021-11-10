@@ -58,7 +58,7 @@ Test smtp server:
 echo "This is the body of the email" | mail -s "This is the subject line" root
 ```
 
-Docker [[how to install docker on ubuntu](https://docs.docker.com/engine/install/ubuntu/)]:
+3. Docker [[how to install docker on ubuntu](https://docs.docker.com/engine/install/ubuntu/)]:
 
 Update apt package index:
 ```
@@ -91,7 +91,7 @@ Install docker engine:
 sudo apt-get install docker-ce docker-ce-cli containerd.io
 ```
 
-Docker Compose [[how to install docker-compose on ubuntu](https://docs.docker.com/compose/install/)]:
+4. Docker Compose [[how to install docker-compose on ubuntu](https://docs.docker.com/compose/install/)]:
 
 Download current stable release of docker-compose:
 ```
