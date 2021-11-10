@@ -79,6 +79,47 @@
 * Users must be able to update contacts to send "messages in bottles" to
 * Users must be able to delete contacts to send "messages in bottles" to
 
+## Risk Assessment
+
+### Creation
+* Admins must be able to create risk assessments
+* Admins must be able to edit risk assessments
+* Admins must be able to delete risk assessments
+
+### Questions
+* Functionality
+  * Admins must be able to create questions for a risk assessment
+  * Admins must be able to edit questions for a risk assessment
+  * Admins must be able to delete questions
+* Scoring
+  * Questions must be able to be mapped to a category
+  * Questions must be able to be mapped to multiple categories
+  * After completing a quiz, a summary of the categories must be available
+
+### Answering
+* Users must be able to answer questions in the risk assessment
+* Users must be classified into categories based on their responses to the risk assessment
+
+## Safe Plan Creator
+
+### Creation
+* Users must be able to create safe plans
+* Users must be able to edit safe plans
+* Users must be able to delete safe plans
+* Users must be able to create multiple safe plans
+
+### Information
+* Safe plans must have a text field for need/cause
+* Safe plans must have a text field for goal
+* Safe plans must have a text field for activity
+* Safe plans must have a text field for person responsible
+* Safe plans must have a text field for follow-up
+* Safe plans should prompt to create a message in a bottle and/or message in a bottle template
+
+### Risk Assessment
+* Based on the results of the risk assessment, the safe plan creator must suggest categories to make safe plans for based on risk factors
+
 # Derived Requirements
 * [Reverse Proxy Derived Requirements](Reverse-Proxy-Design)
 * [MIBS Derived Requirements](MIBS-Design#technical-requirements)
+* [CMS Derived Requirements](CMS-Design#technical-requirements)
