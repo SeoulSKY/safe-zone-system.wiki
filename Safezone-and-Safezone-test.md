@@ -4,7 +4,7 @@
 ssh <NSID>@tuxworld.usask.ca; password = <your usask password>
 
 To connect to VM as team:
-ssh team@safezone or ssh team@safezone-test; password = Beautiful-M0rning
+ssh team@safezone or ssh team@safezone-test; password = Beautiful-morning-007
 
 To connect to VM as jdm489
 ssh jdm489@safezone or ssh jdm489@safezone-test; password = Green-lime-toast-1764
@@ -13,8 +13,6 @@ ssh jdm489@safezone or ssh jdm489@safezone-test; password = Green-lime-toast-176
 ***
 
 ## Environment Installation Steps:
-
-**_You must be logged in as jdm489 to use the sudo command._**
 
 1. Postgres [Resource used: [how to install Postgres on ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-postgresql-on-ubuntu-20-04-quickstart)]:
 ```
