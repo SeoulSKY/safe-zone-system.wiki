@@ -22,33 +22,35 @@ sudo apt install postgresql postgresql-contrib
 
 2. SMTP Server:
 
-*install postfix: 
+Install postfix: 
 ```
 sudo apt-get install mailutils
 ```
-*open main.cf config file: 
+Open main.cf config file: 
 ```
 sudo nano /etc/postfix/main.cf
 ```
-*_   change inet_interfaces from all to loopback-only or localhost _
-*restart postfix: 
+_   change inet_interfaces from all to loopback-only or localhost _
+Restart postfix: 
 ```
 sudo service postfix restart
 ```
-*open aliases file:
+Open aliases file:
 ```
 sudo nano /etc/aliases
 ```
-*add ``root: <email address>`` in a new line
-*run service to apply changes: 
+```
+Add "root: <email address>" in a new line
+```
+Run service to apply changes: 
 ```
 sudo newaliases
 ```
-*restart postfix: 
+Restart postfix: 
 ```
 sudo service postfix restart
 ```
-*Test smtp server: 
+Test smtp server: 
 ```
 echo "This is the body of the email" | mail -s "This is the subject line" root
 ```
