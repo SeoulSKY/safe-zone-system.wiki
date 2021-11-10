@@ -3,17 +3,13 @@
 ```
 ssh <NSID>@tuxworld.usask.ca; password = <your usask password>
 
-To connect as team:
+To connect to VM as team:
 ssh team@safezone or ssh team@safezone-test; password = cmpt371
 
-To connect as jdm489
-ssh jdm489@safezone or ssh jdm489@safezone-test
+To connect to VM as jdm489
+ssh jdm489@safezone or ssh jdm489@safezone-test; password = Green-lime-toast-1764
 ```
 
-````` or ````` 
-   * password = cmpt371
-``ssh jdm489@safezone``` or ``ssh jdm489@safezone-test``` 
-   * password = Green-lime-toast-1794
 ***
 
 ## Environment Installation Steps:
