@@ -14,7 +14,7 @@ ssh jdm489@safezone or ssh jdm489@safezone-test; password = Green-lime-toast-176
 
 ## Environment Installation Steps:
 
-_You must be logged in as jdm489 to use the sudo command._
+**_You must be logged in as jdm489 to use the sudo command._**
 
 1. Postgres [Resource used: [how to install Postgres on ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-postgresql-on-ubuntu-20-04-quickstart)]:
 ```
