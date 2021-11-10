@@ -11,8 +11,12 @@
 _You must be logged in as jdm489 to use the sudo command._
 
 1. Postgres:
-*``sudo apt-get update``
-*``sudo apt install postgresql postgresql-contrib``
+``
+sudo apt-get update
+``
+```
+sudo apt install postgresql postgresql-contrib
+```
 
 *Resource used: [how to install Postgres on ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-postgresql-on-ubuntu-20-04-quickstart)
 
