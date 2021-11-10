@@ -11,7 +11,7 @@
   * Ensure that the code is following the [google coding standards](https://google.github.io/styleguide/)
   * Ensure that the code is following test driven development
   * Ensure that the design documents are updated if changes are made to the design in this task
-  * Ensure that the code does what the issue says it should
+  * Ensure that the code does what the issue says it should do
     * If there is an issue with the task, explain what the problem was and what has been done to address is
   * Ensure that the code has and follows code contracts
     * Ensure that code contracts are clear and concise
@@ -31,7 +31,7 @@
   * Developer
     * Update the code according to any issues found by the reviewer
   
-## Testing
+## Testing Case Creation
 
 ### In Review
 * Tester
@@ -40,9 +40,6 @@
   * If the test will be run automatically, what infrastructure would we need to run them automatically
     * Document if we currently have the infrastructure to automate these tests
       * If we don't, what kind of infrastructure is needed?
-  * If the code has been created, does the code pass the tests
-    * Documented the test cases and the results of running them
-    * If it does not run as expected, create and link bug reports
 
 ### Done
 * Have the test cases be reviewed by at least 2 other team members
@@ -50,6 +47,26 @@
     * Ensure that the test cases meet the definition of done for in review
   * Tester
     * Update the test cases based on concerns found by the reviewers
+
+## Test Case Implementation
+
+* Tester
+  * Ensure that the code is following the [google coding standards](https://google.github.io/styleguide/)
+  * Ensure that the code test what the issue says it should test
+    * If there is an issue with the task, explain what the problem was and what has been done to address is
+  * Ensure that the commits follow good commit message standards
+  * Ensure that the code passes all existing CI tests 
+    * If the code removes or comments out some CI tests comment with a good reason why that is
+  *  If the code has been created, does the code pass the tests
+    * Documented the test cases and the results of running them
+    * If it does not run as expected, create and link bug reports
+
+* Reviewer
+  * Have the test case implementation be reviewed by at least 2 other team members
+    * Reviewer
+      * Ensure that the document meets the definition of done for test case implementation
+    * Author
+      * Update the document with any changes requested by the reviewers
 
 ## Documentation
 
