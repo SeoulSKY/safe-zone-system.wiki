@@ -11,7 +11,7 @@ ssh jdm489@safezone or ssh jdm489@safezone-test; password = Green-lime-toast-176
 ```
 To connect to github:
 ```
-**ssh passphrase = cmpt371**
+ssh passphrase = cmpt371
 ```
 ***
 
