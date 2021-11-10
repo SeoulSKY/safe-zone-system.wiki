@@ -1,7 +1,10 @@
 ## Login:
 
-1. connect to tuxworld: ``ssh <NSID>@tuxworld.usask.ca``
-2. connect to VM: ``ssh team@safezone`` or ``ssh team@safezone-test``. 
+1. connect to tuxworld: 
+```ssh <NSID>@tuxworld.usask.ca```
+2. connect to VM: 
+```ssh team@safezone``` or 
+```ssh team@safezone-test``` 
    * password = cmpt371
 
 ***
@@ -10,15 +13,13 @@
 
 _You must be logged in as jdm489 to use the sudo command._
 
-1. Postgres:
+1. Postgres [Resource used: [how to install Postgres on ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-postgresql-on-ubuntu-20-04-quickstart)]:
 ```
 sudo apt-get update
 ```
 ```
 sudo apt install postgresql postgresql-contrib
 ```
-
-*Resource used: [how to install Postgres on ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-postgresql-on-ubuntu-20-04-quickstart)
 
 2. SMTP Server:
 
