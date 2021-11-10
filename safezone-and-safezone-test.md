@@ -26,11 +26,10 @@ Install postfix:
 ```
 sudo apt-get install mailutils
 ```
-Open main.cf config file: 
+Open main.cf config file and change inet_interfaces to loopback-only or localhost: 
 ```
 sudo nano /etc/postfix/main.cf
 ```
-_   change inet_interfaces from all to loopback-only or localhost _
 Restart postfix: 
 ```
 sudo service postfix restart
