@@ -6,10 +6,13 @@ ssh <NSID>@tuxworld.usask.ca; password = <your usask password>
 To connect to VM as team:
 ssh team@safezone or ssh team@safezone-test; password = Beautiful-morning-007
 
-To connect to VM as jdm489
+To connect to VM as jdm489:
 ssh jdm489@safezone or ssh jdm489@safezone-test; password = Green-lime-toast-1764
 ```
-
+To connect to github:
+```
+**ssh passphrase = cmpt371**
+```
 ***
 
 ## Environment Installation Steps:
