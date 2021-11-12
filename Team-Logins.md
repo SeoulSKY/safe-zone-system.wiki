@@ -12,3 +12,6 @@ Some accounts had to be created to do certain things, so feel free to use these 
 - Apple Dev Account
     - email: `cmpt371team1@gmail.com`
     - password: `Aforest5four@quoth`
+- Expo
+    - email: `cmpt371team1@gmail.com`
+    - password: `ExpoPassword371`
