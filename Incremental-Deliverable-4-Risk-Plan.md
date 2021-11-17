@@ -22,7 +22,7 @@ The various risks in the project are split into four categories.
 
 # New Risks
 ### The Latest Risks found during ID4
-### [Development Technologies Risk 4: Difficulties integrating the Postman API and Smoke tests into the Continuos integration pipeline using Newman](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan/_edit#risk-4-difficulties-integrating-the-postman-api-and-smoke-tests-into-the-continuos-integration-pipeline-using-newman)
+### [Development Technologies Risk 4:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan/_edit#risk-4-difficulties-integrating-the-postman-api-and-smoke-tests-into-the-continuos-integration-pipeline-using-newman) Difficulties integrating the Postman API and Smoke tests into the CI pipeline using Newman
 
 # Previous Risks
 ### Risks that were found in previous ID's
