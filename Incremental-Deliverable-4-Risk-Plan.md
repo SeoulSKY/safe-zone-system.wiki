@@ -24,8 +24,8 @@ The various risks in the project are split into four categories.
 ### **The Latest Risks found during ID4**
 ### [Development Technologies Risk 4:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan/_edit#risk-4-difficulties-integrating-the-postman-api-and-smoke-tests-into-the-continuos-integration-pipeline-using-newman) Difficulties integrating the Postman API and Smoke tests into the CI pipeline using Newman
 
-# Previous Risks
-### Risks that were found in previous ID's
+# All Risks
+### All ongoing risks associated with the project
 
 ## Group Member Risks
 ### Risk 1: Team members may withdraw from the class.
@@ -250,6 +250,15 @@ The various risks in the project are split into four categories.
 **Solutions:**
 * Mitigation
   * Possible borrow a Macbook from the university for ios testing.
+
+### Risk 4: Difficulties running Detox tests on generated android/ios artifacts in the CI pipeline
+* Status: On going
+* Probability: High
+* Severity: Medium
+
+**Solutions:**
+* Mitigation
+  * Testers should discuss and pair program with the build masters to make sure Detox tests will run on the CI
 
 ## Other Risks
 
