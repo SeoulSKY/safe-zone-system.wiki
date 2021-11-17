@@ -1,6 +1,7 @@
 # Risk Management Plan
 The risks in the project are split into various severities and probabilities.\
 Some risks are categorized since there may be multiple ways to interpret the risk.\
+The risks also have a status field which indicates whether the risks is still ongoing or fully resolved.\
 The various risks in the project are split into four categories.
 * [Group Member Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Risk-Plan#group-member-risks) are risks that can occur within the team.
 * [Development Technologies Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Risk-Plan#development-technologies-risks) are risks that can occur with the different development technologies and frameworks used.
@@ -16,12 +17,19 @@ The various risks in the project are split into four categories.
 |   Very High   |  A very high risk that requires significant time and team effort to resolve            |  Almost guaranteed to occur   |   
 
 
-
 # Top 10 Risks
-### The top 10 risks in terms of highest to lowest risk are found [here](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Prioritized-Risks#prioritized-risks)
+### The top 10 risks in terms of highest to lowest risk are found [here](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Prioritized-Risks#prioritized-risks)
+
+# New Risks
+### The Latest Risks found during ID4
+
+
+# Previous Risks
+### Risks that were found in previous ID's
 
 ## Group Member Risks
 ### Risk 1: Team members may withdraw from the class.
+* Status: On going
 * Probability: Very Low
 * Severity: Medium
 
@@ -40,16 +48,16 @@ The various risks in the project are split into four categories.
 
 ### Risk 2: Miscommunication between team members
 
-
  **Categorization:** There could be very serious miscommunication such as completely misunderstanding requirements which would impact the severity and probability differently compared to minor miscommunications.
 
 **Minor Miscommunication:**
 
+* Status: On going
 * Probability: Medium
 * Severity: Low
 
 **Major Miscommunication:**
-
+* Status: On going
 * Probability: Medium
 * Severity: High
 
@@ -66,6 +74,7 @@ The various risks in the project are split into four categories.
 
 
 ### Risk 3: Lack of commitment due to personal reasons or due to responsibilities towards other classes.
+* Status: On going
 * Probability: Very High
 * Severity: Medium
 
@@ -81,15 +90,17 @@ The various risks in the project are split into four categories.
 
 ### Risk 4: Poor time estimation (Members may poorly estimate the time taken to complete a task).
 
- **Categorization:** There could be underestimation and overestimation of tasks.
+**Categorization:** There could be underestimation and overestimation of tasks.
 
 **Overestimation:**
 
+* Status: On going
 * Probability: Low
 * Severity: Medium
 
 **Underestimation:**
 
+* Status: On going
 * Probability: Very High
 * Severity: Medium
 
@@ -107,7 +118,8 @@ The various risks in the project are split into four categories.
    * In the event a task is too difficult or taking longer than expected,  have a team meeting to find a solution together.
 
 ### Risk 5: Team members get sick from Covid or other illnesses
-* Probability: High
+* Status: On going
+* Probability: Medium
 * Severity: Medium
 
 **Solutions:**
@@ -119,7 +131,8 @@ The various risks in the project are split into four categories.
   * Use online discord/zoom meetings for discussions and team meetings.
 
 ### Risk 6: Lack of Technical skills (Team members may be unfamiliar with the technologies and frameworks used).
-* Probability: Very High
+* Status: On going
+* Probability: High
 * Severity: High
 
 **Solutions:**
@@ -130,6 +143,7 @@ The various risks in the project are split into four categories.
   * Discuss and get help from the TA on the technologies being used.
 
 ### Risk 7: Team burnout (Team members may feel burned leading to less productivity and poor work)
+* Status: On going
 * Probability: Medium
 * Severity: Medium
 
@@ -140,6 +154,7 @@ The various risks in the project are split into four categories.
   * Team members less involved can try to take on more tasks
 
 ### Risk 8: Difficulties adjusting to new roles
+* Status: On going
 * Probability: High
 * Severity: Medium
 
@@ -149,6 +164,7 @@ The various risks in the project are split into four categories.
 
 ## Development Technologies Risks
 ### Risk 1: Problems with user authentication using Keycloak
+* Status: Resolved
 * Probability: low
 * Severity: High
 
@@ -158,6 +174,7 @@ The various risks in the project are split into four categories.
 
 
 ### Risk 2: Problems with maintaining software security
+* Status: On going
 * Probability: low
 * Severity: Very High
 
@@ -168,6 +185,7 @@ The various risks in the project are split into four categories.
   * Get help from the TA on the security concerns.
 
 ### Risk 3: Errors with MIBS (potentially not sending messages correctly or has bugs).
+* Status: On going
 * Probability: Medium
 * Severity: High
 
@@ -179,6 +197,7 @@ The various risks in the project are split into four categories.
 
 ## Testing / Testing Technologies Risks
 ### Risk 1: Poor testing/ Lack of adequate testing
+* Status: On going
 * Probability: High
 * Severity: High
 
@@ -191,6 +210,7 @@ The various risks in the project are split into four categories.
   * Have system flow diagram to create better test cases
 
 ### Risk 2: Selenium errors when HTML ID tags are changed (If tags are changed by the developer then tests scripts will fail).
+* Status: On going
 * Probability: very low
 * Severity: low
 
@@ -203,6 +223,7 @@ The various risks in the project are split into four categories.
 
 
 ### Risk 3: Problems with testing for software security flaws
+* Status: On going
 * Probability: Very High
 * Severity: Very High
 
@@ -214,6 +235,7 @@ The various risks in the project are split into four categories.
   * Security officers can help investigate and test for software security.
 
 ### Risk 4: Difficulties testing the app for ios devices. The ios simulator will require access to a Mac which most group members and testers don't have.
+* Status: Resolved
 * Probability: High
 * Severity: Medium
 
@@ -224,6 +246,7 @@ The various risks in the project are split into four categories.
 ## Other Risks
 
 ### Risk 1: Stakeholder wants to change requirements/team misunderstands stakeholders requirements
+* Status: On going
 * Probability: Medium
 * Severity: Medium
 
@@ -238,6 +261,7 @@ The various risks in the project are split into four categories.
    * Record the stakeholder meetings so all group members can view the meetings.
 
 ### Risk 2: Difficulties building and running the application on different systems
+* Status: Resolved
 * Probability: Medium
 * Severity: High
 
@@ -247,6 +271,7 @@ The various risks in the project are split into four categories.
    * The steps will be tested to ensure that the written procedure is correct and that there are no issues
 
 ### Risk 3: Lack of developers and development time  
+* Status: On going
 * Probability: High
 * Severity: High
 
