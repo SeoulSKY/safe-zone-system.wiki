@@ -280,4 +280,6 @@ The various risks in the project are split into four categories.
    * Software security research and implementation will be done after the code freeze to make development a priority
    * Shift around roles so that Bathiya would do part-time developing for one week and testing for the next week. Mark will become a full-time developer and Emeka will do part-time development. We do this so that Lukas can transfer to full-time testing.
 
+# Resolved Risks
+### Risks that were resolved in this ID or previous ID's
 
