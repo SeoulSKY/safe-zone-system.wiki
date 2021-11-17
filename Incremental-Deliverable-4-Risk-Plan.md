@@ -218,6 +218,7 @@ The various risks in the project are split into four categories.
   * Have peer reviews on written test scripts and test documents to ensure software correctness
   * Heavily invest into testability through use of code contracts, test harnesses, assertions, docker images, etc
   * Have system flow diagram to create better test cases
+  * Host a bug party to find defects and estimate the amount of unfound defects
 
 ### Risk 2: Selenium errors when HTML ID tags are changed (If tags are changed by the developer then tests scripts will fail).
 * Status: On going
