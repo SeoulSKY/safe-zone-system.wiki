@@ -22,7 +22,7 @@ The various risks in the project are split into four categories.
 
 # New Risks
 ### The Latest Risks found during ID4
-
+### [Risk 4: Difficulties integrating the Postman API and Smoke tests into the Continuos integration pipeline using Newman](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan/_edit#risk-4-difficulties-integrating-the-postman-api-and-smoke-tests-into-the-continuos-integration-pipeline-using-newman)
 
 # Previous Risks
 ### Risks that were found in previous ID's
@@ -194,6 +194,14 @@ The various risks in the project are split into four categories.
   * Throughroughly test the MIBS and MIBS API with multiple test cases through manual UI tests and test scripts
   * Have formal reviews of the MIBS codebase and the test cases.
 
+### Risk 4: Difficulties integrating the Postman API and Smoke tests into the Continuos integration pipeline using Newman
+* Status: On going
+* Probability: High
+* Severity: High
+
+**Solutions:**
+* Mitigation
+  * We must store environmental variables for Postman somewhere in our project since Newman doesn't take environment variables.
 
 ## Testing / Testing Technologies Risks
 ### Risk 1: Poor testing/ Lack of adequate testing
