@@ -3,10 +3,10 @@ The risks in the project are split into various severities and probabilities.\
 Some risks are categorized since there may be multiple ways to interpret the risk.\
 The risks also have a status field which indicates whether the risks is still ongoing or fully resolved.\
 The various risks in the project are split into four categories.
-* [Group Member Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Risk-Plan#group-member-risks) are risks that can occur within the team.
-* [Development Technologies Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Risk-Plan#development-technologies-risks) are risks that can occur with the different development technologies and frameworks used.
-* [Testing / Testing Technologies Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Risk-Plan#testing--testing-technologies-risks) are risks that can occur with the Testing technologies used as well as the Testing team.
-* [Other Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Risk-Plan#other-risks) are any other risks that may occur.
+* [Group Member Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan#group-member-risks) are risks that can occur within the team.
+* [Development Technologies Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan#development-technologies-risks) are risks that can occur with the different development technologies and frameworks used.
+* [Testing / Testing Technologies Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan#testing--testing-technologies-risks) are risks that can occur with the Testing technologies used as well as the Testing team.
+* [Other Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan#other-risks) are any other risks that may occur.
 
 |               |      Severity     |    Probability    | 
 | ------------- | ----------------  | ----------------- | 
