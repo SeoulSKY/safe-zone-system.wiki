@@ -1,7 +1,7 @@
 # Risk Management Plan
 The risks in the project are split into various severities and probabilities.\
 Some risks are categorized since there may be multiple ways to interpret the risk.\
-The risks also have a status field which indicates whether the risks is still ongoing or fully resolved.\
+The risks also have a status field that indicates whether the risks are still ongoing or fully resolved.\
 The various risks in the project are split into four categories.
 * [Group Member Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan#group-member-risks) are risks that can occur within the team.
 * [Development Technologies Risks](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan#development-technologies-risks) are risks that can occur with the different development technologies and frameworks used.
@@ -26,12 +26,14 @@ The various risks in the project are split into four categories.
 
 ### [Testing Risk 4:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan#risk-4-difficulties-running-detox-tests-on-generated-androidios-artifacts-in-the-ci-pipeline) Difficulties running Detox tests on generated android/ios artifacts in the CI pipeline
 
+### [Other Risk 4:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan/_edit#risk-4-inability-to-complete-the-project-on-time) Inability to complete project on time
+
 # All Risks
 ### All ongoing risks associated with the project
 
 ## Group Member Risks
 ### Risk 1: Team members may withdraw from the class.
-* Status: On going
+* Status: Ongoing
 * Probability: Very Low
 * Severity: Medium
 
@@ -46,20 +48,18 @@ The various risks in the project are split into four categories.
  * Contingency plan
    * Assign the responsibilities of the person who dropped to another team member working in a similar field.
 
-
-
 ### Risk 2: Miscommunication between team members
 
  **Categorization:** There could be very serious miscommunication such as completely misunderstanding requirements which would impact the severity and probability differently compared to minor miscommunications.
 
 **Minor Miscommunication:**
 
-* Status: On going
+* Status: Ongoing
 * Probability: Medium
 * Severity: Low
 
 **Major Miscommunication:**
-* Status: On going
+* Status: Ongoing
 * Probability: Medium
 * Severity: High
 
@@ -76,7 +76,7 @@ The various risks in the project are split into four categories.
 
 
 ### Risk 3: Lack of commitment due to personal reasons or due to responsibilities towards other classes.
-* Status: On going
+* Status: Ongoing
 * Probability: Very High
 * Severity: Medium
 
@@ -96,13 +96,13 @@ The various risks in the project are split into four categories.
 
 **Overestimation:**
 
-* Status: On going
+* Status: Ongoing
 * Probability: Low
 * Severity: Medium
 
 **Underestimation:**
 
-* Status: On going
+* Status: Ongoing
 * Probability: Very High
 * Severity: Medium
 
@@ -117,10 +117,10 @@ The various risks in the project are split into four categories.
   * Have sprint planning where team members discuss and estimate the time that certain tasks should take
 
 * Contingency Plan
-   * In the event a task is too difficult or taking longer than expected,  have a team meeting to find a solution together.
+   * In the event a task is too difficult or takes longer than expected,  have a team meeting to find a solution together.
 
 ### Risk 5: Team members get sick from Covid or other illnesses
-* Status: On going
+* Status: Ongoing
 * Probability: Medium
 * Severity: Medium
 
@@ -133,7 +133,7 @@ The various risks in the project are split into four categories.
   * Use online discord/zoom meetings for discussions and team meetings.
 
 ### Risk 6: Lack of Technical skills (Team members may be unfamiliar with the technologies and frameworks used).
-* Status: On going
+* Status: Ongoing
 * Probability: High
 * Severity: High
 
@@ -145,7 +145,7 @@ The various risks in the project are split into four categories.
   * Discuss and get help from the TA on the technologies being used.
 
 ### Risk 7: Team burnout (Team members may feel burned leading to less productivity and poor work)
-* Status: On going
+* Status: Ongoing
 * Probability: Medium
 * Severity: Medium
 
@@ -156,7 +156,7 @@ The various risks in the project are split into four categories.
   * Team members less involved can try to take on more tasks
 
 ### Risk 8: Difficulties adjusting to new roles
-* Status: On going
+* Status: Ongoing
 * Probability: High
 * Severity: Medium
 
@@ -176,7 +176,7 @@ The various risks in the project are split into four categories.
 
 
 ### Risk 2: Problems with maintaining software security
-* Status: On going
+* Status: Ongoing
 * Probability: low
 * Severity: Very High
 
@@ -187,7 +187,7 @@ The various risks in the project are split into four categories.
   * Get help from the TA on the security concerns.
 
 ### Risk 3: Errors with MIBS (potentially not sending messages correctly or has bugs).
-* Status: On going
+* Status: Ongoing
 * Probability: Medium
 * Severity: High
 
@@ -197,7 +197,7 @@ The various risks in the project are split into four categories.
   * Have formal reviews of the MIBS codebase and the test cases.
 
 ### Risk 4: Difficulties integrating the Postman API and Smoke tests into the Continuos integration pipeline using Newman
-* Status: On going
+* Status: Ongoing
 * Probability: High
 * Severity: High
 
@@ -218,10 +218,10 @@ The various risks in the project are split into four categories.
   * Have peer reviews on written test scripts and test documents to ensure software correctness
   * Heavily invest into testability through use of code contracts, test harnesses, assertions, docker images, etc
   * Have system flow diagram to create better test cases
-  * Host a bug party to find defects and estimate the amount of unfound defects
+  * Host a bug party to find defects and estimate the number of unfound defects
 
 ### Risk 2: Selenium errors when HTML ID tags are changed (If tags are changed by the developer then tests scripts will fail).
-* Status: On going
+* Status: Ongoing
 * Probability: very low
 * Severity: low
 
@@ -234,7 +234,7 @@ The various risks in the project are split into four categories.
 
 
 ### Risk 3: Problems with testing for software security flaws
-* Status: On going
+* Status: Ongoing
 * Probability: Very High
 * Severity: Very High
 
@@ -255,7 +255,7 @@ The various risks in the project are split into four categories.
   * Possible borrow a Macbook from the university for ios testing.
 
 ### Risk 4: Difficulties running Detox tests on generated android/ios artifacts in the CI pipeline
-* Status: On going
+* Status: Ongoing
 * Probability: High
 * Severity: Medium
 
@@ -266,7 +266,7 @@ The various risks in the project are split into four categories.
 ## Other Risks
 
 ### Risk 1: Stakeholder wants to change requirements/team misunderstands stakeholders requirements
-* Status: On going
+* Status: Ongoing
 * Probability: Medium
 * Severity: Medium
 
@@ -291,7 +291,7 @@ The various risks in the project are split into four categories.
    * The steps will be tested to ensure that the written procedure is correct and that there are no issues
 
 ### Risk 3: Lack of developers and development time  
-* Status: On going
+* Status: Ongoing
 * Probability: High
 * Severity: High
 
@@ -299,6 +299,17 @@ The various risks in the project are split into four categories.
  * Mitigation
    * Software security research and implementation will be done after the code freeze to make development a priority
    * Shift around roles so that Bathiya would do part-time developing for one week and testing for the next week. Mark will become a full-time developer and Emeka will do part-time development. We do this so that Lukas can transfer to full-time testing.
+
+### Risk 4: Inability to complete the project on time
+* Status: Ongoing
+* Probability: High
+* Severity: Very High
+
+**Solutions:**
+ * Mitigation
+   * Have a better estimation of tasks by thinking of all its pieces. SHould consider the skill of the person assigned to the task, availability of people in the team, any other tasks that may be blocking the task.
+ * Contingency Plan
+   * Triage team will work together and with the stakeholder if we have to cut out parts of the software.
 
 # Resolved Risks
 ### Risks that were resolved in this ID or previous ID's
