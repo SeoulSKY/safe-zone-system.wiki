@@ -307,7 +307,7 @@ The various risks in the project are split into four categories.
 
 **Solutions:**
  * Mitigation
-   * Have a better estimation of tasks by thinking of all its pieces. SHould consider the skill of the person assigned to the task, availability of people in the team, any other tasks that may be blocking the task.
+   * Have a better estimation of tasks by thinking of all its pieces. Should consider the skill of the person assigned to the task, availability of people in the team, any other tasks that may be blocking the task.
  * Contingency Plan
    * Triage team will work together and with the stakeholder if we have to cut out parts of the software.
 
