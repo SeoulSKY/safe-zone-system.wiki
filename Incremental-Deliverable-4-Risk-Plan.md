@@ -283,7 +283,7 @@ The various risks in the project are split into four categories.
    * Record the stakeholder meetings so all group members can view the meetings.
 
 ### Risk 2: Difficulties building and running the application on different systems
-* Status: Resolved
+* Status: Ongoing
 * Probability: Medium
 * Severity: High
 
