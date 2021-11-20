@@ -26,7 +26,7 @@ The various risks in the project are split into four categories.
 
 ### [Testing Risk 4:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan#risk-4-difficulties-running-detox-tests-on-generated-androidios-artifacts-in-the-ci-pipeline) Difficulties running Detox tests on generated android/ios artifacts in the CI pipeline
 
-### [Other Risk 4:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan/_edit#risk-4-inability-to-complete-the-project-on-time) Inability to complete project on time
+### [Other Risk 4:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan#risk-4-inability-to-complete-the-project-on-time) Inability to complete project on time
 
 # All Risks
 ### All ongoing risks associated with the project
