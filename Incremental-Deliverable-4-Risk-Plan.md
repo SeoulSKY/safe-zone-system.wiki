@@ -115,6 +115,8 @@ The various risks in the project are split into four categories.
   * Have a sprint availability where we have a record of everyone's availability and the number of hours they can commit to each sprint so we can better 
     estimate tasks
   * Have sprint planning where team members discuss and estimate the time that certain tasks should take
+  * Estimate tasks by thinking of all its pieces. Should consider the skill of the person assigned to the task, availability of people in the team, any other tasks that may be blocking the task.
+
 
 * Contingency Plan
    * In the event a task is too difficult or takes longer than expected,  have a team meeting to find a solution together.
@@ -252,7 +254,7 @@ The various risks in the project are split into four categories.
 
 **Solutions:**
 * Mitigation
-  * Possible borrow a Macbook from the university for ios testing.
+  * Possibly borrow a Macbook from the university for ios testing.
 
 ### Risk 4: Difficulties running Detox tests on generated android/ios artifacts in the CI pipeline
 * Status: Ongoing
@@ -307,7 +309,6 @@ The various risks in the project are split into four categories.
 
 **Solutions:**
  * Mitigation
-   * Have a better estimation of tasks by thinking of all its pieces. Should consider the skill of the person assigned to the task, availability of people in the team, any other tasks that may be blocking the task.
  * Contingency Plan
    * Triage team will work together and with the stakeholder if we have to cut out parts of the software.
 
