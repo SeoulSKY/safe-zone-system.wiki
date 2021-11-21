@@ -1,6 +1,7 @@
 # Overview
 
-* Nothing Yet
+* Basic layout of the app
+* Create mib, view mibs and delete mib functionality
 
 # Links to Stuff Done During The Deliverable
 
@@ -23,7 +24,7 @@
 
 ## Documents
 
-* [Work Accomplished](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-3-Work-Accomplished)
+* [Work Accomplished](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Work-Accomplished)
   * What we got accomplished based on our plan from ID 3
   * Updated in ID 4
 
@@ -50,11 +51,11 @@
 
 * [GUI Mockups](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/GUI-Design-Mockups)
   * Mockups for the GUI
-  * Updated in ID 4
+  * Slightly Updated in ID 4
 
 * [Tutorials](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Tutorials)
   * Tutorials we made to get people up to speed on technologies that we are using for our project
-  * Updated in ID 4
+  * Not Updated in ID 4
 
 * [Test Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Test-Plan)
   * Our plan for testing our software
