@@ -78,7 +78,7 @@ The various risks in the project are split into four categories.
 ### Risk 3: Lack of commitment due to personal reasons or due to responsibilities towards other classes.
 * Status: Ongoing
 * Probability: Very High
-* Severity: Medium
+* Severity: High
 
 **Solutions:**
 * Mitigation
@@ -116,6 +116,7 @@ The various risks in the project are split into four categories.
     estimate tasks
   * Have sprint planning where team members discuss and estimate the time that certain tasks should take
   * Estimate tasks by thinking of all its pieces. Should consider the skill of the person assigned to the task, availability of people in the team, any other tasks that may be blocking the task.
+  *  Estimate tasks in ranges instead of a fixed amount
 
 
 * Contingency Plan
@@ -160,7 +161,7 @@ The various risks in the project are split into four categories.
 ### Risk 8: Difficulties adjusting to new roles
 * Status: Ongoing
 * Probability: High
-* Severity: Medium
+* Severity: High
 
 **Solutions:**
 * Mitigation
@@ -168,7 +169,7 @@ The various risks in the project are split into four categories.
 
 ## Development Technologies Risks
 ### Risk 1: Problems with user authentication using Keycloak
-* Status: Resolved
+* Status: Ongoing
 * Probability: low
 * Severity: High
 
@@ -222,19 +223,6 @@ The various risks in the project are split into four categories.
   * Have system flow diagram to create better test cases
   * Host a bug party to find defects and estimate the number of unfound defects
 
-### Risk 2: Selenium errors when HTML ID tags are changed (If tags are changed by the developer then tests scripts will fail).
-* Status: Ongoing
-* Probability: very low
-* Severity: low
-
-**Solutions:**
-* Mitigation
-  * Keep HTML tags the same unless there is a special need to change the tags.
-  * Alert the testing team as soon as possible if a tag is changed so test scrips can be quickly updated.
-  * Work with a development buddy.
-  * Include selenium tests in the continuous integration pipeline.
-
-
 ### Risk 3: Problems with testing for software security flaws
 * Status: Ongoing
 * Probability: Very High
@@ -248,7 +236,7 @@ The various risks in the project are split into four categories.
   * Security officers can help investigate and test for software security.
 
 ### Risk 4: Difficulties testing the app for ios devices. The ios simulator will require access to a Mac which most group members and testers don't have.
-* Status: Resolved
+* Status: Ongoing
 * Probability: High
 * Severity: Medium
 
@@ -294,8 +282,8 @@ The various risks in the project are split into four categories.
 
 ### Risk 3: Lack of developers and development time  
 * Status: Ongoing
-* Probability: High
-* Severity: High
+* Probability: Very High
+* Severity: Very High
 
 **Solutions:**
  * Mitigation
@@ -314,4 +302,19 @@ The various risks in the project are split into four categories.
 
 # Resolved Risks
 ### Risks that were resolved in this ID or previous ID's
+## No Risks were resolved in this ID
 
+# Invalid Risks
+### Risks that are no longer valid to the project 
+
+###  Testing Risk 2: Selenium errors when HTML ID tags are changed (If tags are changed by the developer then tests scripts will fail).
+* Status: Invalid
+* Probability: very low
+* Severity: low
+
+**Solutions:**
+* Mitigation
+  * Keep HTML tags the same unless there is a special need to change the tags.
+  * Alert the testing team as soon as possible if a tag is changed so test scrips can be quickly updated.
+  * Work with a development buddy.
+  * Include selenium tests in the continuous integration pipeline.
