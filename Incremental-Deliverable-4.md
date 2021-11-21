@@ -89,16 +89,16 @@
 ### Formal Reviews
 
 * Bathiya
-  * Nothing Yet
+  * [Formal Risk Plan Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Formal-Risk-Plan-Inspection)
 
 * Emeka
-  * Nothing Yet
+  * [Formal Logging Module Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Formal-Logging-Module-Inspection)
 
 * Jeremie
   * Nothing Yet
 
 * Jorgen
-  * Nothing Yet
+  * [Formal Testing And Production Docker Compose Files Inspection](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Formal-Testing-And-Production-Docker-Compose-Files-Inspection)
 
 * Josh
   * Nothing Yet
