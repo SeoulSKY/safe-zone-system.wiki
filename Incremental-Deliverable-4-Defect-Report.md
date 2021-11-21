@@ -15,29 +15,29 @@ Previous
     * 10
 * High Priority
   * Previously Reported
-    * 0 
+    * 1 
   * Newly Reported
     * 1
   * Fixed This Sprint
     * 0
   * Still Open
-    * 1
+    * 2
 * Medium Priority
   * Previously Reported
     * 1
   * Newly Reported
-    * 0
+    * 1
   * Fixed This Sprint
     * 0
   * Still Open
-    * 1
+    * 2
 * Low Priority
   * Previously Reported
-    * 1
-  * Newly Reported
     * 2
+  * Newly Reported
+    * 0
   * Fixed This Sprint
-    * 1
+    * 0
   * Still Open
     * 2
 
@@ -96,8 +96,55 @@ Previous
 
 # New Defect List
 
+* #1
+  * Title
+    * Exception from /mibs PUT endpoint with invalid messageId type
+  * Priority
+    * Unclassified
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/206](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/206)
+
+* #2
+  * Title
+    * MIBS PUT accepts invalid email format
+  * Priority
+    * Unclassified
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/207](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/207)
+
+* #3
+  * Title
+    * Mibs GET endpoint doesn't provide the sendTime
+  * Priority
+    * Unclassified
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/209](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/209)
+
+* #4
+  * Title
+    * Mibs GET endpoint doesn't provide the sendTime
+  * Priority
+    * Unclassified
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/209](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/209)
 
 
-
+* #5
+  * Title
+    * Grammar error of the remaining day for a MIB to be sent
+  * Priority
+    * Unclassified
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/213](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/213)
 
 
