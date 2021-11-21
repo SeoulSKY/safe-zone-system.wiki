@@ -147,9 +147,9 @@ The various risks in the project are split into four categories.
   * Using spike prototypes to familiarize oneself with the technologies being used.
   * Discuss and get help from the TA on the technologies being used.
 
-### Risk 7: Team burnout (Team members may feel burned leading to less productivity and poor work)
+### Risk 7: Team burnout (Team members may feel burned out leading to less productivity and poor work)
 * Status: Ongoing
-* Probability: Medium
+* Probability: High
 * Severity: Medium
 
 **Solutions:**
@@ -199,14 +199,18 @@ The various risks in the project are split into four categories.
   * Throughroughly test the MIBS and MIBS API with multiple test cases through manual UI tests and test scripts
   * Have formal reviews of the MIBS codebase and the test cases.
 
-### Risk 4: Difficulties integrating the Postman API and Smoke tests into the Continuos integration pipeline using Newman
+### Risk 4: Difficulties integrating the Postman API and Smoke tests into the CI pipeline using Newman
 * Status: Ongoing
 * Probability: High
 * Severity: High
 
 **Solutions:**
 * Mitigation
-  * We must store environmental variables for Postman somewhere in our project since Newman doesn't take environment variables.
+  * Reasearch further on Newman to find a solution
+
+* Contingency Plan
+  * Get more people together to research and find a solution
+  * Might have to find something else instead of Newman to run tests in the CI
 
 ## Testing / Testing Technologies Risks
 ### Risk 1: Poor testing/ Lack of adequate testing
@@ -246,8 +250,8 @@ The various risks in the project are split into four categories.
 
 ### Risk 4: Difficulties running Detox tests on generated android/ios artifacts in the CI pipeline
 * Status: Ongoing
-* Probability: High
-* Severity: Medium
+* Probability: Very High
+* Severity: Very Medium
 
 **Solutions:**
 * Mitigation
@@ -273,7 +277,7 @@ The various risks in the project are split into four categories.
 ### Risk 2: Difficulties building and running the application on different systems
 * Status: Ongoing
 * Probability: Medium
-* Severity: High
+* Severity: Medium
 
 **Solutions:**
  * Mitigation
