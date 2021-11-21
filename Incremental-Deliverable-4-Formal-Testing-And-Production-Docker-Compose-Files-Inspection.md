@@ -5,11 +5,11 @@
 # Length
 * 15 minutes
 # Participants
-* Bathiya
-* Emeka
-* Jeremie
-* Jorgen
+* Bathiya(review)
+* Emeka(review)
+* Jeremie(reader, notetaker, reviewer)
+* Jorgen(author)
 # Agenda
-* Go over PR
+* Go over the PR
 # Notes
 * See PR Comments
