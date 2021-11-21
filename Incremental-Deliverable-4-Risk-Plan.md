@@ -227,6 +227,18 @@ The various risks in the project are split into four categories.
   * Have system flow diagram to create better test cases
   * Host a bug party to find defects and estimate the number of unfound defects
 
+### Risk 2: Selenium errors when HTML ID tags are changed (If tags are changed by the developer then tests scripts will fail).
+Status: Invalid
+Probability: very low
+Severity: low
+Solutions:
+
+Mitigation
+Keep HTML tags the same unless there is a special need to change the tags.
+Alert the testing team as soon as possible if a tag is changed so test scrips can be quickly updated.
+Work with a development buddy.
+Include selenium tests in the continuous integration pipeline
+
 ### Risk 3: Problems with testing for software security flaws
 * Status: Ongoing
 * Probability: Very High
