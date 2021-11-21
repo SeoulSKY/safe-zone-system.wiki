@@ -63,11 +63,7 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/118](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/118)
 
-# New Defect List
-
-
-
-* #1
+* #3
   * Title
     * Exception from /mibs DELETE endpoint
   * Priority
@@ -77,7 +73,7 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/174](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/174)
 
-* #2
+* #4
   * Title
     * Flask apps return html page when it fails to parse the json request
   * Priority
@@ -87,7 +83,7 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/172](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/172)
 
-* #3
+* #5
   * Title
     * Docker-compose fails to build web project
   * Priority
@@ -96,6 +92,12 @@ Previous
     * Open
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/137](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/137)
+
+
+# New Defect List
+
+
+
 
 
 
