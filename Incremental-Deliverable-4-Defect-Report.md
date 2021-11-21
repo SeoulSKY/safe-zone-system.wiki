@@ -6,13 +6,13 @@
 Previous
 * All Defects
   * Opened Previously
-    * 2
+    * 5
   * Opened In This Sprint
-    * 3
+    * 6
   * Fixed In The Sprint
     * 1
   * Still Open
-    * 4
+    * 10
 * High Priority
   * Previously Reported
     * 0 
