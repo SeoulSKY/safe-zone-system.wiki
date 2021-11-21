@@ -201,8 +201,8 @@ The various risks in the project are split into four categories.
 
 ### Risk 4: Difficulties integrating the Postman API and Smoke tests into the CI pipeline using Newman
 * Status: Ongoing
-* Probability: High
-* Severity: High
+* Probability: Very High
+* Severity: Very High
 
 **Solutions:**
 * Mitigation
