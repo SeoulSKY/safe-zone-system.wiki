@@ -17,11 +17,11 @@ Previous
   * Previously Reported
     * 1 
   * Newly Reported
-    * 1
+    * 4
   * Fixed This Sprint
     * 0
   * Still Open
-    * 2
+    * 5
 * Medium Priority
   * Previously Reported
     * 1
@@ -35,11 +35,11 @@ Previous
   * Previously Reported
     * 2
   * Newly Reported
-    * 0
+    * 1
   * Fixed This Sprint
     * 0
   * Still Open
-    * 2
+    * 3
 
 ## Previous Defect List
 
@@ -100,7 +100,7 @@ Previous
   * Title
     * Exception from /mibs PUT endpoint with invalid messageId type
   * Priority
-    * Unclassified
+    * High Priority
   * Status
     * Open
   * Link
@@ -110,7 +110,7 @@ Previous
   * Title
     * MIBS PUT accepts invalid email format
   * Priority
-    * Unclassified
+    * High Priority
   * Status
     * Open
   * Link
@@ -120,28 +120,18 @@ Previous
   * Title
     * Mibs GET endpoint doesn't provide the sendTime
   * Priority
-    * Unclassified
+    * High Priority
   * Status
     * Open
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/209](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/209)
+
 
 * #4
   * Title
-    * Mibs GET endpoint doesn't provide the sendTime
-  * Priority
-    * Unclassified
-  * Status
-    * Open
-  * Link
-    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/209](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/209)
-
-
-* #5
-  * Title
     * Grammar error of the remaining day for a MIB to be sent
   * Priority
-    * Unclassified
+    * Low Priority
   * Status
     * Open
   * Link
