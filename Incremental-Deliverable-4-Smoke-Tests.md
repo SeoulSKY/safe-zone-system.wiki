@@ -7,14 +7,13 @@
 
 * Running an API Smoke Test
   * Docker-compose up the containers and leave them run for 30 seconds to ensure they finish their setup. Then send requests to each microservices to ensure that the reverse proxy is working and the software is capable of responding to requests appropriately.
-    * This exists as a manual tests, it still needs to be automated.
-
-# Planned Smoke Tests
-
+    * This has been partially automated, but we are having trouble fully automating it. Once we fix the issues we are having it should be done.
 * Having detox create user accounts with keycloak
   * Without users being able to create accounts, they can't use the software.
+  * We have been having problems with getting detox set up, but once we do we should be able to fully implement these.
 * Having detox login with keycloak
   * Without users being able to authenticate, they can't use the software.
+  * We have been having problems with getting detox set up, but once we do we should be able to fully implement these.
 
 # Shared Postman Account
 
