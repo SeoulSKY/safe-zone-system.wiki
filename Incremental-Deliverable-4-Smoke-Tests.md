@@ -11,9 +11,9 @@
 
 # Planned Smoke Tests
 
-* Having selenium/detox create user accounts with keycloak
+* Having detox create user accounts with keycloak
   * Without users being able to create accounts, they can't use the software.
-* Having selenium/detox login with keycloak
+* Having detox login with keycloak
   * Without users being able to authenticate, they can't use the software.
 
 # Shared Postman Account
