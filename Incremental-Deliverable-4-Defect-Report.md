@@ -7,18 +7,18 @@ Previous
   * Opened Previously
     * 4
   * Opened In This Sprint
-    * 7
+    * 10
   * Fixed In The Sprint
-    * 1
+    * 4
   * Still Open
     * 10
 * High Priority
   * Previously Reported
     * 1 
   * Newly Reported
-    * 4
+    * 7
   * Fixed This Sprint
-    * 0
+    * 3
   * Still Open
     * 5
 * Medium Priority
@@ -27,18 +27,18 @@ Previous
   * Newly Reported
     * 1
   * Fixed This Sprint
-    * 0
+    * 1
   * Still Open
-    * 2
+    * 1
 * Low Priority
   * Previously Reported
     * 2
   * Newly Reported
     * 2
   * Fixed This Sprint
-    * 1
+    * 0
   * Still Open
-    * 3
+    * 4
 
 ## Previous Defect List
 
@@ -48,7 +48,7 @@ Previous
   * Priority
     * Medium Priority
   * Status
-    * Open
+    * Fixed
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/120](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/120)
 
@@ -135,8 +135,6 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/186](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/186)
 
-
-
 * #5
   * Title
     * Grammar error of the remaining day for a MIB to be sent
@@ -151,7 +149,7 @@ Previous
   * Title
     * MIB is created with empty email address
   * Priority
-    * Low Priority
+    * High Priority
   * Status
     * Fixed
   * Link
@@ -167,12 +165,41 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/199](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/199)
 
+* #8
+  * Title
+     * Failing build does not report status to discord
+  * Priority
+     * Low Priority
+  * Status
+     * Open
+  * Link
+     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/217](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/217)
+
+* #9
+ * Title
+    * Cancel message in a bottle does not immediately remove it from the list
+  * Priority
+    * Medium Priority
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/220](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/220)
+
+* #10
+  * Title
+    * Mibs POST/PUT don't validate that message isn't empty
+  * Priority
+    * High Priority
+  * Status
+    * Fixed
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/210](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/210)
+
 # Defect Estimation
 
 ## Defects found during bug party ( We did not do bug party for this ID)
 
 ### Unique Defects found by Group 1
-
 
 ### Unique Defects found by Group 2
 
