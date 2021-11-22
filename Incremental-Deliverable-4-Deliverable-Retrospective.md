@@ -10,5 +10,5 @@
 
 # This Retrospective
   *  We felt like development wasn't going as fast as we wanted it to go
-    * We aren't really sure how to fix this. Several of our key developers that have been doing large amounts of our development are pretty busy going into ID 5.
+     * We aren't really sure how to fix this. Several of our key developers that have been doing large amounts of our development are pretty busy going into ID 5.
     
