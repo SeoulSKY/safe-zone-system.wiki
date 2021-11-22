@@ -8,7 +8,7 @@ Previous
   * Opened Previously
     * 5
   * Opened In This Sprint
-    * 6
+    * 7
   * Fixed In The Sprint
     * 1
   * Still Open
@@ -158,5 +158,12 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/212](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/212)
 
-
-# Defect Estimation
+* #7
+  * Title
+    * MIBS fails to start if postgres is not yet initialized
+  * Priority
+    * Medium Priority
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/199](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/199)
