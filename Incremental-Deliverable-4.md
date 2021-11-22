@@ -28,7 +28,7 @@
 ## Documents
 
 * [Work Accomplished](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Work-Accomplished)
-  * What we got accomplished based on our plan from ID 3
+  * What we got accomplished based on our plan for ID 4 
   * Updated in ID 4
 
 * [Glossary](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Glossary)
