@@ -1,6 +1,5 @@
 # Previous Defect Report
 * Open defects from the previous ID that were left were found to not be a major issue.
-* Important issues including the 
 
 ## Defect Status
 Previous
