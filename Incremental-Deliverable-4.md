@@ -1,7 +1,10 @@
 # Overview
 
 * Basic layout of the app
-* Create mib, view mibs and delete mib functionality
+* Create mib, view mibs and delete mib functionality in the app
+* Testing
+* CI Updates
+* Set up hardware resources
 
 # Links to Stuff Done During The Deliverable
 
