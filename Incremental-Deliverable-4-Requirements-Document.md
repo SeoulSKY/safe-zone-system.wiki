@@ -1,6 +1,4 @@
-# Requirements
-
-* All requirements gathered by talking with the stakeholder this deliverable
+# We started on the risk assessment and safeplan, we ended up decided against spending anymore time on it since they aren't going to be implement due to time.
 
 # Non-Functional Requirements
 
