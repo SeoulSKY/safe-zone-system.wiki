@@ -50,7 +50,7 @@
 
 * [Design Documents](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Design-Documents)
   * Design and architecture of the micro services that will compose our software
-  * Updated in ID 4
+  * Not Updated in ID 4
 
 * [GUI Mockups](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/GUI-Design-Mockups)
   * Mockups for the GUI
@@ -62,7 +62,7 @@
 
 * [Test Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Test-Plan)
   * Our plan for testing our software
-  * Not Updated in ID 4
+  * Updated in ID 4
 
 * [Risk Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan)
   * All of the risks that we have identified and some contingency and mitigation to stop or reduce their harm if they materialize
@@ -79,6 +79,10 @@
 * [Deliverable Retrospective](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Deliverable-Retrospective)
   * Some things that happened during the ID, a follow-up on the stuff from last deliverable, and things that we learned for the next deliverable
   * Updated in ID 4
+
+* [Security Practices Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Security-Practices)
+  * Some security concerns that we researched as possible threats and some solutions
+  * Started in ID 3, finished in ID 4
   
 ## Meetings
 
