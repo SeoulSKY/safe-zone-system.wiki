@@ -6,7 +6,7 @@
 Previous
 * All Defects
   * Opened Previously
-    * 5
+    * 3
   * Opened In This Sprint
     * 6
   * Fixed In The Sprint
@@ -136,5 +136,16 @@ Previous
     * Open
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/213](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/213)
+
+* #5
+  * Title
+    * MIB is created with empty email address
+  * Priority
+    * Low Priority
+  * Status
+    * Fixed
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/212](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/212)
+
 
 # Defect Estimation
