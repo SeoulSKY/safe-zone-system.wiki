@@ -34,9 +34,9 @@ Previous
   * Previously Reported
     * 2
   * Newly Reported
-    * 1
+    * 2
   * Fixed This Sprint
-    * 0
+    * 1
   * Still Open
     * 3
 
