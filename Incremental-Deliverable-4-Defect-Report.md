@@ -126,8 +126,19 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/209](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/209)
 
-
 * #4
+  * Title
+    * MIBS POST accepts invalid emails
+  * Priority
+    * High Priority
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/186](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/186)
+
+
+
+* #5
   * Title
     * Grammar error of the remaining day for a MIB to be sent
   * Priority
@@ -137,7 +148,7 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/213](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/213)
 
-* #5
+* #6
   * Title
     * MIB is created with empty email address
   * Priority
