@@ -1,6 +1,7 @@
 # Previous Defect Report
 * Open defects from the previous ID that were left were found to not be a major issue.
 
+
 ## Defect Status
 Previous
 * All Defects
@@ -9,7 +10,7 @@ Previous
   * Opened In This Sprint
     * 7
   * Fixed In The Sprint
-    * 1
+    * 2
   * Still Open
     * 10
 * High Priority
