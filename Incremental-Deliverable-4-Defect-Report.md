@@ -169,3 +169,13 @@ Previous
 
 # Defect Estimation
 
+## Defects found during bug party
+
+### Unique Defects found by Group 1
+
+
+### Unique Defects found by Group 2
+
+### Defects that were in common
+
+### Estimation of unfound Defects
