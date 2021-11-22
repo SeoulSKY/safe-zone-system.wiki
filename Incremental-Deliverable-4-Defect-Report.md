@@ -10,7 +10,7 @@ Previous
   * Opened In This Sprint
     * 7
   * Fixed In The Sprint
-    * 2
+    * 1
   * Still Open
     * 10
 * High Priority
