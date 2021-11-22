@@ -170,7 +170,7 @@ Previous
 
 # Defect Estimation
 
-## Defects found during bug party
+## Defects found during bug party ( We did not do bug party for this ID)
 
 ### Unique Defects found by Group 1
 
