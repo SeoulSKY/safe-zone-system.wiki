@@ -6,7 +6,7 @@
 Previous
 * All Defects
   * Opened Previously
-    * 3
+    * 5
   * Opened In This Sprint
     * 6
   * Fixed In The Sprint
