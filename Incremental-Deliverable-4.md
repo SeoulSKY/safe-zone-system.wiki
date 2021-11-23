@@ -10,7 +10,7 @@
 
 ## Presentation
 
-* [Presentation](https://docs.google.com/presentation/d/1UtBtty-_G--kYMqVS6s2TW08uYsT-dmjttYA0CaeZcg/edit#slide=id.p)
+* [Presentation](https://docs.google.com/presentation/d/1_sxqPZ7BE3Ld3MkKQXXhU0Qb8wCD2-qyLmU-qrLM39U/edit?usp=drivesdk)
   * Presentation for ID 4
 
 ## Codebase
