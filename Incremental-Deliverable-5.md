@@ -37,6 +37,7 @@
 
 * [Activity Log](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5-Activity-Log)
   * Log which contains the hours put into the project by the team members
+  * Also contains a metrics summary of the entire team
   * Updated in ID 5
 
 * [Requirements Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5-Requirements-Document)
@@ -46,7 +47,7 @@
 
 * [Defect Report](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5-Defect-Report)
   * Defects found within our software and their status
-  * Updated in ID 4
+  * Updated in ID 5
 
 * [Design Documents](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5-Design-Documents)
   * Design and architecture of the micro services that will compose our software
