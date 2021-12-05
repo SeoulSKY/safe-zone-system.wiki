@@ -1,5 +1,5 @@
 # Date
-* December
+* December 3rd
 # Length
 * 30 minutes
 # Participants
