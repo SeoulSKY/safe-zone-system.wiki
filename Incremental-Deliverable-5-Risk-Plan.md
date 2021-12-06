@@ -33,7 +33,7 @@ The various risks in the project are split into four categories.
 ### Risk 1: Team members may withdraw from the class.
 * Status: Resolved
 * Probability: Very Low
-* Severity: Medium
+* Severity: Low
 
 **Solutions:**
  * Mitigation
@@ -59,7 +59,7 @@ The various risks in the project are split into four categories.
 **Major Miscommunication:**
 * Status: Ongoing
 * Probability: Medium
-* Severity: High
+* Severity: Medium
 
 **Solutions:**
 
@@ -134,7 +134,7 @@ The various risks in the project are split into four categories.
   * Use online discord/zoom meetings for discussions and team meetings.
 
 ### Risk 6: Lack of Technical skills (Team members may be unfamiliar with the technologies and frameworks used).
-* Status: Ongoing
+* Status: Resolved
 * Probability: High
 * Severity: High
 
@@ -304,7 +304,7 @@ Include selenium tests in the continuous integration pipeline
    * The steps will be tested to ensure that the written procedure is correct and that there are no issues
 
 ### Risk 3: Lack of developers and development time  
-* Status: Ongoing
+* Status: Resolved
 * Probability: Very High
 * Severity: Very High
 
@@ -314,7 +314,7 @@ Include selenium tests in the continuous integration pipeline
    * Shift around roles so that Bathiya would do part-time developing for one week and testing for the next week. Mark will become a full-time developer and Emeka will do part-time development. We do this so that Lukas can transfer to full-time testing.
 
 ### Risk 4: Inability to complete the project on time
-* Status: Ongoing
+* Status: Resolved
 * Probability: High
 * Severity: Very High
 
