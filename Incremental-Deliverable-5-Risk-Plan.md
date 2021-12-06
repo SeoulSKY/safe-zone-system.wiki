@@ -308,7 +308,6 @@ Include selenium tests in the continuous integration pipeline
 * Severity: Very High
 
 **Solutions:**
- * Mitigation
  * Contingency Plan
    * Triage team will work together and with the stakeholder if we have to cut out parts of the software.
 
@@ -319,8 +318,8 @@ Include selenium tests in the continuous integration pipeline
 
 **Solutions:**
  * Mitigation
-  * Host bug party to find as many defects as possible and also to estimate the number of unfound defects
-  * In the Project Postmortem indicate areas of the project that would need technical refinement.
+   * Host bug party to find as many defects as possible and also to estimate the number of unfound defects
+   * In the Project Postmortem indicate areas of the project that would need technical refinement.
 
 
 # Resolved Risks
