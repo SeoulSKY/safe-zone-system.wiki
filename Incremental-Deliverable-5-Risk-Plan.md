@@ -208,9 +208,18 @@ The various risks in the project are split into four categories.
   * Get more people together to research and find a solution
   * Might have to find something else instead of Newman to run tests in the CI
 
+### Risk 5: SSL not implemented in the app leading to high-security faults
+* Status: Ongoing
+* Probability: Very High
+* Severity: Very High
+
+**Solutions:**
+* Contingency Plan
+  * Mention in the Project Postmortem report that everything is done using text and that SSL is not implemented 
+
 ## Testing / Testing Technologies Risks
 ### Risk 1: Poor testing/ Lack of adequate testing
-* Status: On going
+* Status: Ongoing
 * Probability: High
 * Severity: High
 
