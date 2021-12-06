@@ -318,7 +318,8 @@ Include selenium tests in the continuous integration pipeline
 
 **Solutions:**
  * Mitigation
-   * Host bug party to find as many defects as possible and also to estimate the number of unfound defects
+   * Host bug party to find as many defects as possible and also to estimate the number of unfound defects.
+   * Try to fix as many bugs as possible before the deliverable with unit tests for each bug.
    * In the Project Postmortem indicate areas of the project that would need technical refinement.
 
 
