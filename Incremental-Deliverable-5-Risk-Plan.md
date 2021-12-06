@@ -24,6 +24,8 @@ The various risks in the project are split into four categories.
 ### **The Latest Risks found during ID5**
 ### [Other Risk 5:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5-Risk-Plan#risk-5-technical-debt-upon-project-completion) Technical debt upon project completion
 
+### [Development Risk 5:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5-Risk-Plan/_edit#risk-5-ssl-not-implemented-in-the-app-leading-to-high-security-vulnerabilities) SSL not implemented in the app leading to high-security vulnerabilities
+
 # All Risks
 ### All ongoing risks associated with the project
 
@@ -202,20 +204,20 @@ The various risks in the project are split into four categories.
 
 **Solutions:**
 * Mitigation
-  * Reasearch further on Newman to find a solution
+  * Research further on Newman to find a solution
 
 * Contingency Plan
   * Get more people together to research and find a solution
   * Might have to find something else instead of Newman to run tests in the CI
 
-### Risk 5: SSL not implemented in the app leading to high-security faults
+### Risk 5: SSL not implemented in the app leading to high-security vulnerabilities
 * Status: Ongoing
 * Probability: Very High
 * Severity: Very High
 
 **Solutions:**
 * Contingency Plan
-  * Mention in the Project Postmortem report that everything is done using text and that SSL is not implemented 
+  * Mention in the Project Postmortem report that everything in the project is done using text and that SSL is not implemented 
 
 ## Testing / Testing Technologies Risks
 ### Risk 1: Poor testing/ Lack of adequate testing
