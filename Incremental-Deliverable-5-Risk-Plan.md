@@ -18,7 +18,7 @@ The various risks in the project are split into four categories.
 
 
 # Top 10 Risks
-### The top 10 risks in terms of highest to lowest risk are found [here](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Prioritized-Risks#prioritized-risks)
+### The top 10 risks in terms of highest to lowest risk are found [here](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5-Prioritized-Risks#prioritized-risks)
 
 # New Risks
 ### **The Latest Risks found during ID4**
