@@ -22,7 +22,7 @@ The various risks in the project are split into four categories.
 
 # New Risks
 ### **The Latest Risks found during ID5**
-### [Other Risk 5:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan#risk-4-inability-to-complete-the-project-on-time) Inability to complete project on time
+### [Other Risk 5:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5-Risk-Plan#risk-5-technical-debt-upon-project-completion) Technical debt upon project completion
 
 # All Risks
 ### All ongoing risks associated with the project
