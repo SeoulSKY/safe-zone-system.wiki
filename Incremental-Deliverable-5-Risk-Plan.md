@@ -155,7 +155,7 @@ The various risks in the project are split into four categories.
   * Team members less involved can try to take on more tasks
 
 ### Risk 8: Difficulties adjusting to new roles
-* Status: Ongoing
+* Status: Resolved
 * Probability: High
 * Severity: High
 
@@ -165,7 +165,7 @@ The various risks in the project are split into four categories.
 
 ## Development Technologies Risks
 ### Risk 1: Problems with user authentication using Keycloak
-* Status: Ongoing
+* Status: Resolved
 * Probability: low
 * Severity: High
 
@@ -196,7 +196,7 @@ The various risks in the project are split into four categories.
   * Have formal reviews of the MIBS codebase and the test cases.
 
 ### Risk 4: Difficulties integrating the Postman API and Smoke tests into the CI pipeline using Newman
-* Status: Ongoing
+* Status: Invalid
 * Probability: Very High
 * Severity: Very High
 
@@ -248,7 +248,7 @@ Include selenium tests in the continuous integration pipeline
   * Security officers can help investigate and test for software security.
 
 ### Risk 4: Difficulties testing the app for ios devices. The ios simulator will require access to a Mac which most group members and testers don't have.
-* Status: Ongoing
+* Status: Resolved
 * Probability: High
 * Severity: Medium
 
@@ -257,7 +257,7 @@ Include selenium tests in the continuous integration pipeline
   * Possibly borrow a Macbook from the university for ios testing.
 
 ### Risk 4: Difficulties running Detox tests on generated android/ios artifacts in the CI pipeline
-* Status: Ongoing
+* Status: Invalid
 * Probability: Very High
 * Severity: Very Medium
 
