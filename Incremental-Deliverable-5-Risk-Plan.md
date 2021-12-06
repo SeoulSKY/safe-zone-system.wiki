@@ -21,12 +21,8 @@ The various risks in the project are split into four categories.
 ### The top 10 risks in terms of highest to lowest risk are found [here](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5-Prioritized-Risks#prioritized-risks)
 
 # New Risks
-### **The Latest Risks found during ID4**
-### [Development Technologies Risk 4:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan#risk-4-difficulties-integrating-the-postman-api-and-smoke-tests-into-the-ci-pipeline-using-newman) Difficulties integrating the Postman API and Smoke tests into the CI pipeline using Newman
+### **The Latest Risks found during ID5**
 
-### [Testing Risk 4:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan#risk-4-difficulties-running-detox-tests-on-generated-androidios-artifacts-in-the-ci-pipeline) Difficulties running Detox tests on generated android/ios artifacts in the CI pipeline
-
-### [Other Risk 4:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan#risk-4-inability-to-complete-the-project-on-time) Inability to complete project on time
 
 # All Risks
 ### All ongoing risks associated with the project
