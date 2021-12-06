@@ -22,14 +22,14 @@ The various risks in the project are split into four categories.
 
 # New Risks
 ### **The Latest Risks found during ID5**
-
+### [Other Risk 5:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan#risk-4-inability-to-complete-the-project-on-time) Inability to complete project on time
 
 # All Risks
 ### All ongoing risks associated with the project
 
 ## Group Member Risks
 ### Risk 1: Team members may withdraw from the class.
-* Status: Ongoing
+* Status: Resolved
 * Probability: Very Low
 * Severity: Medium
 
@@ -311,6 +311,17 @@ Include selenium tests in the continuous integration pipeline
  * Mitigation
  * Contingency Plan
    * Triage team will work together and with the stakeholder if we have to cut out parts of the software.
+
+### Risk 5: Technical debt upon project completion
+* Status: Ongoing
+* Probability: Very High
+* Severity: High
+
+**Solutions:**
+ * Mitigation
+ * Host bug party to find as many defects as possible and also to estimate the number of unfound defects
+ * In the Project Postmortem indicate areas of the project that would need technical refinement.
+
 
 # Resolved Risks
 ### Risks that were resolved in this ID or previous ID's
