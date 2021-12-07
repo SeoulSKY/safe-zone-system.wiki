@@ -60,7 +60,7 @@ The various risks in the project are split into four categories.
 ### Risk 3: Lack of commitment due to personal reasons or due to responsibilities towards other classes.
 * Status: Ongoing
 * Probability: Very High
-* Severity: High
+* Severity: Medium
 
 **Solutions:**
 * Mitigation
