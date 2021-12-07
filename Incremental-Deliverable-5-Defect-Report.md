@@ -281,7 +281,17 @@ Previous
   * Status
     * Open
   * Link
-    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/280](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/280)
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/278](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/278)
+
+* #9
+  * Title
+    * function passed in react navigation params
+  * Priority
+    * Medium Priority
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/282](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/282)
 
 # Defect Estimation
 
