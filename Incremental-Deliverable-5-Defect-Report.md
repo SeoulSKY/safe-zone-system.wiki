@@ -5,25 +5,25 @@
 Previous
 * All Defects
   * Opened Previously
-    * 4
+    * 14
   * Opened In This Sprint
-    * 10
+    * 19
   * Fixed In The Sprint
-    * 4
+    * 15
   * Still Open
-    * 10
+    * 18
 * High Priority
   * Previously Reported
-    * 1 
+    * 8
   * Newly Reported
-    * 7
+    * 1
   * Fixed This Sprint
-    * 3
+    * 8
   * Still Open
-    * 5
+    * 1
 * Medium Priority
   * Previously Reported
-    * 1
+    * 2
   * Newly Reported
     * 1
   * Fixed This Sprint
@@ -32,9 +32,9 @@ Previous
     * 1
 * Low Priority
   * Previously Reported
-    * 2
+    * 4
   * Newly Reported
-    * 2
+    * 0
   * Fixed This Sprint
     * 0
   * Still Open
