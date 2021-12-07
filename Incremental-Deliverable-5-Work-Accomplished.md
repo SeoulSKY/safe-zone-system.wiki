@@ -15,6 +15,7 @@
     * The mockups for the mibs functionality of the app was finished.
   * Have the app fully use the backend(ID 5 mini milestone 4)
     * Status: Done
+    * The MIBS API is fully used by the backend
   * Have the MIBS system send emails and push notifications(ID 5 mini milestone 5)
     * Status: Partially complete
     * We did triage after we submitted ID 4 and we ended up decided we don't have time to do the push notification part. The email sending part is done though
