@@ -6,8 +6,8 @@
 # In Progress Smoke Tests
 
 * Running an API Smoke Test
-  Smoke tests are ran manually, due to complexities in creating a user on Keycloak automatically.
-  Smoke tests currently verify access to the MIBS api and tests connection with Keycloak
+  * Smoke tests are ran manually, due to complexities in creating a user on Keycloak automatically.
+  * Smoke tests currently verify access to the MIBS api and tests connection with Keycloak
 
 
 
