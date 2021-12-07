@@ -4,7 +4,7 @@
 
 2. [SSL not implemented in the app leading to high-security vulnerabilities](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5-Risk-Plan#risk-5-ssl-not-implemented-in-the-app-leading-to-high-security-vulnerabilities)
 
-3. [Inability to complete the project on time](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan#risk-4-inability-to-complete-the-project-on-time)
+3. [Inability to complete the project on time](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5-Risk-Plan#risk-4-inability-to-complete-the-project-on-time)
 
 4. [Lack of developers and development time](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4-Risk-Plan#risk-3-lack-of-developers-and-development-time)
 
