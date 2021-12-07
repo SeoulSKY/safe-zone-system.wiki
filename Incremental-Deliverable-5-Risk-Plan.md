@@ -214,6 +214,14 @@ The various risks in the project are split into four categories.
    * The correct steps on how to build and run the application will be documented by developers
    * The steps will be tested to ensure that the written procedure is correct and that there are no issues
 
+### Risk 4: Inability to complete the project on time
+* Status: Ongoing
+* Probability: High
+* Severity: Very High
+
+**Solutions:**
+ * Contingency Plan
+   * Triage team will work together and with the stakeholder if we have to cut out parts of the software.
 
 ### Risk 5: Technical debt upon project completion
 * Status: Ongoing
@@ -294,16 +302,6 @@ The various risks in the project are split into four categories.
  * Mitigation
    * Software security research and implementation will be done after the code freeze to make development a priority
    * Shift around roles so that Bathiya would do part-time developing for one week and testing for the next week. Mark will become a full-time developer and Emeka will do part-time development. We do this so that Lukas can transfer to full-time testing.
-
-
-### Other Risk 4: Inability to complete the project on time
-* Status: Resolved
-* Probability: High
-* Severity: Very High
-
-**Solutions:**
- * Contingency Plan
-   * Triage team will work together and with the stakeholder if we have to cut out parts of the software.
 
 # Invalid Risks
 ### Risks that are no longer valid to the project 
