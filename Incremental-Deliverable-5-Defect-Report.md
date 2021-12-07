@@ -7,29 +7,29 @@ Previous
   * Opened Previously
     * 14
   * Opened In This Sprint
-    * 19
+    * 12
   * Fixed In The Sprint
-    * 15
+    * 11
   * Still Open
-    * 18
+    * 15
 * High Priority
   * Previously Reported
     * 8
   * Newly Reported
-    * 1
+    * 7
   * Fixed This Sprint
-    * 8
+    * 11
   * Still Open
-    * 1
+    * 4
 * Medium Priority
   * Previously Reported
     * 2
   * Newly Reported
-    * 1
+    * 6
   * Fixed This Sprint
     * 1
   * Still Open
-    * 1
+    * 7
 * Low Priority
   * Previously Reported
     * 4
