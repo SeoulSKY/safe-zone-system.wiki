@@ -293,7 +293,37 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/282](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/282)
 
-# Defect Estimation
+* #10
+  * Title
+    * function passed in react navigation params 
+  * Priority
+    * High Priority
+  * Status
+    * Fixed
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/282](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/282)
+
+* #11
+  * Title
+    * Exception from MIBS DELETE with invalid type of messageId
+  * Priority
+    * High Priority
+  * Status
+    * Fixed
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/244](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/244)
+
+* #12
+  * Title
+    * Exception from MIBS GET with invalid type of messageId 
+  * Priority
+    * High Priority
+  * Status
+    * Fixed
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/243](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/243)
+
+
 
 ## Defects found during bug party ( We did not do bug party for this ID)
 
