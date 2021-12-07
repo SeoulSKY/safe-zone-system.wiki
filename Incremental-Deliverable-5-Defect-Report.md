@@ -193,8 +193,95 @@ Previous
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/210](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/210)
 
 # New Defect List
+* #1
+  * Title
+    * Create Message in a Bottle page doesn't prevent creating duplicated MIBs
+  * Priority
+    * High Priority
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/247](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/247)
 
+* #2
+  * Title
+    * Emojis are not serialisable, could potentially cause issues sending messages that have them 
+  * Priority
+    * Medium Priority
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/274](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/274)
 
+* #3
+  * Title
+    * App crashes when selecting certain sendTime 
+  * Priority
+    * High Priority
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/248](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/248)
+
+* #4
+  * Title
+    * Exception when internet connection is lost
+  * Priority
+    * Medium Priority
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/259](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/259)
+
+* #5
+  * Title
+    * mibs GET request response does not match API Spec 
+  * Priority
+    * High Priority
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/261](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/261)
+
+* #6
+  * Title
+    * Create MIBS date time picker has different display times for android and ios
+  * Priority
+    * Medium Priority
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/275](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/275)
+
+* #7
+  * Title
+    * Create MIBS date time picker is hidden on IOS
+  * Priority
+    * High Priority
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/273](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/273)
+
+* #8
+  * Title
+    * No UI option to confirm cancellation of messages
+  * Priority
+    * Medium Priority
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/280](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/280)
+
+* #8
+  * Title
+    * Sent messages are not removed from the active list
+  * Priority
+    * Medium Priority
+  * Status
+    * Open
+  * Link
+    * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/280](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/280)
 
 # Defect Estimation
 
