@@ -43,7 +43,7 @@
 * [Requirements Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5-Requirements-Document)
   * Document that contains functional and non functional requirements and their implementation status.
   * Also links to derived requirements from design documents
-  * Npdated in ID 5
+  * Updated in ID 5
 
 * [Defect Report](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5-Defect-Report)
   * Defects found within our software and their status
