@@ -325,12 +325,28 @@ Previous
 
 
 
-## Defects found during bug party ( We did not do bug party for this ID)
+## Defects found during bug party
 
-### Unique Defects found by Group 1
+* The bug part was held on Sunday December 5th, after most of the earlier bugs had already been found and fixed. The bugs counted for the bug party were only new bugs. The bug party lasted for about 2 hours although not all members were able to take part for the full 2 hours
 
-### Unique Defects found by Group 2
+### Defects found by Group 1(Jeremie, Bathiya)
+* 4 Unique
+* 7 Total
+
+### Unique Defects found by Group 2(Josh, Zack)
+* 2 Unique
+* 5 Total
 
 ### Defects that were in common
+* 3
 
 ### Estimation of unfound Defects
+* Total Found Defects = Unique A + Unique B + Shared
+* Total Found Defects =  4 + 2 + 3
+* Total Found Defects = 9
+* Total Defects = A * B / Shared
+* Total Defects = 5 * 7 / 3
+* Total defects = 11.66666 = 12
+* Unfound Defects = Total Defects - Total Found Defects
+* Unfound Defects = 12 - 9
+* Unfound Defects = 3
