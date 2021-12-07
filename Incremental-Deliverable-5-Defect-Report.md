@@ -92,10 +92,7 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/137](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/137)
 
-
-# New Defect List
-
-* #1
+* #6
   * Title
     * Exception from /mibs PUT endpoint with invalid messageId type
   * Priority
@@ -105,7 +102,7 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/206](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/206)
 
-* #2
+* #7
   * Title
     * MIBS PUT accepts invalid email format
   * Priority
@@ -115,7 +112,7 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/207](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/207)
 
-* #3
+* #8
   * Title
     * Mibs GET endpoint doesn't provide the sendTime
   * Priority
@@ -125,7 +122,7 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/209](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/209)
 
-* #4
+* #9
   * Title
     * MIBS POST accepts invalid emails
   * Priority
@@ -135,7 +132,7 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/186](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/186)
 
-* #5
+* #10
   * Title
     * Grammar error of the remaining day for a MIB to be sent
   * Priority
@@ -145,7 +142,7 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/213](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/213)
 
-* #6
+* #11
   * Title
     * MIB is created with empty email address
   * Priority
@@ -155,7 +152,7 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/212](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/212)
 
-* #7
+* #12
   * Title
     * MIBS fails to start if postgres is not yet initialized
   * Priority
@@ -165,7 +162,7 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/199](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/199)
 
-* #8
+* #13
   * Title
      * Failing build does not report status to discord
   * Priority
@@ -175,7 +172,7 @@ Previous
   * Link
      * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/217](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/217)
 
-* #9
+* #14
  * Title
     * Cancel message in a bottle does not immediately remove it from the list
   * Priority
@@ -185,7 +182,7 @@ Previous
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/220](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/220)
 
-* #10
+* #15
   * Title
     * Mibs POST/PUT don't validate that message isn't empty
   * Priority
@@ -194,6 +191,10 @@ Previous
     * Fixed
   * Link
     * [https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/210](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/issues/210)
+
+# New Defect List
+
+
 
 # Defect Estimation
 
