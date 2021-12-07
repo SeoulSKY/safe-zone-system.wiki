@@ -1,6 +1,7 @@
 # Incremental Deliverable 5 Work accomplished
 
-* We had estimated last time that it would take us 150-200 hours to complete the stuff we had planned to do in ID 3. We logged 150 hours
+* We had estimated last time that it would take us 150-200 hours to complete the stuff we had planned to do in ID 3. 
+* We logged 250 hours
 
 # Plan(including dev and testing)
 * Finishing up in progress tasks from ID 4
