@@ -8,4 +8,4 @@
 
 [Incremental Deliverable 4](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-4)
 
-Incremental Deliverable 5
+[Incremental Deliverable 5](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5)
