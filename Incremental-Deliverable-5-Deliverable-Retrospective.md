@@ -15,5 +15,5 @@
     * Our lack of experience with app development definitely contributed to some problems that occurred with our development. We had several issues that took way longer than we expected solely because we were unfamiliar with some of the technologies involved. For example authentication was something that took a lot longer than we expected to get working with the app. It also affected the way we had to do smoke tests and was a reason why they couldn't be automated as it didn't work well with postman which is what we wanted to use for our automated smoke tests. If we were to do this again we think we could get a lot more done in less time.
   * One thing we realized is that development goes a lot smoother when everyone is. 
     * We felt that ID 5 was one of our better sprints in terms of getting stuff done. It helped that everyone on the team started helping out a lot more where as previous deliverables were largely done by a few team members. We wish that all our sprints were more like the last one.
-
-    
+  * Our commitment to using free and open source software cause many problems, but mostly with authentication. If instead of Keycloak we a commercial product like Auth0, which has libraries. This would have been better than having to implement the libraries ourselves.
+  * We also wish we chose to use a bare React native project instead of using Expo. Expo's documentation was often unclear and incorrect, and we had to do a lot of exploratory coding.
