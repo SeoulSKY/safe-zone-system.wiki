@@ -16,7 +16,6 @@ The various risks in the project are split into four categories.
 |     High      |  A risk that would require a lot of time and team effort to resolve                    |  Highly likely to occur       |
 |   Very High   |  A very high risk that requires significant time and team effort to resolve            |  Almost guaranteed to occur   |   
 
-
 # Top 10 Risks
 ### The top 10 risks in terms of highest to lowest risk are found [here](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5-Prioritized-Risks#prioritized-risks)
 
@@ -30,21 +29,6 @@ The various risks in the project are split into four categories.
 ### All ongoing risks associated with the project
 
 ## Group Member Risks
-### Risk 1: Team members may withdraw from the class.
-* Status: Resolved
-* Probability: Very Low
-* Severity: Low
-
-**Solutions:**
- * Mitigation
-   * Communicate with other team members early on if someone is thinking to drop the class.
-   * Frequent meetings with team members to see how everyone is feeling and what they are working on.
-   * Make use of pair programming and tutorials so people are familiar with the technologies being used.
-   * Have Backup positions (Backup Project Manager: Jorgen, Backup Dev Lead: Zack, Backup Testing Lead: Sahngwoo, Backup Risk Manager: Mark).
-   * Project leads should consistently communicate with the backup positions what they are working on in case the backup needs to take over.
-
- * Contingency plan
-   * Assign the responsibilities of the person who dropped to another team member working in a similar field.
 
 ### Risk 2: Miscommunication between team members
 
@@ -133,18 +117,6 @@ The various risks in the project are split into four categories.
 * Contingency Plan
   * Use online discord/zoom meetings for discussions and team meetings.
 
-### Risk 6: Lack of Technical skills (Team members may be unfamiliar with the technologies and frameworks used).
-* Status: Resolved
-* Probability: High
-* Severity: High
-
-**Solutions:**
-* Mitigation
-  * Have written tutorials done by members to teach unfamiliar members and themselves the technologies/frameworks used.
-  * Do self-research on the internet and use youtube tutorials to familiarize oneself with the technologies.
-  * Using spike prototypes to familiarize oneself with the technologies being used.
-  * Discuss and get help from the TA on the technologies being used.
-
 ### Risk 7: Team burnout (Team members may feel burned out leading to less productivity and poor work)
 * Status: Ongoing
 * Probability: High
@@ -156,25 +128,7 @@ The various risks in the project are split into four categories.
   * Peer reviews will be used to catch any poor or incorrect work
   * Team members less involved can try to take on more tasks
 
-### Risk 8: Difficulties adjusting to new roles
-* Status: Resolved
-* Probability: High
-* Severity: High
-
-**Solutions:**
-* Mitigation
-  * Do pair programming to get members up to speed with their new roles.
-
 ## Development Technologies Risks
-### Risk 1: Problems with user authentication using Keycloak
-* Status: Resolved
-* Probability: low
-* Severity: High
-
-**Solutions:**
-* Mitigation
-  * Authentication is not natively supported so we must create spike prototypes to figure out how to use Keycloak for authentication.
-
 
 ### Risk 2: Problems with maintaining software security
 * Status: Ongoing
@@ -196,19 +150,6 @@ The various risks in the project are split into four categories.
 * Mitigation
   * Throughroughly test the MIBS and MIBS API with multiple test cases through manual UI tests and test scripts
   * Have formal reviews of the MIBS codebase and the test cases.
-
-### Risk 4: Difficulties integrating the Postman API and Smoke tests into the CI pipeline using Newman
-* Status: Invalid
-* Probability: Very High
-* Severity: Very High
-
-**Solutions:**
-* Mitigation
-  * Research further on Newman to find a solution
-
-* Contingency Plan
-  * Get more people together to research and find a solution
-  * Might have to find something else instead of Newman to run tests in the CI
 
 ### Risk 5: SSL not implemented in the app leading to high-security vulnerabilities
 * Status: Ongoing
@@ -234,18 +175,6 @@ The various risks in the project are split into four categories.
   * Have system flow diagram to create better test cases
   * Host a bug party to find defects and estimate the number of unfound defects
 
-### Risk 2: Selenium errors when HTML ID tags are changed (If tags are changed by the developer then tests scripts will fail).
-Status: Invalid
-Probability: very low
-Severity: low
-Solutions:
-
-Mitigation
-Keep HTML tags the same unless there is a special need to change the tags.
-Alert the testing team as soon as possible if a tag is changed so test scrips can be quickly updated.
-Work with a development buddy.
-Include selenium tests in the continuous integration pipeline
-
 ### Risk 3: Problems with testing for software security flaws
 * Status: Ongoing
 * Probability: Very High
@@ -257,24 +186,6 @@ Include selenium tests in the continuous integration pipeline
   * Possibly investigate some software security testing tools.
   * Talk to professor and TA about how to test for software security.
   * Security officers can help investigate and test for software security.
-
-### Risk 4: Difficulties testing the app for ios devices. The ios simulator will require access to a Mac which most group members and testers don't have.
-* Status: Resolved
-* Probability: High
-* Severity: Medium
-
-**Solutions:**
-* Mitigation
-  * Possibly borrow a Macbook from the university for ios testing.
-
-### Risk 4: Difficulties running Detox tests on generated android/ios artifacts in the CI pipeline
-* Status: Invalid
-* Probability: Very High
-* Severity: Very Medium
-
-**Solutions:**
-* Mitigation
-  * Testers should discuss and pair program with the build masters to make sure Detox tests will run on the CI
 
 ## Other Risks
 
@@ -303,24 +214,6 @@ Include selenium tests in the continuous integration pipeline
    * The correct steps on how to build and run the application will be documented by developers
    * The steps will be tested to ensure that the written procedure is correct and that there are no issues
 
-### Risk 3: Lack of developers and development time  
-* Status: Resolved
-* Probability: Very High
-* Severity: Very High
-
-**Solutions:**
- * Mitigation
-   * Software security research and implementation will be done after the code freeze to make development a priority
-   * Shift around roles so that Bathiya would do part-time developing for one week and testing for the next week. Mark will become a full-time developer and Emeka will do part-time development. We do this so that Lukas can transfer to full-time testing.
-
-### Risk 4: Inability to complete the project on time
-* Status: Resolved
-* Probability: High
-* Severity: Very High
-
-**Solutions:**
- * Contingency Plan
-   * Triage team will work together and with the stakeholder if we have to cut out parts of the software.
 
 ### Risk 5: Technical debt upon project completion
 * Status: Ongoing
@@ -336,7 +229,81 @@ Include selenium tests in the continuous integration pipeline
 
 # Resolved Risks
 ### Risks that were resolved in this ID or previous ID's
-## No Risks were resolved in this ID
+
+### Group Member Risk 1: Team members may withdraw from the class.
+* Status: Resolved
+* Probability: Very Low
+* Severity: Low
+
+**Solutions:**
+ * Mitigation
+   * Communicate with other team members early on if someone is thinking to drop the class.
+   * Frequent meetings with team members to see how everyone is feeling and what they are working on.
+   * Make use of pair programming and tutorials so people are familiar with the technologies being used.
+   * Have Backup positions (Backup Project Manager: Jorgen, Backup Dev Lead: Zack, Backup Testing Lead: Sahngwoo, Backup Risk Manager: Mark).
+   * Project leads should consistently communicate with the backup positions what they are working on in case the backup needs to take over.
+
+ * Contingency plan
+   * Assign the responsibilities of the person who dropped to another team member working in a similar field.
+
+### Group Member Risk 6: Lack of Technical skills (Team members may be unfamiliar with the technologies and frameworks used).
+* Status: Resolved
+* Probability: High
+* Severity: High
+
+**Solutions:**
+* Mitigation
+  * Have written tutorials done by members to teach unfamiliar members and themselves the technologies/frameworks used.
+  * Do self-research on the internet and use youtube tutorials to familiarize oneself with the technologies.
+  * Using spike prototypes to familiarize oneself with the technologies being used.
+  * Discuss and get help from the TA on the technologies being used.
+
+### Group Member Risk 8: Difficulties adjusting to new roles
+* Status: Resolved
+* Probability: High
+* Severity: High
+
+**Solutions:**
+* Mitigation
+  * Do pair programming to get members up to speed with their new roles.
+
+### Development Technologies Risk 1: Problems with user authentication using Keycloak
+* Status: Resolved
+* Probability: low
+* Severity: High
+
+**Solutions:**
+* Mitigation
+  * Authentication is not natively supported so we must create spike prototypes to figure out how to use Keycloak for authentication.
+
+### Risk 4: Difficulties testing the app for ios devices. The ios simulator will require access to a Mac which most group members and testers don't have.
+* Status: Resolved
+* Probability: High
+* Severity: Medium
+
+**Solutions:**
+* Mitigation
+  * Possibly borrow a Macbook from the university for ios testing.
+
+### Other Risk 3: Lack of developers and development time  
+* Status: Resolved
+* Probability: Very High
+* Severity: Very High
+
+**Solutions:**
+ * Mitigation
+   * Software security research and implementation will be done after the code freeze to make development a priority
+   * Shift around roles so that Bathiya would do part-time developing for one week and testing for the next week. Mark will become a full-time developer and Emeka will do part-time development. We do this so that Lukas can transfer to full-time testing.
+
+
+### Other Risk 4: Inability to complete the project on time
+* Status: Resolved
+* Probability: High
+* Severity: Very High
+
+**Solutions:**
+ * Contingency Plan
+   * Triage team will work together and with the stakeholder if we have to cut out parts of the software.
 
 # Invalid Risks
 ### Risks that are no longer valid to the project 
@@ -352,3 +319,25 @@ Include selenium tests in the continuous integration pipeline
   * Alert the testing team as soon as possible if a tag is changed so test scrips can be quickly updated.
   * Work with a development buddy.
   * Include selenium tests in the continuous integration pipeline.
+
+### Development Technologies Risk 4: Difficulties integrating the Postman API and Smoke tests into the CI pipeline using Newman
+* Status: Invalid
+* Probability: Very High
+* Severity: Very High
+
+**Solutions:**
+* Mitigation
+  * Research further on Newman to find a solution
+
+* Contingency Plan
+  * Get more people together to research and find a solution
+  * Might have to find something else instead of Newman to run tests in the CI
+
+### Risk 4: Difficulties running Detox tests on generated android/ios artifacts in the CI pipeline
+* Status: Invalid
+* Probability: Very High
+* Severity: Very Medium
+
+**Solutions:**
+* Mitigation
+  * Testers should discuss and pair program with the build masters to make sure Detox tests will run on the CI
