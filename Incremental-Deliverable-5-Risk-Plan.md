@@ -23,7 +23,7 @@ The various risks in the project are split into four categories.
 ### **The Latest Risks found during ID5**
 ### [Other Risk 5:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5-Risk-Plan#risk-5-technical-debt-upon-project-completion) Technical debt upon project completion
 
-### [Development Risk 5:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5-Risk-Plan/_edit#risk-5-ssl-not-implemented-in-the-app-leading-to-high-security-vulnerabilities) SSL not implemented in the app leading to high-security vulnerabilities
+### [Development Risk 5:](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall-2021-team1/wiki/Incremental-Deliverable-5-Risk-Plan#risk-5-ssl-not-implemented-in-the-app-leading-to-high-security-vulnerabilities) SSL not implemented in the app leading to high-security vulnerabilities
 
 # All Risks
 ### All ongoing risks associated with the project
